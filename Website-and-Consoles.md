@@ -1,0 +1,66 @@
+**English** · [Português (Brasil)](Site-e-Consoles)
+
+# Website and consoles
+
+## The website
+
+**[woth2toybox.com](https://woth2toybox.com)** is the Toybox in your browser. Nothing to install. It works on PC, Mac, phones and tablets, and it's always the newest version.
+
+**Without a save** you get:
+- the full map of all three maps, 2D and 3D
+- every herd with its need zones and daily routine
+- regions, camps, stands and habitat jobs
+- your notes, herd members and pins
+- the encyclopedia
+- challenges (tick **I did it** yourself)
+- MY TROPHIES, RARES, CHALLENGES, MISSIONS and SKILLS on Stats (tick them yourself)
+
+Without a save there's no fog of war, every herd counts as found, there's no game clock, and the year moves with **+1 DAY / +1 YEAR**.
+
+### Import your save (PC players)
+
+With your save in, the website also gets Stats, fog of war, your harvests, what you've found, done jobs, your placed gear and markers, and challenges that tick themselves off.
+
+1. **Settings > Save file > IMPORT MY SAVE…**
+2. Press **COPY FOLDER** and paste it into the file box's address bar. Your save is in `%LOCALAPPDATA%\WOTH2\Saved\SaveGames\Account_<number>\SaveData.nrgs`.
+3. Pick **SaveData.nrgs**.
+
+The first time it downloads about 36 MB to read it. Your save stays in this browser. It doesn't update by itself: after more hunting, import it again (**IMPORT A NEWER SAVE…**). **FORGET MY SAVE** removes it.
+
+Reading a save needs a PC browser. Phones can run out of memory.
+
+### Your notes on the website
+
+Notes live in your browser. If the browser is cleared they're gone, so turn on [Cloud save](Settings#cloud-save). That also puts the same notes on your phone, other PCs and the app.
+
+### Sharing a herd
+
+Open a herd and press **SHARE**. It copies a link that opens the Toybox right on that herd.
+
+### Get the app
+
+**GET THE APP** in the top bar downloads the Windows app. It reads your save straight from the game with no importing. Your website notes don't move over by themselves: use Cloud save, or EXPORT on the Notes page and IMPORT in the app.
+
+## On a phone or tablet
+
+- The side panel starts folded. **◀ / ▶** opens it.
+- Tap a herd to open its card. The card covers the bottom of the map. **▼ MAP** makes it smaller, **▲ MORE** makes it bigger.
+- Press and hold the map to put a pin.
+- One finger moves, pinch zooms, twist two fingers to turn (3D), two fingers up or down to tilt (3D).
+- Tap the compass to face north.
+- Feedback is under **Settings > Send feedback**.
+
+## PlayStation and Xbox
+
+Console saves can't be read, but everything else works. Use the website, or on the Windows app pick **I PLAY ON CONSOLE** (or **Settings > Save file > No save**). Keep your notes as you scout, tick off challenges and trophies yourself, and look up herds, routines and need zones while you play.
+
+## App or website?
+
+| | App | Website |
+|---|---|---|
+| Reads your save | By itself | Import it |
+| Keeps up with the game | Yes | Import again |
+| Saves page (backups, copies) | Yes | No |
+| Leaderboard | Yes | Needs the app |
+| Phones | No | Yes |
+| SHARE a herd link | No | Yes |

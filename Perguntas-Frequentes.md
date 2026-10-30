@@ -1,0 +1,54 @@
+[English](FAQ) · **Português (Brasil)**
+
+# Perguntas e problemas
+
+### O Toybox mexe no meu jogo ou no meu save?
+Não. O mapa, as anotações, as estatísticas, os desafios e o ranking só leem o seu save. As únicas coisas que mexem no arquivo de save são os botões da página [Saves](Gerenciar-Saves) (CARREGAR, IMPORTAR SAVE…, COMEÇAR DO ZERO), e só quando você aperta.
+
+### Dá para usar com o jogo aberto?
+Dá. Deixe aberto numa segunda tela. Ele lê o save novo toda vez que o jogo salva. CARREGAR, IMPORTAR SAVE… e COMEÇAR DO ZERO esperam o jogo fechar.
+
+### Minha coleta nova não aparece.
+O jogo só grava as caçadas no save quando salva. Salve no jogo (ou espere ele salvar) e aperte **ATUALIZAR** (F5). No site, importe seu save de novo.
+
+### "Nenhum save encontrado"
+Escolha seu save com **ESCOLHER MEU ARQUIVO DE SAVE…** Ele fica em `%LOCALAPPDATA%\WOTH2\Saved\SaveGames\Account_<number>\SaveData.nrgs`. Joga no console? Aperte **JOGO NO CONSOLE**.
+
+### "Onde está o jogo?"
+Aperte **ENCONTRAR A PASTA DO JOGO** e escolha a pasta chamada "Way of the Hunter 2". Na Steam: botão direito no jogo › Gerenciar › Ver arquivos locais para ver onde ela está.
+
+### O mapa demora para carregar na primeira vez.
+Na primeira vez em cada mapa ele lê os arquivos do jogo. Depois disso é rápido. Depois de uma atualização do jogo ele lê mais uma vez.
+
+### Carreguei um save mas o jogo continua com o antigo.
+O Steam Cloud colocou a cópia dele de volta. Desligue ele para o Way of the Hunter 2: Biblioteca da Steam › botão direito no jogo › Propriedades › Geral › desmarque *Manter os saves do jogo no Steam Cloud*. Depois carregue de novo.
+
+### Por que um troféu vendido mostra "~"?
+Quando você vende galhadas ou chifres, o jogo guarda só as estrelas, não a pontuação. O número com ~ é a pontuação mais provável. Mande o animal para a taxidermia para guardar a de verdade.
+
+### O cartão do rebanho diz que um local está "ainda não encontrado".
+Você ainda não encontrou esse local no jogo. Ele continua no mapa com um ícone mais escuro.
+
+### Faltam rebanhos no mapa.
+- **Camadas › Rebanhos não descobertos** está desligado, então os rebanhos que você não encontrou ficam escondidos.
+- Tem um filtro de espécie ligado. Aperte **TODAS AS ESPÉCIES**.
+- **Só rebanhos que editei** ou **Só rebanhos sem anotações escritas** está ligado.
+- Tem uma região escolhida. Volte para **Todas as regiões**.
+
+### Minhas anotações sumiram no site.
+O navegador foi limpo. Se o save na nuvem estava ligado, digite seu código em **Ajustes › Save na nuvem › TENHO UM CÓDIGO…** para recuperar. Ligue o save na nuvem para isso não acontecer de novo.
+
+### Como levo minhas anotações para outro PC ou celular?
+**Ajustes › Save na nuvem**, ou **Ajustes › Seus dados › EXPORTAR MEUS DADOS** e importe no outro.
+
+### Por que meus desafios não se marcam?
+Para os diários só contam coletas naquele mapa e naquele dia (UTC). O jogo precisa salvar antes. Os desafios contam as coletas a partir de quando o Toybox leu seu registro de caça pela primeira vez na página Desafios.
+
+### As informações são oficiais?
+Não. O Toybox é uma ferramenta não oficial feita por fã, não é feita pela THQ Nordic nem pela Nine Rocks Games nem tem ligação com elas. Tudo nele pode estar errado ou desatualizado depois de uma atualização do jogo. Viu algo errado? Mande uma **Correção** pelo **FEEDBACK**.
+
+### Custa alguma coisa?
+Não. É grátis.
+
+### Como aviso de um bug?
+**FEEDBACK** na barra de cima, ou **Ajustes › Enviar feedback**. Diga o que aconteceu, onde você clicou e o que esperava. Ele aparece na [página de Issues](https://github.com/mistersprinkles1/woth2-toybox/issues).

@@ -1,0 +1,54 @@
+**English** · [Português (Brasil)](Perguntas-Frequentes)
+
+# FAQ and problems
+
+### Does the Toybox change my game or my save?
+No. The map, notes, stats, challenges and leaderboard only read your save. The only things that touch the save file are the buttons on the [Saves](Saves) page (LOAD, IMPORT A SAVE, START FRESH), and only when you press them.
+
+### Is it safe to use while the game runs?
+Yes. Leave it open on a second screen. It reads the new save each time the game saves. LOAD, IMPORT A SAVE and START FRESH wait until the game is closed.
+
+### My new harvest isn't showing.
+The game only writes hunts to the save when it saves. Save in the game (or wait for it to), then press **REFRESH** (F5). On the website, import your save again.
+
+### "No save file found"
+Pick your save with **SELECT MY SAVE FILE…** It's in `%LOCALAPPDATA%\WOTH2\Saved\SaveGames\Account_<number>\SaveData.nrgs`. On a console? Press **I PLAY ON CONSOLE**.
+
+### "Where is the game?"
+Press **FIND THE GAME FOLDER** and pick the folder named "Way of the Hunter 2". In Steam: right-click the game > Manage > Browse local files to see where it is.
+
+### The first map load is slow.
+The first time on each map it reads the game files. After that it's quick. After a game update it reads them once more.
+
+### I loaded a save but the game still has the old one.
+Steam Cloud put its own copy back. Turn it off for Way of the Hunter 2: Steam Library > right-click the game > Properties > General > untick *Keep game saves in the Steam Cloud*. Then load again.
+
+### Why does a sold trophy show "~"?
+When you sell antlers or horns, the game keeps only the stars, not the score. The ~ number is the most likely score. Send the animal to taxidermy to keep the real one.
+
+### The herd card says a zone is "not found yet".
+You haven't found that zone in the game. It still shows on the map with a darker icon.
+
+### Herds are missing from the map.
+- **Layers > Undiscovered herds** is off, so herds you haven't found are hidden.
+- A species filter is on. Press **ALL SPECIES**.
+- **Only herds I've edited** or **Only herds without written notes** is on.
+- A region is picked. Set it back to **All regions**.
+
+### My notes are gone on the website.
+The browser was cleared. If cloud save was on, type your code in **Settings > Cloud save > I HAVE A CODE…** to get them back. Turn on cloud save so it doesn't happen again.
+
+### How do I move my notes to another PC or phone?
+**Settings > Cloud save**, or **Settings > Your data > EXPORT MY DATA** and import it on the other one.
+
+### Why don't my challenges tick off?
+Only harvests on that map and that day (UTC) count for dailies. The game has to save first. Challenges count harvests from when the Toybox first read your hunting log on the Challenges page.
+
+### Is the information official?
+No. The Toybox is an unofficial fan-made tool, not made by or affiliated with THQ Nordic or Nine Rocks Games. Everything in it may be wrong or out of date after a game update. See something wrong? Send a **Correction** with **FEEDBACK**.
+
+### Does it cost anything?
+No. It's free.
+
+### How do I report a bug?
+**FEEDBACK** in the top bar, or **Settings > Send feedback**. Say what happened, what you clicked and what you expected. It shows up on the [Issues page](https://github.com/mistersprinkles1/woth2-toybox/issues).
