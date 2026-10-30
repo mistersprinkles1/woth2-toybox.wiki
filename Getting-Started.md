@@ -61,6 +61,7 @@ The top bar is on every page:
 | **SETTINGS** | Every option. See [Settings](Settings). |
 | **REFRESH** | Reads the save again (F5). Safe while the game runs. |
 | **WHAT'S NEW · v1.2.3** | What changed, version by version. |
+| **WIKI** | Opens this wiki. |
 | **FEEDBACK** | Send a bug report, correction, request or opinion. |
 | **?** | Keys and mouse (F1). |
 

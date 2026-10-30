@@ -61,6 +61,7 @@ A barra de cima está em todas as páginas:
 | **AJUSTES** | Todas as opções. Veja [Ajustes](Ajustes). |
 | **ATUALIZAR** | Lê o save de novo (F5). Pode usar com o jogo aberto. |
 | **NOVIDADES · v1.2.3** | O que mudou, versão por versão. |
+| **WIKI** | Abre esta wiki. |
 | **FEEDBACK** | Mande um relato de bug, correção, pedido ou opinião. |
 | **?** | Teclas e mouse (F1). |
 

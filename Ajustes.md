@@ -78,6 +78,8 @@ Ele vai para a [página de Issues](https://github.com/mistersprinkles1/woth2-toy
 
 **TECLAS E MOUSE (F1)** mostra todas as teclas. Veja [Teclas e controles](Teclas-e-Controles).
 
+**WIKI: COMO TUDO FUNCIONA** abre esta wiki.
+
 ## Fim da página
 
 A versão do Toybox, o aviso de que é uma ferramenta não oficial feita por fã, e **MOSTRAR O AVISO DE NOVO**.

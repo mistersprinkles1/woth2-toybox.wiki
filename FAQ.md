@@ -27,13 +27,16 @@ Steam Cloud put its own copy back. Turn it off for Way of the Hunter 2: Steam Li
 When you sell antlers or horns, the game keeps only the stars, not the score. The ~ number is the most likely score. Send the animal to taxidermy to keep the real one.
 
 ### The herd card says a zone is "not found yet".
-You haven't found that zone in the game. It still shows on the map with a darker icon.
+You haven't found that zone in the game. To see it on the map, turn on **Layers > Need zones I haven't found**. It shows with a darker icon.
 
 ### Herds are missing from the map.
 - **Layers > Undiscovered herds** is off, so herds you haven't found are hidden.
 - A species filter is on. Press **ALL SPECIES**.
 - **Only herds I've edited** or **Only herds without written notes** is on.
 - A region is picked. Set it back to **All regions**.
+
+### A herd shows here but I can't find it in the game.
+Every herd on the map is in the game. A herd only shows on the game's map once you find one of its need zones. Each herd has its own feeding, drinking and resting zones, and they can be far from the herd icon. A herd has 3 of each kind but only uses 1 of each. It moves to the other 2 only when it gets hunted hard there. Click the herd to see all 9. The ones you haven't found show when you turn on **Layers > Need zones I haven't found**, in a darker color. With your save loaded, the zones the herd really uses are drawn bigger. Check all three kinds, not just drinking.
 
 ### My notes are gone on the website.
 The browser was cleared. If cloud save was on, type your code in **Settings > Cloud save > I HAVE A CODE…** to get them back. Turn on cloud save so it doesn't happen again.

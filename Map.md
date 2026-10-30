@@ -90,6 +90,7 @@ Every switch is remembered.
 | What herds do at the game time | A small badge on each herd: feeding, drinking or resting, by the save's game time. |
 | Undiscovered herds | Herds you haven't found in the game yet, faded with a dashed ring. Off hides them (unless you picked one or wrote notes on it). |
 | All need zones | The need zones of every herd on screen. Normally you only see the zones of the herd you picked. |
+| Need zones I haven't found | Off by default, so the need zones you haven't found in the game yet stay hidden and you can find them yourself. Turn it on to see them all. Only with a save. |
 | Feeding / Drinking / Resting zones | Show or hide each zone type. |
 | Names on the map | The species name under every herd. |
 | Plain icons (no circles) | Herd and zone icons without the round background. |
@@ -132,7 +133,7 @@ How a herd icon looks:
 - **Red !:** a member is in its last year (see [Harvest page](Herd-Notes-and-Pins#harvest-page)).
 - **+3:** three more herds are hidden under this one. Zoom in.
 
-Hover a herd you wrote on to see your notes in a small pop-up.
+Hover a herd to see a small pop-up with your notes. With a save loaded it also shows the herd fitness and its state, like *Herd fitness 92% · Thriving*.
 
 ### Clicking
 
@@ -153,7 +154,7 @@ Hover a herd you wrote on to see your notes in a small pop-up.
 - **Green with a leaf:** feeding.
 - **Blue with water:** drinking.
 - **Orange with Zzz:** resting.
-- **Darker icon:** you haven't found that zone in the game yet.
+- **Darker icon:** you haven't found that zone in the game yet. These only show with **Need zones I haven't found** on.
 - **Full size:** the herd's main zone for that need. **Smaller:** its backup zone. **Small and faint:** not used by this herd.
 
 The herd card lists every zone and lets you mark the ones you see them use. See [Need zones](Herd-Notes-and-Pins#need-zones).

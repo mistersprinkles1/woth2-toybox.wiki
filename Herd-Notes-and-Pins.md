@@ -66,7 +66,9 @@ A 24-hour bar of the herd's day on the game clock, with the times for each need,
 
 - *Small herd*, *Medium herd*, *Big herd*, or *lives alone*.
 - With a save: how many animals are in the herd now, and how many it can hold.
+- With a save: the herd fitness and its state, and how many animals it grows back to next game year.
 - A table of the herd states, **Vulnerable, Stable, Healthy, Thriving**, with how many animals each one means.
+- The best herd fitness the herd can reach on that land, like *Best herd fitness here: 100% (Thriving)*.
 - Each game year, after the animals age, the herd gets young animals up to the number for its herd fitness. It never shrinks by itself. Only hunting and old age take animals away. On public land the herd can't go past its base cap.
 
 ### Need zones

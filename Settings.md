@@ -78,6 +78,8 @@ It's posted on the [Issues page](https://github.com/mistersprinkles1/woth2-toybo
 
 **KEYS AND MOUSE (F1)** shows every key. See [Keys and controls](Keys-and-Controls).
 
+**WIKI: HOW EVERYTHING WORKS** opens this wiki.
+
 ## Bottom of the page
 
 The Toybox version, the notice that it's an unofficial fan-made tool, and **SHOW THE NOTICE AGAIN**.

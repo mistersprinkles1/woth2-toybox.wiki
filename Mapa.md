@@ -90,6 +90,7 @@ Cada opção fica lembrada.
 | O que os rebanhos fazem na hora do jogo | Um selinho em cada rebanho: alimentação, hidratação ou descanso, pela hora do jogo do save. |
 | Rebanhos não descobertos | Rebanhos que você ainda não achou no jogo, apagados e com um anel tracejado. Desligado esconde eles (a não ser que você tenha escolhido um ou escrito anotações nele). |
 | Todos os locais de necessidade | Os locais de necessidade de todos os rebanhos na tela. Normalmente você só vê os locais do rebanho que escolheu. |
+| Locais de necessidade que não achei | Desligado por padrão, então os locais de necessidade que você ainda não achou no jogo ficam escondidos e você acha sozinho. Ligue para ver todos. Só com save. |
 | Locais de alimentação / hidratação / descanso | Mostra ou esconde cada tipo de local. |
 | Nomes no mapa | O nome da espécie embaixo de cada rebanho. |
 | Ícones simples (sem círculos) | Ícones de rebanho e de local sem o fundo redondo. |
@@ -132,7 +133,7 @@ Como fica o ícone de um rebanho:
 - **! vermelho:** um membro está no último ano (veja [Página COLETAS](Rebanhos-Anotacoes-e-Marcadores#página-coletas)).
 - **+3:** tem mais três rebanhos escondidos embaixo desse. Dê zoom.
 
-Passe o mouse num rebanho em que você escreveu para ver suas anotações numa janelinha.
+Passe o mouse num rebanho para ver uma janelinha com suas anotações. Com um save carregado ela também mostra o condicionamento do rebanho e o estado dele, tipo *Condicionamento do rebanho 92% · Prosperante*.
 
 ### Clicando
 
@@ -153,7 +154,7 @@ Passe o mouse num rebanho em que você escreveu para ver suas anotações numa j
 - **Verde com uma folha:** alimentação.
 - **Azul com água:** hidratação.
 - **Laranja com Zzz:** descanso.
-- **Ícone mais escuro:** você ainda não achou esse local no jogo.
+- **Ícone mais escuro:** você ainda não achou esse local no jogo. Eles só aparecem com **Locais de necessidade que não achei** ligado.
 - **Tamanho cheio:** o local principal do rebanho para essa necessidade. **Menor:** o local reserva. **Pequeno e apagado:** esse rebanho não usa.
 
 A ficha do rebanho lista todos os locais e deixa você marcar os que você vê eles usarem. Veja [Locais de necessidade](Rebanhos-Anotacoes-e-Marcadores#locais-de-necessidade).

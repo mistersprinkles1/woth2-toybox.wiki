@@ -27,13 +27,16 @@ O Steam Cloud colocou a cópia dele de volta. Desligue ele para o Way of the Hun
 Quando você vende galhadas ou chifres, o jogo guarda só as estrelas, não a pontuação. O número com ~ é a pontuação mais provável. Mande o animal para a taxidermia para guardar a de verdade.
 
 ### O cartão do rebanho diz que um local está "ainda não encontrado".
-Você ainda não encontrou esse local no jogo. Ele continua no mapa com um ícone mais escuro.
+Você ainda não encontrou esse local no jogo. Para ver no mapa, ligue **Camadas > Locais de necessidade que não achei**. Ele aparece com um ícone mais escuro.
 
 ### Faltam rebanhos no mapa.
 - **Camadas › Rebanhos não descobertos** está desligado, então os rebanhos que você não encontrou ficam escondidos.
 - Tem um filtro de espécie ligado. Aperte **TODAS AS ESPÉCIES**.
 - **Só rebanhos que editei** ou **Só rebanhos sem anotações escritas** está ligado.
 - Tem uma região escolhida. Volte para **Todas as regiões**.
+
+### Um rebanho aparece aqui mas não acho ele no jogo.
+Todo rebanho no mapa existe no jogo. Um rebanho só aparece no mapa do jogo depois que você acha um dos locais de necessidade dele. Cada rebanho tem seus próprios locais de alimentação, hidratação e descanso, e eles podem ficar longe do ícone do rebanho. Um rebanho tem 3 de cada tipo, mas só usa 1 de cada. Ele só vai para os outros 2 quando é muito caçado no local dele. Clique no rebanho para ver os 9. Os que você ainda não achou aparecem quando você liga **Camadas > Locais de necessidade que não achei**, numa cor mais escura. Com seu save carregado, os locais que o rebanho usa de verdade aparecem maiores. Confira os três tipos, não só hidratação.
 
 ### Minhas anotações sumiram no site.
 O navegador foi limpo. Se o save na nuvem estava ligado, digite seu código em **Ajustes › Save na nuvem › TENHO UM CÓDIGO…** para recuperar. Ligue o save na nuvem para isso não acontecer de novo.

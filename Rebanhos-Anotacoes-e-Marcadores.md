@@ -66,7 +66,9 @@ Uma barra de 24 horas com o dia do rebanho no relógio do jogo, com os horários
 
 - *Rebanho: Pequeno*, *Rebanho: Médio*, *Rebanho: Grande* ou *vive sozinho*.
 - Com save: quantos animais o rebanho tem agora e quantos cabem nele.
+- Com save: o condicionamento do rebanho e o estado dele, e até quantos animais ele volta a ter no próximo ano do jogo.
 - Uma tabela dos estados do rebanho, **Vulnerável, Estável, Saudável, Prosperante**, com quantos animais cada um significa.
+- O melhor condicionamento do rebanho que ele pode alcançar naquele terreno, tipo *Melhor condicionamento do rebanho aqui: 100% (Prosperante)*.
 - A cada ano do jogo, depois que os animais envelhecem, o rebanho ganha filhotes até o número do seu condicionamento do rebanho. Ele nunca diminui sozinho. Só a caça e a velhice tiram animais. Em terreno público o rebanho não passa do limite base.
 
 ### Locais de necessidade
