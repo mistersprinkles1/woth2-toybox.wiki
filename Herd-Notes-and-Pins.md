@@ -73,14 +73,16 @@ A 24-hour bar of the herd's day on the game clock, with the times for each need,
 
 ### Need zones
 
-Every zone of the herd, feeding first, then drinking, then resting. Each row shows the type, how far it is and its height. *(not found yet)* means you haven't found it in the game.
+Every zone of the herd, feeding first, then drinking, then resting. Each row shows the type, how far it is and its height. *(not found yet)* means you haven't found it in the game. With your save loaded, a third line says how the herd uses it: **the herd goes here**, **only after heavy hunting** or **signs only, no animals**.
 
-- Click a row to fly there.
+Each herd uses just one zone of each kind, picked at random for your save. The others have signs but get animals only after heavy hunting there, or never. Without a save the Toybox can't tell which one your herd uses.
+
+- Click a row to fly there. Small gold dots show where the zone's signs really are. The zone icon sits in the middle of them, which can be empty ground, so walk up to a dot. The zone shows on your in-game map once you're within about 5 m of one. On Rival you have to be almost standing on it.
 - The pill on the right marks how the herd uses it. Tap to go **MARK → OFTEN → RARELY → clear**.
   - **OFTEN:** the herd's usual zone for this need. It gets bigger on the map with a bright edge.
   - **RARELY:** where they go when there's too much hunting pressure at the usual one. It gets smaller.
   - A softer color means it comes from your save or from another zone you marked OFTEN.
-- A herd keeps 3 zones per need. Zones it doesn't use are small and faint.
+- Backups are smaller on the map. Zones the herd never uses are small and faint.
 - Birds visit any of their zones at random.
 
 ## Toybox pins

@@ -73,14 +73,16 @@ Uma barra de 24 horas com o dia do rebanho no relógio do jogo, com os horários
 
 ### Locais de necessidade
 
-Todos os locais do rebanho, primeiro alimentação, depois hidratação, depois descanso. Cada linha mostra o tipo, a distância e a altura. *(ainda não encontrado)* quer dizer que você ainda não achou ele no jogo.
+Todos os locais do rebanho, primeiro alimentação, depois hidratação, depois descanso. Cada linha mostra o tipo, a distância e a altura. *(ainda não encontrado)* quer dizer que você ainda não achou ele no jogo. Com seu save carregado, uma terceira linha diz como o rebanho usa o local: **o rebanho vem aqui**, **só depois de muita caça** ou **só sinais, sem animais**.
 
-- Clique numa linha para ir até lá.
+Cada rebanho usa só um local de cada tipo, sorteado no seu save. Os outros têm sinais, mas só recebem animais depois de muita caça ali, ou nunca. Sem save o Toybox não sabe qual o seu rebanho usa.
+
+- Clique numa linha para ir até lá. Pontinhos dourados mostram onde os sinais do local ficam de verdade. O ícone do local fica no meio deles, o que pode ser chão vazio, então vá até um pontinho. O local aparece no mapa do jogo quando você chega a uns 5 m de um deles. No Rival você precisa estar quase em cima.
 - A etiqueta à direita marca como o rebanho usa o local. Toque para passar por **MARCAR → FREQUENTE → RARAMENTE → limpar**.
   - **FREQUENTE:** o local de costume do rebanho para essa necessidade. Fica maior no mapa, com a borda clara.
   - **RARAMENTE:** onde eles vão quando tem pressão de caça demais no local de costume. Fica menor.
   - Uma cor mais suave quer dizer que vem do seu save ou de outro local que você marcou como FREQUENTE.
-- Um rebanho tem 3 locais por necessidade. Os locais que ele não usa ficam pequenos e apagados.
+- Os reservas ficam menores no mapa. Os locais que o rebanho nunca usa ficam pequenos e apagados.
 - As aves visitam qualquer um dos locais delas, ao acaso.
 
 ## Marcadores do Toybox

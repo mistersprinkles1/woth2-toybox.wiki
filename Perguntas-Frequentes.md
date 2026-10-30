@@ -35,6 +35,9 @@ Você ainda não encontrou esse local no jogo. Para ver no mapa, ligue **Camadas
 - **Só rebanhos que editei** ou **Só rebanhos sem anotações escritas** está ligado.
 - Tem uma região escolhida. Volte para **Todas as regiões**.
 
+### Fui até um local de necessidade e não tem nada lá.
+O local existe. O jogo coloca os sinais dele (camas, pontos de alimentação e de água) em todos os locais, mas cada rebanho só usa um local de cada tipo, sorteado no seu save. Os outros só recebem animais depois de muita caça ali, ou nunca. Abra o seu save e o card do rebanho diz quais o seu rebanho usa: **o rebanho vem aqui**. Clique num local para ver onde ficam os sinais dele, como pontinhos. O ícone do local fica no meio deles, o que pode ser chão vazio, então vá até um pontinho. O local aparece no mapa do jogo quando você chega a uns 5 m de um sinal. No Rival você precisa estar quase em cima.
+
 ### Um rebanho aparece aqui mas não acho ele no jogo.
 Todo rebanho no mapa existe no jogo. Um rebanho só aparece no mapa do jogo depois que você acha um dos locais de necessidade dele. Cada rebanho tem seus próprios locais de alimentação, hidratação e descanso, e eles podem ficar longe do ícone do rebanho. Um rebanho tem 3 de cada tipo, mas só usa 1 de cada. Ele só vai para os outros 2 quando é muito caçado no local dele. Clique no rebanho para ver os 9. Os que você ainda não achou aparecem quando você liga **Camadas > Locais de necessidade que não achei**, numa cor mais escura. Com seu save carregado, os locais que o rebanho usa de verdade aparecem maiores. Confira os três tipos, não só hidratação.
 

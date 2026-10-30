@@ -35,6 +35,9 @@ You haven't found that zone in the game. To see it on the map, turn on **Layers 
 - **Only herds I've edited** or **Only herds without written notes** is on.
 - A region is picked. Set it back to **All regions**.
 
+### I went to a need zone and there's nothing there.
+The zone is real. The game puts its signs (beds, feeding and drinking spots) in every zone, but each herd only uses one zone of each kind, picked at random for your save. The others get animals only after heavy hunting there, or never. Open your save and the herd card says which ones your herd uses: **the herd goes here**. Click a zone to see where its signs are as small dots. The zone icon sits in the middle of them, which can be empty ground, so walk up to a dot. The zone shows on your in-game map once you're within about 5 m of a sign. On Rival you have to be almost standing on it.
+
 ### A herd shows here but I can't find it in the game.
 Every herd on the map is in the game. A herd only shows on the game's map once you find one of its need zones. Each herd has its own feeding, drinking and resting zones, and they can be far from the herd icon. A herd has 3 of each kind but only uses 1 of each. It moves to the other 2 only when it gets hunted hard there. Click the herd to see all 9. The ones you haven't found show when you turn on **Layers > Need zones I haven't found**, in a darker color. With your save loaded, the zones the herd really uses are drawn bigger. Check all three kinds, not just drinking.
 

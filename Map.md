@@ -143,7 +143,7 @@ Hover a herd to see a small pop-up with your notes. With a save loaded it also s
 | Click it again | Opens the herd card on the right. |
 | Right-click or Shift + click a herd | Opens the herd card straight away. |
 | Ctrl + click herds | Shows the need zones of several herds at once. |
-| Click a need zone | Picks that zone's herd and rings the zone in gold. |
+| Click a need zone | Picks that zone's herd, rings the zone in gold and shows where its signs are as small dots. |
 | Click empty ground | Clears the pick. |
 | Esc or ✕ | Closes the card. |
 

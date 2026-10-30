@@ -143,7 +143,7 @@ Passe o mouse num rebanho para ver uma janelinha com suas anotações. Com um sa
 | Clique de novo | Abre a ficha do rebanho à direita. |
 | Clique direito ou Shift + clique num rebanho | Abre a ficha do rebanho na hora. |
 | Ctrl + clique em rebanhos | Mostra os locais de necessidade de vários rebanhos ao mesmo tempo. |
-| Clique num local de necessidade | Escolhe o rebanho daquele local e marca o local com um anel dourado. |
+| Clique num local de necessidade | Escolhe o rebanho daquele local, marca o local com um anel dourado e mostra onde ficam os sinais dele, como pontinhos. |
 | Clique no chão vazio | Tira a escolha. |
 | Esc ou ✕ | Fecha a ficha. |
 
