@@ -54,7 +54,7 @@ Only harvests on that map and that day (UTC) count for dailies. The game has to 
 No. The Toybox is an unofficial fan-made tool, not made by or affiliated with THQ Nordic or Nine Rocks Games. Everything in it may be wrong or out of date after a game update. See something wrong? Send a **Correction** with **FEEDBACK**.
 
 ### Does it cost anything?
-No. It's free.
+No. It's free. If you'd like to support the project, you can [buy me a coffee](https://buymeacoffee.com/thebaadgoaty).
 
 ### How do I report a bug?
 **FEEDBACK** in the top bar, or **Settings > Send feedback**. Say what happened, what you clicked and what you expected. It shows up on the [Issues page](https://github.com/mistersprinkles1/woth2-toybox/issues).

@@ -54,7 +54,7 @@ Para os diários só contam coletas naquele mapa e naquele dia (UTC). O jogo pre
 Não. O Toybox é uma ferramenta não oficial feita por fã, não é feita pela THQ Nordic nem pela Nine Rocks Games nem tem ligação com elas. Tudo nele pode estar errado ou desatualizado depois de uma atualização do jogo. Viu algo errado? Mande uma **Correção** pelo **FEEDBACK**.
 
 ### Custa alguma coisa?
-Não. É grátis.
+Não. É grátis. Se quiser apoiar o projeto, você pode [me pagar um café](https://buymeacoffee.com/thebaadgoaty).
 
 ### Como aviso de um bug?
 **FEEDBACK** na barra de cima, ou **Ajustes › Enviar feedback**. Diga o que aconteceu, onde você clicou e o que esperava. Ele aparece na [página de Issues](https://github.com/mistersprinkles1/woth2-toybox/issues).
