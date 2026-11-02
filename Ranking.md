@@ -1,4 +1,4 @@
-[English](Leaderboard) · **Português (Brasil)**
+[English](Leaderboard) · [Deutsch](Leaderboard-de) · **Português (Brasil)**
 
 # Ranking
 

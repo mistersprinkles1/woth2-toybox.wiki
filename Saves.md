@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](Gerenciar-Saves)
+**English** · [Deutsch](Saves-de) · [Português (Brasil)](Gerenciar-Saves)
 
 # Saves
 

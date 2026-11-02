@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](Estatisticas)
+**English** · [Deutsch](Stats-de) · [Português (Brasil)](Estatisticas)
 
 # Stats
 

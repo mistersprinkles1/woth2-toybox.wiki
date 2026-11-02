@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](Mapa)
+**English** · [Deutsch](Map-de) · [Português (Brasil)](Mapa)
 
 # Map
 

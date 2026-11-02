@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](Rebanhos-Anotacoes-e-Marcadores)
+**English** · [Deutsch](Herd-Notes-and-Pins-de) · [Português (Brasil)](Rebanhos-Anotacoes-e-Marcadores)
 
 # Herd card, notes and pins
 

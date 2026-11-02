@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](Enciclopedia)
+**English** · [Deutsch](Encyclopedia-de) · [Português (Brasil)](Enciclopedia)
 
 # Encyclopedia
 

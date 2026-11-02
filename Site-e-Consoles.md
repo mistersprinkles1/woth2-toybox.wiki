@@ -1,4 +1,4 @@
-[English](Website-and-Consoles) · **Português (Brasil)**
+[English](Website-and-Consoles) · [Deutsch](Website-and-Consoles-de) · **Português (Brasil)**
 
 # Site e consoles
 

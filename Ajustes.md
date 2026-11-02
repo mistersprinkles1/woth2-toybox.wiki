@@ -1,4 +1,4 @@
-[English](Settings) · **Português (Brasil)**
+[English](Settings) · [Deutsch](Settings-de) · **Português (Brasil)**
 
 # Ajustes
 

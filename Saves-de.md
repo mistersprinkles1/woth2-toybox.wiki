@@ -1,0 +1,66 @@
+[English](Saves) · **Deutsch** · [Português (Brasil)](Gerenciar-Saves)
+
+# Spielstände
+
+Die Seite SPIELSTÄNDE hebt Kopien deines Spielstands von Way of the Hunter 2 auf, lässt dich zwischen Spielständen wechseln und einen neuen anfangen. Es gibt sie nur in der Windows-App, und nur wenn die Toybox einen Spielstand nutzt.
+
+> **Schließ erst das Spiel**, bevor du LADEN, SPIELSTAND IMPORTIEREN oder NEU ANFANGEN nutzt. Die Toybox macht das nicht, solange das Spiel läuft.
+>
+> **Schalte die Steam Cloud** für Way of the Hunter 2 **aus**, wenn du Spielstände wechselst, sonst legt Steam seine eigene Kopie zurück. Steam-Bibliothek › Rechtsklick auf Way of the Hunter 2 › Eigenschaften › Allgemein › Haken bei *Spielstände in der Steam Cloud speichern* entfernen.
+
+## GERADE IM SPIEL
+
+Der Spielstand, den das Spiel laden wird: dein Rang, dein Geld und wann zuletzt gespeichert wurde.
+
+| Button | Was er macht |
+|---|---|
+| **JETZT SICHERN** | Kopiert den Spielstand als *SaveData.bak* in denselben Ordner. Eine ältere .bak wird nie überschrieben. Um sie wieder zu nutzen, schließ das Spiel und benenn sie zurück in *SaveData.nrgs* um. |
+| **SPEICHERN IN „Name“** | Steht statt JETZT SICHERN da, sobald du eine benannte Kopie spielst. Schreibt den Spielstand des Spiels zurück in diese Kopie. |
+| **SPEICHERN UNTER…** | Behält den Spielstand als Kopie mit Namen, z. B. *Wapiti-Tour*. Ab dann schreibt SPEICHERN IN hinein. |
+| **EXPORTIEREN…** | Speichert eine Kopie, wo du willst, benannt mit Datum, Rang und Geld. |
+| **NEU ANFANGEN…** | Löscht deinen Spielstand, damit das Spiel einen ganz neuen anfängt. Deine anderen Kopien bleiben. Es fragt zweimal, und die Steam Cloud muss aus sein. |
+
+## So behältst du zwei Spielstände
+
+1. Schließ das Spiel. Drück **SPEICHERN UNTER…** und gib deinem Spielstand einen Namen.
+2. Drück **NEU ANFANGEN…** Der Spielstand im Spiel wird gelöscht (deine benannte Kopie bleibt).
+3. Starte das Spiel. Ohne Spielstand legt es einen ganz neuen an. Spiel, dann schließ das Spiel.
+4. Drück noch mal **SPEICHERN UNTER…** und gib dem neuen Spielstand einen Namen.
+5. Zum Wechseln: Schließ das Spiel, drück **SPEICHERN IN „Name“**, damit der gespielte erhalten bleibt, und nutze dann **LADEN** beim anderen.
+
+Lass die Steam Cloud für Way of the Hunter 2 die ganze Zeit aus.
+
+## DEINE GESICHERTEN KOPIEN
+
+Oben: **SPIELSTAND IMPORTIEREN…**, **AUSWÄHLEN** und **AUFRÄUMEN…**
+
+Die Liste hat drei Teile:
+- **DEINE SPIELSTÄNDE:** Kopien, die du benannt, umbenannt oder importiert hast.
+- **▸ AUTOMATISCHE BACKUPS:** Kopien, die die Toybox selbst gemacht hat, z. B. bevor ein anderer Spielstand geladen wurde. Nach Tag gruppiert.
+- **FÜR IMMER BEHALTEN:** der Original-Spielstand, falls es einen gibt. Er lässt sich nicht löschen.
+
+Jede Kopie zeigt ihren Namen (oder warum sie gemacht wurde), die Zeit, Rang und Geld und Abzeichen:
+- **● GERADE IM SPIEL:** Diese Kopie ist das, was gerade im Spiel ist.
+- **gleich wie der Spielstand des Spiels:** eine ältere Kopie, die genauso ist.
+- **SPEICHERN IN schreibt hierhin:** die Kopie, in die SPEICHERN IN schreibt.
+
+| Button | Was er macht |
+|---|---|
+| **LADEN** | Legt diese Kopie ins Spiel. Was gerade im Spiel ist, wird vorher als Kopie gesichert, du kannst also immer zurück. Dann starte das Spiel und lade deinen Spielstand. |
+| **LÖSCHEN** | Löscht die Kopie für immer (es fragt vorher). |
+| **⋯ › Eine Kopie exportieren …** | Speichert die Kopie, wo du willst. |
+| **⋯ › Umbenennen …** | Gibt ihr einen neuen Namen. Ihre Notizen gehen mit. |
+
+**AUSWÄHLEN** setzt ein Kästchen an jede Kopie, damit du mehrere auf einmal mit **EXPORTIEREN…** oder **LÖSCHEN** bearbeiten kannst. **ALLE** kreuzt alle an.
+
+**SPIELSTAND IMPORTIEREN…** wählt eine Spielstanddatei (.nrgs oder .bak) und legt sie ins Spiel. **Das überschreibt den Spielstand in deinem Spiel ohne Backup.** Nutze vorher JETZT SICHERN oder EXPORTIEREN, wenn du ihn behalten willst.
+
+**AUFRÄUMEN…** löscht die ältesten automatischen Backups und behält die neuesten 20. Es löscht nie eine Kopie, die du gemacht, umbenannt oder importiert hast, das Original oder die, die gerade im Spiel ist.
+
+Die Kopien liegen in `%LOCALAPPDATA%\woth2-toybox\backups`.
+
+## Notizen gehen mit dem Spielstand
+
+Deine Pins und Herdennotizen gehören zu dem Spielstand, den du spielst. Lädst du eine Kopie mit LADEN, siehst du die Notizen dieses Spielstands (*Notizen für „Wapiti-Tour“*). SPEICHERN UNTER nimmt deine Notizen in die neue Kopie mit, und eine umbenannte Kopie behält ihre Notizen.
+
+Deine eingetippten Trophäenpunkte und was du auf der Seite Statistik abhakst, gelten für jeden Spielstand.

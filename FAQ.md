@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](Perguntas-Frequentes)
+**English** · [Deutsch](FAQ-de) · [Português (Brasil)](Perguntas-Frequentes)
 
 # FAQ and problems
 

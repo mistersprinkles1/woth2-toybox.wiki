@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](Teclas-e-Controles)
+**English** · [Deutsch](Keys-and-Controls-de) · [Português (Brasil)](Teclas-e-Controles)
 
 # Keys and controls
 

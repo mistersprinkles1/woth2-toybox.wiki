@@ -15,6 +15,21 @@
 - [Keys and controls](Keys-and-Controls)
 - [FAQ and problems](FAQ)
 
+**Deutsch**
+- [Startseite](Home-de)
+- [Erste Schritte](Getting-Started-de)
+- [Website und Konsolen](Website-and-Consoles-de)
+- [Karte](Map-de)
+- [Herdenkarte, Notizen und Pins](Herd-Notes-and-Pins-de)
+- [Statistik](Stats-de)
+- [Enzyklopädie](Encyclopedia-de)
+- [Spielstände](Saves-de)
+- [Herausforderungen](Challenges-de)
+- [Bestenliste](Leaderboard-de)
+- [Einstellungen](Settings-de)
+- [Tasten und Steuerung](Keys-and-Controls-de)
+- [FAQ und Probleme](FAQ-de)
+
 **Português (Brasil)**
 - [Início](Inicio)
 - [Primeiros passos](Primeiros-Passos)

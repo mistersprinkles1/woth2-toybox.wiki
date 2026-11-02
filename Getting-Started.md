@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](Primeiros-Passos)
+**English** · [Deutsch](Getting-Started-de) · [Português (Brasil)](Primeiros-Passos)
 
 # Getting started
 

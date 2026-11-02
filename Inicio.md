@@ -1,4 +1,4 @@
-[English](Home) · **Português (Brasil)**
+[English](Home) · [Deutsch](Home-de) · **Português (Brasil)**
 
 # Wiki do WOTH2 Toybox
 

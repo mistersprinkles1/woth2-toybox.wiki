@@ -1,4 +1,4 @@
-[English](Challenges) · **Português (Brasil)**
+[English](Challenges) · [Deutsch](Challenges-de) · **Português (Brasil)**
 
 # Desafios
 

@@ -1,4 +1,4 @@
-[English](Herd-Notes-and-Pins) · **Português (Brasil)**
+[English](Herd-Notes-and-Pins) · [Deutsch](Herd-Notes-and-Pins-de) · **Português (Brasil)**
 
 # Ficha do rebanho, anotações e marcadores
 
