@@ -1,4 +1,4 @@
-**English** · [Deutsch](Challenges-de) · [Português (Brasil)](Desafios)
+**English** · [Deutsch](Challenges-de) · [Español (España)](Challenges-es) · [Español (Latinoamérica)](Challenges-la) · [Français](Challenges-fr) · [Italiano](Challenges-it) · [Polski](Challenges-pl) · [Português (Brasil)](Desafios) · [Русский](Challenges-ru) · [日本語](Challenges-ja) · [简体中文](Challenges-zhs) · [繁體中文](Challenges-zht)
 
 # Challenges
 

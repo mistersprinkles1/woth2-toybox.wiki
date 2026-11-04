@@ -1,4 +1,4 @@
-**English** · [Deutsch](Website-and-Consoles-de) · [Português (Brasil)](Site-e-Consoles)
+**English** · [Deutsch](Website-and-Consoles-de) · [Español (España)](Website-and-Consoles-es) · [Español (Latinoamérica)](Website-and-Consoles-la) · [Français](Website-and-Consoles-fr) · [Italiano](Website-and-Consoles-it) · [Polski](Website-and-Consoles-pl) · [Português (Brasil)](Site-e-Consoles) · [Русский](Website-and-Consoles-ru) · [日本語](Website-and-Consoles-ja) · [简体中文](Website-and-Consoles-zhs) · [繁體中文](Website-and-Consoles-zht)
 
 # Website and consoles
 

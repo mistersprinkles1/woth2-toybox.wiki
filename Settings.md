@@ -1,4 +1,4 @@
-**English** · [Deutsch](Settings-de) · [Português (Brasil)](Ajustes)
+**English** · [Deutsch](Settings-de) · [Español (España)](Settings-es) · [Español (Latinoamérica)](Settings-la) · [Français](Settings-fr) · [Italiano](Settings-it) · [Polski](Settings-pl) · [Português (Brasil)](Ajustes) · [Русский](Settings-ru) · [日本語](Settings-ja) · [简体中文](Settings-zhs) · [繁體中文](Settings-zht)
 
 # Settings
 
@@ -9,7 +9,7 @@
 | Setting | Choices | What it does |
 |---|---|---|
 | **Save file** | Find it · Pick a file… · No save | Where your save comes from. *Find it* uses the game's save on this PC. *Pick a file…* uses any .nrgs or .bak you choose. *No save* is for PlayStation and Xbox players: map, herds, zones, notes, encyclopedia. |
-| **Language** | Auto · English · Português (Brasil) | Auto uses your computer's or phone's language when the Toybox has it. |
+| **Language** | Auto · English · Deutsch · Español (España) · Español (Latinoamérica) · Français · Italiano · Polski · Português (Brasil) · Русский · 日本語 · 简体中文 · 繁體中文 | Auto uses your computer's or phone's language when the Toybox has it. |
 | **Theme** | Auto · Dark · Light | Auto goes dark or light with your computer or phone. |
 | **Units** | Meters · Yards and feet | Distances and heights on the map, in lists, on the ruler and in the encyclopedia's energy tables. |
 | **Interface size** | 85% to 200% | Makes every panel, button, icon and label bigger or smaller. |

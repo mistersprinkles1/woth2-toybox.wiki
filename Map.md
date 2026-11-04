@@ -1,4 +1,4 @@
-**English** · [Deutsch](Map-de) · [Português (Brasil)](Mapa)
+**English** · [Deutsch](Map-de) · [Español (España)](Map-es) · [Español (Latinoamérica)](Map-la) · [Français](Map-fr) · [Italiano](Map-it) · [Polski](Map-pl) · [Português (Brasil)](Mapa) · [Русский](Map-ru) · [日本語](Map-ja) · [简体中文](Map-zhs) · [繁體中文](Map-zht)
 
 # Map
 

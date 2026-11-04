@@ -1,4 +1,4 @@
-[English](Stats) · **Deutsch** · [Português (Brasil)](Estatisticas)
+[English](Stats) · **Deutsch** · [Español (España)](Stats-es) · [Español (Latinoamérica)](Stats-la) · [Français](Stats-fr) · [Italiano](Stats-it) · [Polski](Stats-pl) · [Português (Brasil)](Estatisticas) · [Русский](Stats-ru) · [日本語](Stats-ja) · [简体中文](Stats-zhs) · [繁體中文](Stats-zht)
 
 # Statistik
 

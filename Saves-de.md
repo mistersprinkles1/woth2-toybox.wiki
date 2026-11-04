@@ -1,4 +1,4 @@
-[English](Saves) · **Deutsch** · [Português (Brasil)](Gerenciar-Saves)
+[English](Saves) · **Deutsch** · [Español (España)](Saves-es) · [Español (Latinoamérica)](Saves-la) · [Français](Saves-fr) · [Italiano](Saves-it) · [Polski](Saves-pl) · [Português (Brasil)](Gerenciar-Saves) · [Русский](Saves-ru) · [日本語](Saves-ja) · [简体中文](Saves-zhs) · [繁體中文](Saves-zht)
 
 # Spielstände
 

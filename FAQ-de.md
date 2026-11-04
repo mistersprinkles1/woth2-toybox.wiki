@@ -1,4 +1,4 @@
-[English](FAQ) · **Deutsch** · [Português (Brasil)](Perguntas-Frequentes)
+[English](FAQ) · **Deutsch** · [Español (España)](FAQ-es) · [Español (Latinoamérica)](FAQ-la) · [Français](FAQ-fr) · [Italiano](FAQ-it) · [Polski](FAQ-pl) · [Português (Brasil)](Perguntas-Frequentes) · [Русский](FAQ-ru) · [日本語](FAQ-ja) · [简体中文](FAQ-zhs) · [繁體中文](FAQ-zht)
 
 # FAQ und Probleme
 

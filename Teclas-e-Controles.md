@@ -1,4 +1,4 @@
-[English](Keys-and-Controls) · [Deutsch](Keys-and-Controls-de) · **Português (Brasil)**
+[English](Keys-and-Controls) · [Deutsch](Keys-and-Controls-de) · [Español (España)](Keys-and-Controls-es) · [Español (Latinoamérica)](Keys-and-Controls-la) · [Français](Keys-and-Controls-fr) · [Italiano](Keys-and-Controls-it) · [Polski](Keys-and-Controls-pl) · **Português (Brasil)** · [Русский](Keys-and-Controls-ru) · [日本語](Keys-and-Controls-ja) · [简体中文](Keys-and-Controls-zhs) · [繁體中文](Keys-and-Controls-zht)
 
 # Teclas e controles
 

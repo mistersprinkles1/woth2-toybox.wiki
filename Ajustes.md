@@ -1,4 +1,4 @@
-[English](Settings) · [Deutsch](Settings-de) · **Português (Brasil)**
+[English](Settings) · [Deutsch](Settings-de) · [Español (España)](Settings-es) · [Español (Latinoamérica)](Settings-la) · [Français](Settings-fr) · [Italiano](Settings-it) · [Polski](Settings-pl) · **Português (Brasil)** · [Русский](Settings-ru) · [日本語](Settings-ja) · [简体中文](Settings-zhs) · [繁體中文](Settings-zht)
 
 # Ajustes
 
@@ -9,7 +9,7 @@
 | Ajuste | Opções | O que faz |
 |---|---|---|
 | **Arquivo de save** | Encontrar · Escolher arquivo… · Nenhum save | De onde vem o seu save. *Encontrar* usa o save do jogo neste PC. *Escolher arquivo…* usa qualquer .nrgs ou .bak que você escolher. *Nenhum save* é para quem joga no PlayStation e no Xbox: mapa, rebanhos, locais, anotações, enciclopédia. |
-| **Idioma** | Automático · English · Português (Brasil) | Automático usa o idioma do seu computador ou celular quando o Toybox tem ele. |
+| **Idioma** | Automático · English · Deutsch · Español (España) · Español (Latinoamérica) · Français · Italiano · Polski · Português (Brasil) · Русский · 日本語 · 简体中文 · 繁體中文 | Automático usa o idioma do seu computador ou celular quando o Toybox tem ele. |
 | **Tema** | Automático · Escuro · Claro | Automático fica escuro ou claro junto com o seu computador ou celular. |
 | **Unidades** | Metros · Jardas e pés | Distâncias e alturas no mapa, nas listas, na régua e nas tabelas de energia da enciclopédia. |
 | **Tamanho da interface** | 85% a 200% | Deixa todo painel, botão, ícone e texto maior ou menor. |

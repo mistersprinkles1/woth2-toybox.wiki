@@ -1,4 +1,4 @@
-[English](Keys-and-Controls) · **Deutsch** · [Português (Brasil)](Teclas-e-Controles)
+[English](Keys-and-Controls) · **Deutsch** · [Español (España)](Keys-and-Controls-es) · [Español (Latinoamérica)](Keys-and-Controls-la) · [Français](Keys-and-Controls-fr) · [Italiano](Keys-and-Controls-it) · [Polski](Keys-and-Controls-pl) · [Português (Brasil)](Teclas-e-Controles) · [Русский](Keys-and-Controls-ru) · [日本語](Keys-and-Controls-ja) · [简体中文](Keys-and-Controls-zhs) · [繁體中文](Keys-and-Controls-zht)
 
 # Tasten und Steuerung
 

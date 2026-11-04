@@ -1,4 +1,4 @@
-[English](Getting-Started) · **Deutsch** · [Português (Brasil)](Primeiros-Passos)
+[English](Getting-Started) · **Deutsch** · [Español (España)](Getting-Started-es) · [Español (Latinoamérica)](Getting-Started-la) · [Français](Getting-Started-fr) · [Italiano](Getting-Started-it) · [Polski](Getting-Started-pl) · [Português (Brasil)](Primeiros-Passos) · [Русский](Getting-Started-ru) · [日本語](Getting-Started-ja) · [简体中文](Getting-Started-zhs) · [繁體中文](Getting-Started-zht)
 
 # Erste Schritte
 

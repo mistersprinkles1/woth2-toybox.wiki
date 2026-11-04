@@ -1,4 +1,4 @@
-**English** · [Deutsch](Home-de) · [Português (Brasil)](Inicio)
+**English** · [Deutsch](Home-de) · [Español (España)](Home-es) · [Español (Latinoamérica)](Home-la) · [Français](Home-fr) · [Italiano](Home-it) · [Polski](Home-pl) · [Português (Brasil)](Inicio) · [Русский](Home-ru) · [日本語](Home-ja) · [简体中文](Home-zhs) · [繁體中文](Home-zht)
 
 # WOTH2 Toybox Wiki
 

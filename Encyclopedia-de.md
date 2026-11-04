@@ -1,4 +1,4 @@
-[English](Encyclopedia) · **Deutsch** · [Português (Brasil)](Enciclopedia)
+[English](Encyclopedia) · **Deutsch** · [Español (España)](Encyclopedia-es) · [Español (Latinoamérica)](Encyclopedia-la) · [Français](Encyclopedia-fr) · [Italiano](Encyclopedia-it) · [Polski](Encyclopedia-pl) · [Português (Brasil)](Enciclopedia) · [Русский](Encyclopedia-ru) · [日本語](Encyclopedia-ja) · [简体中文](Encyclopedia-zhs) · [繁體中文](Encyclopedia-zht)
 
 # Enzyklopädie
 

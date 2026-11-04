@@ -1,4 +1,4 @@
-**English** · [Deutsch](Herd-Notes-and-Pins-de) · [Português (Brasil)](Rebanhos-Anotacoes-e-Marcadores)
+**English** · [Deutsch](Herd-Notes-and-Pins-de) · [Español (España)](Herd-Notes-and-Pins-es) · [Español (Latinoamérica)](Herd-Notes-and-Pins-la) · [Français](Herd-Notes-and-Pins-fr) · [Italiano](Herd-Notes-and-Pins-it) · [Polski](Herd-Notes-and-Pins-pl) · [Português (Brasil)](Rebanhos-Anotacoes-e-Marcadores) · [Русский](Herd-Notes-and-Pins-ru) · [日本語](Herd-Notes-and-Pins-ja) · [简体中文](Herd-Notes-and-Pins-zhs) · [繁體中文](Herd-Notes-and-Pins-zht)
 
 # Herd card, notes and pins
 

@@ -1,4 +1,4 @@
-[English](Settings) · **Deutsch** · [Português (Brasil)](Ajustes)
+[English](Settings) · **Deutsch** · [Español (España)](Settings-es) · [Español (Latinoamérica)](Settings-la) · [Français](Settings-fr) · [Italiano](Settings-it) · [Polski](Settings-pl) · [Português (Brasil)](Ajustes) · [Русский](Settings-ru) · [日本語](Settings-ja) · [简体中文](Settings-zhs) · [繁體中文](Settings-zht)
 
 # Einstellungen
 
@@ -9,7 +9,7 @@
 | Einstellung | Auswahl | Was sie macht |
 |---|---|---|
 | **Spielstanddatei** | Finden · Datei wählen … · Kein Spielstand | Woher dein Spielstand kommt. *Finden* nimmt den Spielstand des Spiels auf diesem PC. *Datei wählen …* nimmt eine beliebige .nrgs oder .bak, die du aussuchst. *Kein Spielstand* ist für Spieler auf PlayStation und Xbox: Karte, Herden, Zonen, Notizen, Enzyklopädie. |
-| **Sprache** | Auto · English · Deutsch · Português (Brasil) | Auto nimmt die Sprache deines Computers oder Handys, wenn die Toybox sie hat. |
+| **Sprache** | Auto · English · Deutsch · Español (España) · Español (Latinoamérica) · Français · Italiano · Polski · Português (Brasil) · Русский · 日本語 · 简体中文 · 繁體中文 | Auto nimmt die Sprache deines Computers oder Handys, wenn die Toybox sie hat. |
 | **Design** | Auto · Dunkel · Hell | Auto wird dunkel oder hell, so wie dein Computer oder Handy. |
 | **Einheiten** | Meter · Yards und Fuß | Entfernungen und Höhen auf der Karte, in Listen, beim Lineal und in den Energietabellen der Enzyklopädie. |
 | **Größe der Oberfläche** | 85 % bis 200 % | Macht jedes Fenster, jeden Button, jedes Symbol und jede Beschriftung größer oder kleiner. |
