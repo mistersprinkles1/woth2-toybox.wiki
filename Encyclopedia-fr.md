@@ -77,7 +77,7 @@ Chaque animal que tu peux chasser, sous chaque carte où il vit. Chaque page a :
 - **Boutique : prix et niveaux :** chaque article de la boutique avec son prix et son niveau de déblocage. Tu peux trier et filtrer.
 - **Balistique :** chaque munition.
 - **Puissance :** ce qu'il faut pour chaque animal, et jusqu'à quelle distance chaque munition de carabine, de fusil de chasse, d'arc et d'arbalète en garde assez.
-- Les pages boutique du jeu : Armes, Munitions, Optiques, Accessoires, Appeaux, Leurres, Appâts olfactifs, Affûts et observatoires, Bâtons de tir, Sacs à dos, Tentes, Véhicules.
+- Les pages boutique du jeu : Armes, Munitions, Optiques, Accessoires, Appeaux, Leurres, Appâts olfactifs, Affûts et observatoires, Bâtons de tir, Sacs à dos, Tentes, Véhicules. Chaque arme affiche calibre, niveaux et animaux autorisés.
 
 ![Tableau de la boutique](images/enc-shop.png)
 

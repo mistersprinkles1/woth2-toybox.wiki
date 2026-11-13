@@ -77,7 +77,7 @@ Cada animal que puedes cazar, dentro de cada mapa en el que vive. Cada página t
 - **Tienda: precios y niveles:** cada objeto de la tienda con su precio y el nivel en que se desbloquea. Se puede ordenar y filtrar.
 - **Balística:** cada carga.
 - **Energía:** lo que necesita cada animal y hasta qué distancia cada carga de rifle, escopeta, arco y ballesta mantiene la suficiente.
-- Las páginas de la tienda del juego: Armas, Munición, Óptica, Accesorios, Reclamos, Señuelos, Atrayentes, Puestos de camuflaje y de caza, Soportes de tiro, Mochilas, Tiendas de campaña, Vehículos.
+- Las páginas de la tienda del juego: Armas, Munición, Óptica, Accesorios, Reclamos, Señuelos, Atrayentes, Puestos de camuflaje y de caza, Soportes de tiro, Mochilas, Tiendas de campaña, Vehículos. Cada arma muestra calibre, niveles y animales permitidos.
 
 ![Tabla de la tienda](images/enc-shop.png)
 

@@ -80,6 +80,8 @@ Trafia to na [stronę Issues](https://github.com/mistersprinkles1/woth2-toybox/i
 
 **WIKI: JAK WSZYSTKO DZIAŁA** otwiera tę wiki.
 
+**DOŁĄCZ DO DISCORDA** otwiera Discorda Toybox w przeglądarce.
+
 ## Dół strony
 
 Wersja Toyboxa, informacja, że to nieoficjalne narzędzie fanowskie, i **POKAŻ KOMUNIKAT PONOWNIE**.

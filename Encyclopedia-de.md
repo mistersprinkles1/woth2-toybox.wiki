@@ -77,7 +77,7 @@ Jedes Tier, das du jagen kannst, unter jeder Karte, auf der es lebt. Jede Seite 
 - **Shop: Preise und Stufen:** jeder Artikel im Shop mit Preis und Freischaltstufe. Sortier und filter ihn.
 - **Ballistik:** jede Ladung.
 - **Energie:** was jedes Tier braucht und wie weit jede Ladung für Gewehr, Schrotflinte, Bogen und Armbrust genug davon behält.
-- Die Shop-Seiten des Spiels: Waffen, Munition, Optik, Aufsätze, Lockrufer, Attrappen, Lockmittel, Jagdschirme und Hochsitze, Schießstöcke, Rucksäcke, Zelte, Fahrzeuge.
+- Die Shop-Seiten des Spiels: Waffen, Munition, Optik, Aufsätze, Lockrufer, Attrappen, Lockmittel, Jagdschirme und Hochsitze, Schießstöcke, Rucksäcke, Zelte, Fahrzeuge. Bei jeder Waffe stehen Kaliber, Stufen und Zulässige Tiere.
 
 ![Shop-Tabelle](images/enc-shop.png)
 

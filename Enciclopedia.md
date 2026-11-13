@@ -77,7 +77,7 @@ Todo animal que você pode caçar, dentro de cada mapa onde ele vive. Cada pági
 - **Loja: preços e níveis:** todo item da loja com preço e nível de liberação. Dá para ordenar e filtrar.
 - **Balística:** toda carga.
 - **Energia:** do que cada animal precisa, e até onde cada carga de rifle, espingarda, arco e besta mantém energia suficiente.
-- As páginas da loja do jogo: Armas, Munição, Óptica, Utilitários, Apitos, Chamarizes, Aromas atrativos, Abrigos e postos, Estativas, Mochilas, Barracas, Veículos.
+- As páginas da loja do jogo: Armas, Munição, Óptica, Utilitários, Apitos, Chamarizes, Aromas atrativos, Abrigos e postos, Estativas, Mochilas, Barracas, Veículos. Cada arma mostra calibre, graus e animais permitidos.
 
 ![Tabela da loja](images/enc-shop.png)
 

@@ -77,7 +77,7 @@ Ogni animale che puoi cacciare, sotto ogni mappa in cui vive. Ogni pagina ha:
 - **Negozio: prezzi e livelli:** ogni oggetto del negozio con prezzo e livello di sblocco. Puoi ordinarlo e filtrarlo.
 - **Balistica:** ogni munizione.
 - **Energia:** cosa serve a ogni animale, e fino a che distanza ogni munizione per fucile, fucile a canna liscia, arco e balestra ne ha abbastanza.
-- Le pagine del negozio del gioco: Armi, Munizioni, Ottiche, Accessori, Richiami, Esche, Esche profumate, Nascondigli e postazioni, Bastoni da tiro, Zaini, Tende, Veicoli.
+- Le pagine del negozio del gioco: Armi, Munizioni, Ottiche, Accessori, Richiami, Esche, Esche profumate, Nascondigli e postazioni, Bastoni da tiro, Zaini, Tende, Veicoli. Ogni arma mostra calibro, gradi e animali consentiti.
 
 ![Tabella del negozio](images/enc-shop.png)
 

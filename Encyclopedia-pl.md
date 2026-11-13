@@ -77,7 +77,7 @@ Każde zwierzę, na które można polować, pod każdą mapą, na której żyje.
 - **Sklep: ceny i poziomy:** każdy przedmiot ze sklepu z ceną i poziomem odblokowania. Można sortować i filtrować.
 - **Balistyka:** każdy nabój.
 - **Energia:** czego potrzebuje każde zwierzę i na jaką odległość każdy nabój do karabinu, strzelby, łuku i kuszy ma jej dość.
-- Strony sklepu z gry: Broń, Amunicja, Optyka, Dodatki, Wabiki dźwiękowe, Wabiki wizualne, Zapachy wabiące, Czatownie i ambony, Pastorały myśliwskie, Plecaki, Namioty, Pojazdy.
+- Strony sklepu z gry: Broń, Amunicja, Optyka, Dodatki, Wabiki dźwiękowe, Wabiki wizualne, Zapachy wabiące, Czatownie i ambony, Pastorały myśliwskie, Plecaki, Namioty, Pojazdy. Przy każdej broni widać: kaliber, poziomy i dozwolone zwierzęta.
 
 ![Tabela sklepu](images/enc-shop.png)
 

@@ -77,7 +77,7 @@ Every animal you can hunt, under each map it lives on. Each page has:
 - **Shop: prices and levels:** every shop item with price and unlock level. Sort and filter it.
 - **Ballistics:** every load.
 - **Energy:** what each animal needs, and how far each rifle, shotgun, bow and crossbow load keeps enough.
-- The game's shop pages: Weapons, Ammunition, Optics, Attachments, Callers, Decoys, Luring scents, Blinds and stands, Shooting sticks, Backpacks, Tents, Vehicles.
+- The game's shop pages: Weapons, Ammunition, Optics, Attachments, Callers, Decoys, Luring scents, Blinds and stands, Shooting sticks, Backpacks, Tents, Vehicles. Each weapon shows its caliber, tiers and permitted animals.
 
 ![Shop table](images/enc-shop.png)
 

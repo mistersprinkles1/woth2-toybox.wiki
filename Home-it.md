@@ -43,3 +43,5 @@ Non modifica mai il tuo gioco. Legge solo il tuo salvataggio.
 ## Hai trovato un bug o vuoi che venga aggiunto qualcosa?
 
 Premi **FEEDBACK** nella barra in alto (o **Impostazioni › INVIA FEEDBACK**). Finisce nella [pagina Issues](https://github.com/mistersprinkles1/woth2-toybox/issues).
+
+Per parlare di caccia, fare domande o proporre idee: il [Discord di Toybox](https://discord.gg/vCsrD4AVef) (pulsante **DISCORD** nella barra in alto, oppure **Impostazioni > Aiuto > UNISCITI AL DISCORD**).

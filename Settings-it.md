@@ -80,6 +80,8 @@ Viene pubblicato nella [pagina Issues](https://github.com/mistersprinkles1/woth2
 
 **WIKI: COME FUNZIONA TUTTO** apre questa wiki.
 
+**UNISCITI AL DISCORD** apre il Discord di Toybox nel browser.
+
 ## In fondo alla pagina
 
 La versione del Toybox, l'avviso che è uno strumento non ufficiale fatto da fan, e **MOSTRA DI NUOVO L'AVVISO**.

@@ -77,7 +77,7 @@ Todos los animales que puedes cazar, debajo de cada mapa donde viven. Cada pági
 - **Tienda: precios y niveles:** todo lo de la tienda con su precio y el nivel en que se desbloquea. Se puede ordenar y filtrar.
 - **Balística:** todas las municiones.
 - **Energía:** lo que necesita cada animal, y hasta qué distancia cada munición de rifle, escopeta, arco y ballesta mantiene suficiente.
-- Las páginas de la tienda del juego: Armas, Munición, Ópticas, Accesorios, Reclamos, Señuelos, Esencias, Escondites y puestos de caza, Bastones de tiro, Mochilas, Tiendas de campaña, Vehículos.
+- Las páginas de la tienda del juego: Armas, Munición, Ópticas, Accesorios, Reclamos, Señuelos, Esencias, Escondites y puestos de caza, Bastones de tiro, Mochilas, Tiendas de campaña, Vehículos. Cada arma muestra calibre, niveles y animales permitidos.
 
 ![Tabla de la tienda](images/enc-shop.png)
 
