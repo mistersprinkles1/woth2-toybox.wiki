@@ -27,6 +27,8 @@ Avec ta sauvegarde, le site a aussi Statistiques, le brouillard de guerre, tes p
 
 La première fois, il télécharge environ 36 Mo pour la lire. Ta sauvegarde reste dans ce navigateur. Elle ne se met pas à jour toute seule : après d'autres parties, importe-la de nouveau (**IMPORTER UNE SAUVEGARDE PLUS RÉCENTE…**). **OUBLIER MA SAUVEGARDE** la retire.
 
+Importer ta sauvegarde partage aussi tes abattages et une copie de ta sauvegarde sans ton nom de chasseur, pour aider à améliorer les scores de trophée. Aucun nom, compte ni Steam ID n'est envoyé. Tu peux le désactiver dans [Paramètres](Settings-fr#aide-à-améliorer-les-scores-de-trophée).
+
 Pour lire une sauvegarde, il faut un navigateur sur PC. Sur téléphone, la mémoire peut manquer.
 
 ### Tes notes sur le site
@@ -39,7 +41,7 @@ Ouvre un troupeau et clique sur **PARTAGER**. Ça copie un lien qui ouvre le Toy
 
 ### Obtenir l'appli
 
-**OBTENIR L'APPLI** dans la barre du haut télécharge l'appli Windows. Elle lit ta sauvegarde directement depuis le jeu, sans rien importer. Tes notes du site ne passent pas toutes seules : utilise la Sauvegarde cloud, ou EXPORTER sur la page Notes et IMPORTER dans l'appli.
+**OBTENIR L'APPLI** dans la barre du haut ouvre une fenêtre avec **TÉLÉCHARGER** (Windows) et **TÉLÉCHARGER POUR LINUX**. L'appli lit ta sauvegarde directement depuis le jeu, sans rien importer. Tes notes du site ne passent pas toutes seules : utilise la Sauvegarde cloud, ou EXPORTER sur la page Notes et IMPORTER dans l'appli.
 
 ## Sur téléphone ou tablette
 
@@ -48,11 +50,11 @@ Ouvre un troupeau et clique sur **PARTAGER**. Ça copie un lien qui ouvre le Toy
 - Appuie longuement sur la carte pour poser une épingle.
 - Un doigt pour déplacer, pince pour zoomer, tourne deux doigts pour faire pivoter (3D), deux doigts vers le haut ou le bas pour incliner (3D).
 - Touche la boussole pour revenir face au nord.
-- Pour donner ton avis : **Paramètres › Donner mon avis**.
+- La barre du haut est plus courte sur téléphone. Pour donner ton avis : **Paramètres › Donner mon avis**. Le wiki, le Discord et le mod pour le jeu sont dans **Paramètres › Aide**.
 
 ## PlayStation et Xbox
 
-Les sauvegardes console ne peuvent pas être lues, mais tout le reste marche. Utilise le site, ou dans l'appli Windows choisis **JE JOUE SUR CONSOLE** (ou **Paramètres › Fichier de sauvegarde › Pas de sauvegarde**). Prends tes notes pendant tes repérages, coche toi-même les défis et les trophées, et regarde les troupeaux, les routines et les zones de besoin pendant que tu joues.
+Les sauvegardes console ne peuvent pas être lues, mais tout le reste marche. Utilise le site, ou dans l'appli choisis **JE JOUE SUR CONSOLE** (ou **Paramètres › Fichier de sauvegarde › Pas de sauvegarde**). Prends tes notes pendant tes repérages, coche toi-même les défis et les trophées, et regarde les troupeaux, les routines et les zones de besoin pendant que tu joues.
 
 ## Appli ou site ?
 
@@ -61,6 +63,6 @@ Les sauvegardes console ne peuvent pas être lues, mais tout le reste marche. Ut
 | Lit ta sauvegarde | Tout seul | Il faut l'importer |
 | Suit le jeu | Oui | Il faut réimporter |
 | Page Sauvegardes (sauvegardes de secours, copies) | Oui | Non |
-| Classement | Oui | Il faut l'appli |
+| Classement | Oui | Il faut l'appli Toybox ou le mod Toybox Stats sur le PC où tu joues |
 | Téléphones | Non | Oui |
 | Lien PARTAGER d'un troupeau | Non | Oui |

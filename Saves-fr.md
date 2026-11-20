@@ -2,7 +2,7 @@
 
 # Sauvegardes
 
-La page SAUVEGARDES garde des copies de ta sauvegarde de Way of the Hunter 2, te permet de passer d'une sauvegarde à l'autre et d'en commencer une nouvelle. Elle n'existe que dans l'appli Windows, et seulement quand le Toybox utilise une sauvegarde.
+La page SAUVEGARDES garde des copies de ta sauvegarde de Way of the Hunter 2, te permet de passer d'une sauvegarde à l'autre et d'en commencer une nouvelle. Elle n'existe que dans l'appli, pas sur le site web, et seulement quand le Toybox utilise une sauvegarde.
 
 > **Ferme d'abord le jeu** avant CHARGER, IMPORTER UNE SAUVEGARDE ou REPARTIR DE ZÉRO. Le Toybox ne les fait pas pendant que le jeu tourne.
 >
@@ -30,13 +30,15 @@ La sauvegarde que le jeu va charger : ton rang, ton argent et la date de la dern
 
 Laisse Steam Cloud désactivé pour Way of the Hunter 2 tout du long.
 
+Ces étapes sont aussi dans l'appli, sous **▸ COMMENT GARDER DEUX SAUVEGARDES** sur la page Sauvegardes.
+
 ## TES COPIES
 
 En haut : **IMPORTER UNE SAUVEGARDE…**, **SÉLECTIONNER** et **NETTOYER…**
 
 La liste a trois parties :
 - **TES SAUVEGARDES :** les copies que tu as nommées, renommées ou importées.
-- **▸ SAUVEGARDES AUTOMATIQUES :** les copies que le Toybox a faites tout seul, par exemple avant de charger une autre sauvegarde. Groupées par jour.
+- **▸ SAUVEGARDES AUTOMATIQUES (N) :** les copies que le Toybox a faites tout seul, par exemple avant de charger une autre sauvegarde. Clique dessus pour ouvrir la liste. Groupées par jour. Les 10 plus récentes s'affichent, **AFFICHER LES N PLUS ANCIENS** montre le reste.
 - **GARDÉ POUR DE BON :** la sauvegarde d'origine, s'il y en a une. Elle ne peut pas être supprimée.
 
 Chaque copie montre son nom (ou pourquoi elle a été faite), l'heure, le rang et l'argent, et des badges :
@@ -46,7 +48,7 @@ Chaque copie montre son nom (ou pourquoi elle a été faite), l'heure, le rang e
 
 | Bouton | Ce qu'il fait |
 |---|---|
-| **CHARGER** | Met cette copie dans le jeu. Ce qui est dans le jeu en ce moment est d'abord gardé comme copie, donc tu peux toujours revenir en arrière. Ensuite, lance le jeu et charge ta sauvegarde. |
+| **CHARGER** | Met cette copie dans le jeu. Ce qui est dans le jeu en ce moment est d'abord gardé comme copie, donc tu peux toujours revenir en arrière. Ensuite, lance le jeu et charge ta sauvegarde. Sur la copie qui est déjà dans le jeu, le bouton affiche **DANS LE JEU** et on ne peut pas cliquer dessus. Pareil pour une copie plus ancienne qui est identique à la sauvegarde du jeu. |
 | **SUPPRIMER** | Supprime la copie pour de bon (il demande d'abord). |
 | **⋯ › Exporter une copie…** | Enregistre la copie où tu veux. |
 | **⋯ › Renommer…** | Lui donne un nouveau nom. Ses notes la suivent. |

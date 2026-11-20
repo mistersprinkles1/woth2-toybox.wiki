@@ -12,13 +12,13 @@ Nigdy nie zmienia twojej gry. Tylko czyta twój zapis.
 
 ## Dwa sposoby korzystania
 
-| | **Aplikacja Toybox (Windows)** | **Strona** |
+| | **Aplikacja Toybox (Windows i Linux)** | **Strona** |
 |---|---|---|
 | Gdzie | [Pobierz z Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest) | [woth2toybox.com](https://woth2toybox.com) |
 | Czyta twój zapis | Sama, za każdym razem, gdy gra zapisuje | Tylko gdy go zaimportujesz |
 | Działa dla PlayStation i Xbox | Tak (tryb bez zapisu) | Tak |
 | Telefony i tablety | Nie | Tak |
-| Aktualizacje | Aktualizuje się sama | Zawsze najnowsza |
+| Aktualizacje | Windows: aktualizuje się sama. Linux: daje znać, a ty ją pobierasz | Zawsze najnowsza |
 
 ## Strony
 

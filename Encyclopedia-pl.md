@@ -51,7 +51,7 @@ Jak działają punkty, gwiazdki i starzenie się.
 
 ### ZWIERZĘTA
 Każde zwierzę, na które można polować, pod każdą mapą, na której żyje. Każda strona ma:
-- opis z gry i **W skrócie** (poziom, pora aktywności, wielkość, prędkość maksymalna, waga, najstarszy wiek)
+- opis z gry i **W skrócie** (poziom, pora aktywności, zachowanie, trudność polowania, wysokość i długość, prędkość maksymalna, największa waga samców i samic, najstarszy wiek)
 - Wygląd i Polowanie
 - **Zmysły:** zasięg wzroku, słuchu i węchu
 - **Mięso i PD:** cena, najlepsza sprzedaż, PD
@@ -67,7 +67,7 @@ Każde zwierzę, na które można polować, pod każdą mapą, na której żyje.
 - **Nowa Laurencja, Rezerwat Kilimaya, Siedziba Hearth i Hunt:** każdy teren z jego zwierzętami, startem stada i limitem stada.
 
 ### PORADNIKI
-- **Aktualizacje gry:** informacje o aktualizacjach i lista znanych problemów.
+- **Aktualizacje gry:** oficjalna lista znanych problemów, oficjalny plan rozwoju i opisy zmian każdej aktualizacji gry (od 1.1 do 1.5).
 - **Poradniki łowieckie:** Czołówka, Sprzedaż sprzętu, DLC, Jak zwierzęta cię zauważają, Gdzie strzelać, Pieniądze i PD za ubicie, Dobrze wiedzieć, Porady łowieckie.
 - Poradniki z samej gry: podchód, polowanie z zasiadki, polowanie z podchodu, polowanie na ptaki, przygotowanie polowania, szukanie zwierząt i podchodzenie do nich, celowanie, tropienie po krwi, odstrzał selekcyjny, rzadkie umaszczenia, foxhound i nie tylko.
 

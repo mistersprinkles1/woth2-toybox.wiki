@@ -43,7 +43,7 @@ Garde la trace des animaux que tu as vus dans ce troupeau.
 - Dès qu'un troupeau a 4 membres ou plus, tu as une case de recherche : *Chercher dans ce troupeau : condition, âge, un mot…* Un nombre trouve la condition à 2 près.
 
 Touche un membre pour ouvrir sa fiche :
-- **Sexe**, **Âge** (avec − et +), **Condition physique** (de 0 à 100, comme l'affiche l'Instinct de chasseur), étoiles de **Trophée**, **Pelage** (Normal, Albinos, Leucistique, Mélanique, Érythrique, Pie).
+- **Sexe**, **Âge** (avec − et +), **Condition physique** (de 0 à 100, comme l'affiche l'Instinct de chasseur), étoiles de **Trophée**, **Pelage** (Normal, Albinos, Leucistique, Mélanique, Érythrique, Pie). À côté de l'âge, il est écrit combien d'années il reste à l'animal, comme *ans · encore 3 (année 20)*, ou *ans · sa dernière année*.
 - **Me le rappeler dans sa dernière année**.
 - *Une note dessus (facultatif) : bois, boiterie, où tu l'as vu…*
 - **ENREGISTRER** ou **ANNULER**.
@@ -83,6 +83,7 @@ Chaque troupeau n'utilise qu'une zone de chaque sorte, tirée au hasard pour ta 
   - **RAREMENT :** là où ils vont quand la pression de chasse est trop forte sur la zone habituelle. Elle rapetisse.
   - Une couleur plus douce veut dire que ça vient de ta sauvegarde ou d'une autre zone que tu as marquée SOUVENT.
 - Les zones de secours sont plus petites sur la carte. Les zones que le troupeau n'utilise jamais sont petites et pâles.
+- **Calques › Points utilisés souvent** et **Points utilisés rarement** les affichent ou les cachent sur la carte. Voir [Calques](Map-fr#page-calques).
 - Les oiseaux vont dans n'importe laquelle de leurs zones au hasard.
 
 ## Épingles Toybox
@@ -109,9 +110,10 @@ La page NOTES à gauche liste tout ce que tu as écrit sur cette carte.
 - **Rechercher dans tes notes : albinos, 4 étoiles, condition > 80…** utilise la même recherche que la [page ESPÈCES](Map-fr#ce-que-la-recherche-comprend).
 - Filtres : **Tout, Troupeaux, Animaux, Épingles, Rappels, ★ 4+, Rare, Atypique, Dernière année, Sans âge / cond.**, plus tes autres tags.
 - **Tri :** Le plus proche, Meilleures étoiles, Meilleure condition, Le plus vieux, Dernière année d'abord, Le plus récent, A–Z.
-- Clique sur un troupeau pour y aller et ouvrir sa fiche. Clique sur un animal pour l'ouvrir dans son troupeau. Clique sur une épingle pour l'ouvrir.
+- Clique sur un troupeau pour y aller et ouvrir sa fiche. Clique sur un animal pour l'ouvrir dans son troupeau. Clique sur une épingle pour l'ouvrir. Le **✕** à côté d'une épingle la supprime tout de suite.
 - **EFFACER N ANCIENS RECORDS…** retire les membres prélevés, morts ou archivés il y a 3 ans ou plus.
 - **EXPORTER…** enregistre toutes tes notes dans un fichier. **IMPORTER…** ajoute des notes depuis un fichier. Rien de ce que tu as n'est supprimé.
+- **EFFACER…** efface les notes de cette carte. Choisis **NOTES DE TROUPEAU ET ÉPINGLES**, **NOTES DE TROUPEAU SEULEMENT** ou **ÉPINGLES SEULEMENT**. Il redemande une fois, et c'est impossible de revenir en arrière, alors exporte d'abord si tu veux une copie. Ta sauvegarde n'est pas touchée.
 
 Pour une sauvegarde complète avec tes paramètres aussi, utilise **Paramètres › Tes infos**. Pour avoir tes notes sur plusieurs PC ou téléphones, utilise la [Sauvegarde cloud](Settings-fr#sauvegarde-cloud).
 

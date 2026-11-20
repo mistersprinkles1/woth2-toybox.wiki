@@ -18,6 +18,8 @@
 | **Spoilers** | Difuminar · Mostrar siempre | Las páginas de la enciclopedia sobre cómo funciona el juego por dentro quedan borrosas hasta que les haces clic. |
 | **Vista del mapa** | La última vista que usé · 3D · 2D | 2D o 3D al abrir la app. |
 
+En el sitio web, la fila **Archivo de guardado** tiene **IMPORTAR MI PARTIDA…** en su lugar (y después **IMPORTAR UNA PARTIDA MÁS NUEVA…** y **OLVIDAR MI PARTIDA**). Mira [Sitio web y consolas](Website-and-Consoles-la#importa-tu-partida-jugadores-de-pc).
+
 Los interruptores de las capas del mapa (CAPAS a la izquierda) se quedan como los dejes.
 
 ## Tu información
@@ -47,6 +49,7 @@ Guarda tus pines y notas de manadas en la nube y tenlos en todos tus celulares y
 - Tus notas quedan cerradas con el código, así que nadie más las puede leer. Sin el código no se puede abrir la copia de la nube, ni siquiera nosotros.
 - Si dos aparatos cambiaron cosas al mismo tiempo, se quedan los dos cambios.
 - ¿Celular nuevo, o se borraron los datos del navegador? Escribe el código otra vez y tus notas vuelven.
+- **USAR UN CÓDIGO…** pasa este aparato al código de tu otro celular o computadora.
 - **DESACTIVAR AQUÍ** lo apaga en este aparato. Tus notas se quedan aquí, y la copia de la nube se queda para tus otros aparatos.
 
 La línea debajo de la tarjeta dice qué está haciendo: *Guardando…*, *Guardado en la nube*, *Sin conexión - se va a intentar de nuevo*, etc.
@@ -60,6 +63,13 @@ Tus abatidos y tu partida ayudan a mejorar las puntuaciones de trofeo para todos
 - Una vez al día, una copia de tu partida sin tu nombre de cazador.
 
 No se envía ningún nombre, cuenta ni Steam ID. Esto no tiene nada que ver con el [Ranking](Leaderboard-la).
+
+## Actualizaciones
+
+Dice qué versión tienes.
+
+- **BUSCAR ACTUALIZACIONES** busca una versión nueva en el momento. No está en el sitio web, que siempre es la versión más nueva.
+- **NOVEDADES** muestra qué cambió, versión por versión (igual que en la barra de arriba).
 
 ## Enviar comentarios
 
@@ -81,6 +91,8 @@ Se publica en la [página de Issues](https://github.com/mistersprinkles1/woth2-t
 **WIKI: CÓMO FUNCIONA TODO** abre esta wiki.
 
 **ÚNETE AL DISCORD** abre el Discord de Toybox en tu navegador.
+
+**MOD DEL JUEGO: DESCARGAR** abre la descarga de Toybox Stats, el mod que pone tu libro de caza dentro del juego, con los pasos para instalarlo.
 
 ## Abajo de la página
 

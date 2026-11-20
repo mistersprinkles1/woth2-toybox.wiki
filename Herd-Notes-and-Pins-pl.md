@@ -43,7 +43,7 @@ Zapisuj zwierzęta, które widzisz w tym stadzie.
 - Gdy stado ma 4 członków lub więcej, pojawia się pole wyszukiwania: *Szukaj w tym stadzie: kondycja, wiek, słowo…* Liczba znajduje kondycję z dokładnością do 2.
 
 Dotknij członka stada, żeby otworzyć jego edytor:
-- **Płeć**, **Wiek** (z − i +), **Kondycja** (od 0 do 100, tak jak pokazuje ją Zmysł łowcy), gwiazdki **Trofeum**, **Umaszczenie** (Normalny, Albinotyczne, Leucystyczne, Melanistyczne, Erytryczne, Łaciate).
+- **Płeć**, **Wiek** (z − i +), **Kondycja** (od 0 do 100, tak jak pokazuje ją Zmysł łowcy), gwiazdki **Trofeum**, **Umaszczenie** (Normalny, Albinotyczne, Leucystyczne, Melanistyczne, Erytryczne, Łaciate). Obok wieku pisze, ile lat zwierzęciu zostało, np. *l. · jeszcze 3 (rok 20)* albo *l. · jego ostatni rok*.
 - **Przypomnij mi w jego ostatnim roku**.
 - *Notatka (opcjonalnie): poroże, kulenie, gdzie je widziano…*
 - **ZAPISZ** albo **ANULUJ**.
@@ -83,6 +83,7 @@ Każde stado używa tylko jednej strefy każdego rodzaju, wylosowanej dla twojeg
   - **RZADKO:** tam idą, gdy w zwykłej jest za duża presja łowiecka. Robi się mniejsza.
   - Bledszy kolor znaczy, że informacja pochodzi z twojego zapisu albo z innej strefy oznaczonej jako CZĘSTO.
 - Strefy zapasowe są na mapie mniejsze. Strefy, których stado nigdy nie używa, są małe i blade.
+- **Warstwy › Miejsca używane często** i **Miejsca używane rzadko** pokazują je lub chowają na mapie. Zobacz [Warstwy](Map-pl#strona-warstwy).
 - Ptaki odwiedzają swoje strefy losowo.
 
 ## Pinezki Toyboxa
@@ -109,9 +110,10 @@ Strona NOTATKI po lewej wypisuje wszystko, co zapisujesz na tej mapie.
 - **Szukaj w notatkach: albinos, 4 gwiazdki, kondycja > 80…** działa tak samo jak wyszukiwarka na [stronie GATUNKI](Map-pl#co-rozumie-wyszukiwarka).
 - Filtry: **Wszystko, Stada, Zwierzęta, Pinezki, Przypomnienia, ★ 4+, Rzadkie, Niestandardowe, Ostatni rok, Bez wieku / kond.**, a do tego twoje pozostałe tagi.
 - **Sortuj:** Najbliższe, Najwięcej gwiazdek, Najlepsza kondycja, Najstarsze, Najpierw ostatni rok, Najnowsze, A–Z.
-- Kliknij stado, żeby tam polecieć i otworzyć jego kartę. Kliknij zwierzę, żeby otworzyć je w jego stadzie. Kliknij pinezkę, żeby ją otworzyć.
+- Kliknij stado, żeby tam polecieć i otworzyć jego kartę. Kliknij zwierzę, żeby otworzyć je w jego stadzie. Kliknij pinezkę, żeby ją otworzyć. **✕** obok pinezki usuwa ją od razu.
 - **WYCZYŚĆ N STARYCH WPISÓW…** usuwa członków stad pozyskanych, padłych albo zarchiwizowanych 3 lub więcej lat temu.
 - **EKSPORTUJ…** zapisuje wszystkie twoje notatki do pliku. **IMPORTUJ…** dodaje notatki z pliku. Nic z tego, co masz, nie znika.
+- **WYCZYŚĆ…** kasuje notatki z tej mapy. Wybierz **NOTATKI O STADACH I PINEZKI**, **TYLKO NOTATKI O STADACH** albo **TYLKO PINEZKI**. Pyta jeszcze raz i nie da się tego cofnąć, więc najpierw zrób eksport, jeśli chcesz mieć kopię. Twój zapis gry zostaje nietknięty.
 
 Pełną kopię razem z ustawieniami zrobisz w **Ustawienia › Twoje dane**. Żeby mieć notatki na więcej niż jednym komputerze albo telefonie, użyj [Zapisu w chmurze](Settings-pl#zapis-w-chmurze).
 

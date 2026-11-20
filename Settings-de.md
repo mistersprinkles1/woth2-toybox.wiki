@@ -18,6 +18,8 @@
 | **Spoiler** | Verschwimmen lassen · Immer anzeigen | Seiten der Enzyklopädie darüber, wie das Spiel unter der Haube funktioniert, bleiben verschwommen, bis du draufklickst. |
 | **Kartenansicht** | Die Ansicht, die ich zuletzt benutzt habe · 3D · 2D | 2D oder 3D beim Start der App. |
 
+Auf der Website hat die Zeile **Spielstanddatei** stattdessen **MEINEN SPIELSTAND IMPORTIEREN…** (danach **NEUEREN SPIELSTAND IMPORTIEREN…** und **MEINEN SPIELSTAND VERGESSEN**). Siehe [Website und Konsolen](Website-and-Consoles-de#deinen-spielstand-importieren-pc-spieler).
+
 Die Schalter der Kartenebenen (EBENEN links) bleiben so, wie du sie gesetzt hast.
 
 ## Deine Daten
@@ -47,6 +49,7 @@ Hab deine Pins und Herdennotizen in der Cloud und damit auf jedem Handy und PC. 
 - Deine Notizen sind mit dem Code verschlüsselt, also kann sie niemand sonst lesen. Ohne den Code lässt sich die Cloud-Kopie nicht öffnen, nicht mal von uns.
 - Wenn zwei Geräte gleichzeitig etwas geändert haben, bleiben beide Änderungen erhalten.
 - Neues Handy, oder der Browser wurde geleert? Tipp den Code noch mal ein, und deine Notizen sind wieder da.
+- **CODE BENUTZEN…** stellt dieses Gerät auf den Code von deinem anderen Handy oder PC um.
 - **HIER AUSSCHALTEN** stoppt es auf diesem Gerät. Deine Notizen bleiben hier, und die Cloud-Kopie bleibt für deine anderen Geräte.
 
 Die Zeile unter dem Feld sagt, was gerade passiert: *Wird gespeichert…*, *In der Cloud gespeichert*, *Offline - neuer Versuch folgt* und so weiter.
@@ -60,6 +63,13 @@ Deine Abschüsse und dein Spielstand helfen, die Trophäenpunkte für alle besse
 - Einmal am Tag eine Kopie deines Spielstands, aus der dein Jägername entfernt ist.
 
 Kein Name, kein Konto und keine Steam-ID werden gesendet. Das hat nichts mit der [Bestenliste](Leaderboard-de) zu tun.
+
+## Updates
+
+Zeigt, welche Version du hast.
+
+- **NACH UPDATES SUCHEN** sucht sofort nach einer neuen Version. Nicht auf der Website, die ist immer die neueste.
+- **NEUIGKEITEN** zeigt, was sich geändert hat, Version für Version (wie in der oberen Leiste).
 
 ## Feedback senden
 
@@ -81,6 +91,8 @@ Es wird auf der [Issues-Seite](https://github.com/mistersprinkles1/woth2-toybox/
 **WIKI: WIE ALLES FUNKTIONIERT** öffnet dieses Wiki.
 
 **DEM DISCORD BEITRETEN** öffnet den Toybox-Discord im Browser.
+
+**MOD IM SPIEL: HERUNTERLADEN** öffnet den Download für Toybox Stats, die Mod, die dein Jagdbuch ins Spiel bringt, mit den Schritten zum Einbauen.
 
 ## Unten auf der Seite
 

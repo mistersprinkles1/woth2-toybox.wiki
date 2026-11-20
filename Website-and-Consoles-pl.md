@@ -27,6 +27,8 @@ Z twoim zapisem strona dostaje też Statystyki, mgłę wojny, twoje pozyskania, 
 
 Za pierwszym razem pobiera około 36 MB, żeby go odczytać. Twój zapis zostaje w tej przeglądarce. Nie aktualizuje się sam: po kolejnych polowaniach zaimportuj go ponownie (**IMPORTUJ NOWSZY ZAPIS…**). **ZAPOMNIJ MÓJ ZAPIS** go usuwa.
 
+Import zapisu udostępnia też twoje pozyskania i kopię zapisu z usuniętym imieniem myśliwego, żeby punktacja trofeów była lepsza. Nie są wysyłane żadne imiona, konta ani Steam ID. Możesz to wyłączyć w [Ustawieniach](Settings-pl#pomóż-ulepszyć-punktację-trofeów).
+
 Do odczytu zapisu potrzebna jest przeglądarka na komputerze. Na telefonie może zabraknąć pamięci.
 
 ### Twoje notatki na stronie
@@ -39,7 +41,7 @@ Otwórz stado i kliknij **UDOSTĘPNIJ**. Kopiuje to link, który otwiera Toybox 
 
 ### Pobierz aplikację
 
-**POBIERZ APLIKACJĘ** na górnym pasku pobiera aplikację na Windows. Czyta ona twój zapis prosto z gry, bez importowania. Notatki ze strony nie przenoszą się same: użyj Zapisu w chmurze albo EKSPORTUJ… na stronie Notatki i IMPORTUJ… w aplikacji.
+**POBIERZ APLIKACJĘ** na górnym pasku otwiera kartę z **POBIERZ** (Windows) i **POBIERZ DLA LINUKSA**. Aplikacja czyta twój zapis prosto z gry, bez importowania. Notatki ze strony nie przenoszą się same: użyj Zapisu w chmurze albo EKSPORTUJ… na stronie Notatki i IMPORTUJ… w aplikacji.
 
 ## Na telefonie albo tablecie
 
@@ -48,11 +50,11 @@ Otwórz stado i kliknij **UDOSTĘPNIJ**. Kopiuje to link, który otwiera Toybox 
 - Przytrzymaj palec na mapie, żeby postawić pinezkę.
 - Jeden palec przesuwa, szczypanie przybliża, obrót dwoma palcami obraca (3D), dwa palce w górę lub w dół pochylają widok (3D).
 - Dotknij kompasu, żeby ustawić widok na północ.
-- Opinie wyślesz przez **Ustawienia › Wyślij opinię**.
+- Na telefonie górny pasek jest krótszy. Opinie wyślesz przez **Ustawienia › Wyślij opinię**. Wiki, Discord i mod do gry są w **Ustawienia › Pomoc**.
 
 ## PlayStation i Xbox
 
-Zapisów z konsoli nie da się odczytać, ale cała reszta działa. Skorzystaj ze strony albo w aplikacji na Windows wybierz **GRAM NA KONSOLI** (lub **Ustawienia › Plik zapisu › Brak zapisu**). Rób notatki podczas zwiadu, odhaczaj ręcznie wyzwania i trofea i sprawdzaj stada, ich rytm dnia i strefy potrzeb w trakcie gry.
+Zapisów z konsoli nie da się odczytać, ale cała reszta działa. Skorzystaj ze strony albo w aplikacji wybierz **GRAM NA KONSOLI** (lub **Ustawienia › Plik zapisu › Brak zapisu**). Rób notatki podczas zwiadu, odhaczaj ręcznie wyzwania i trofea i sprawdzaj stada, ich rytm dnia i strefy potrzeb w trakcie gry.
 
 ## Aplikacja czy strona?
 
@@ -61,6 +63,6 @@ Zapisów z konsoli nie da się odczytać, ale cała reszta działa. Skorzystaj z
 | Czyta twój zapis | Sama | Trzeba go zaimportować |
 | Nadąża za grą | Tak | Importuj ponownie |
 | Strona Zapisy (kopie zapasowe, kopie) | Tak | Nie |
-| Ranking | Tak | Potrzebna aplikacja |
+| Ranking | Tak | Potrzebna aplikacja Toybox albo mod Toybox Stats na komputerze, na którym grasz |
 | Telefony | Nie | Tak |
 | Link UDOSTĘPNIJ do stada | Nie | Tak |

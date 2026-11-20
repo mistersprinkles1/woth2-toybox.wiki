@@ -4,7 +4,7 @@
 
 Metti la tua caccia a confronto con quella degli altri cacciatori del Toybox: punti sfida, più prede, tiri più lunghi, trofei più pesanti e migliori di ogni specie, e altro. Partecipare è una tua scelta.
 
-Le classifiche vengono calcolate dal diario di caccia nel tuo salvataggio, quindi serve l'app Toybox sul PC dove giochi.
+Le classifiche vengono calcolate dal diario di caccia nel tuo salvataggio, quindi serve l'app Toybox o la mod Toybox Stats sul PC dove giochi. Con la mod puoi partecipare direttamente nel gioco, senza l'app.
 
 ## Partecipare
 
@@ -24,7 +24,9 @@ Ogni account Steam ha un posto. Se ce l'ha già un altro dei tuoi cacciatori, il
 
 In alto: **IN CLASSIFICA COME** il tuo nome, il tuo rango e titolo, e la tua posizione nei punti sfida di questa stagione (*#3 su 11 · 70 punti stagione*).
 
-Gruppi: **RECORD, CACCIA, SPECIE, ARMI, SFIDE, TROFEI**. Quasi tutte le classifiche hanno **GENERALE** e **QUESTA STAGIONE**.
+Gruppi: **RECORD, CACCIA, SPECIE, ARMI, SFIDE, TROFEI**. Quasi tutte le classifiche hanno **GENERALE** e **QUESTA STAGIONE**, e ogni classifica ha un lato **VANILLA** e un lato **MODDATO** (vedi [Vanilla e Moddato](#vanilla-e-moddato)). Le classifiche si aprono sul tuo lato.
+
+Un pallino verde accanto a un nome vuol dire che quel cacciatore è nel gioco in questo momento. Clicca un nome per la scheda di quel cacciatore.
 
 Ogni classifica mostra il tuo valore e la tua posizione (*Tu #2 di 18*) e chi è primo. Clicca una classifica per vederla intera: i primi 3 sul podio, poi tutti gli altri fino al 100°, con te in oro. A parità vince chi ci è arrivato prima.
 
@@ -32,9 +34,9 @@ Ogni classifica mostra il tuo valore e la tua posizione (*Tu #2 di 18*) e chi è
 
 **RECORD**
 - **Tiro più lungo:** il tuo tiro più lungo su una preda.
-- **Tracciamento più lungo:** la distanza tracciamento del gioco dalla schermata della preda, quanto è andato lontano l'animale dopo essere stato colpito.
+- **Serie più lunga con un colpo:** il maggior numero di prede di fila, ognuna abbattuta con un colpo solo. Se colpisci un animale e lo perdi, la serie si rompe. Serve la mod Toybox Stats attiva nel gioco.
 - **Cacce perfette (S++):** prede con una valutazione caccia S++.
-- **Distanza in auto:** il totale del gioco. Solo Generale.
+- **Punti stagione:** i punti delle sfide che hai concluso in questa stagione.
 
 **CACCIA**
 - **Prede:** tutte.
@@ -44,6 +46,7 @@ Ogni classifica mostra il tuo valore e la tua posizione (*Tu #2 di 18*) e chi è
 
 **SPECIE** (scegli un animale qualsiasi)
 - **Miglior trofeo**, **Più pesante**, **Tiro più lungo** per quell'animale.
+- Il cervo mulo delle Montagne Rocciose ha due classifiche Miglior trofeo, **Tipico** e **Non tipico**, perché i palchi non tipici fanno molti più punti.
 
 **ARMI** (Fucile, Arco, Balestra, Fucile a canna liscia, poi *Ogni fucile* o un'arma precisa)
 - **Prede** e **Tiro più lungo** con quella.
@@ -51,15 +54,18 @@ Ogni classifica mostra il tuo valore e la tua posizione (*Tu #2 di 18*) e chi è
 **SFIDE**
 - **Punti sfida** (Generale) o **Punti stagione** (questa stagione).
 - **Questa settimana:** punti da lunedì alle 00:00 UTC.
+- **Sfide d'élite** e **Sfide super élite:** quante ne hai concluse.
 
 **TROFEI**
 - I trofei di stagione, in ordine di ori, poi argenti, poi bronzi.
 
 ## Stagioni
 
-- Una nuova stagione inizia il **1° di ogni mese** alle 00:00 UTC. La stagione 1 è stata ottobre 2026.
+- Una nuova stagione inizia il **1° di ogni mese** alle 00:00 UTC. La stagione 1 è andata dal 20 ottobre al 1° novembre 2026.
 - Le classifiche di **QUESTA STAGIONE** ripartono da zero ogni stagione. **GENERALE** mai.
-- Quando finisce una stagione, i primi 100 di ogni classifica vengono tenuti, e **1°, 2° e 3° di ogni classifica vincono un trofeo di stagione**. Compaiono nella tua **VETRINA DEI TROFEI** (Sfide › Ricompense) e nella classifica TROFEI.
+- Quando finisce una stagione, i primi 100 di ogni classifica vengono tenuti, e **1°, 2° e 3° di ogni classifica vincono un trofeo di stagione**, sul lato Vanilla e sul lato Moddato. Compaiono nella tua **VETRINA DEI TROFEI** (Sfide › Ricompense) e nella classifica TROFEI.
+- I trofei vengono assegnati 3 giorni dopo la fine della stagione, così le tue ultime cacce contano ancora se arrivano in ritardo. Possono vincerli solo i cacciatori che erano in classifica prima della fine della stagione.
+- I punti stagione non contano la crescita della serie né i bonus della serie. I punti sfida generali sì.
 - Le stagioni passate compaiono come bottoncini così puoi guardarle di nuovo.
 
 ## Cosa viene inviato
@@ -68,8 +74,18 @@ Solo dopo che partecipi. Ogni volta che il Toybox legge il tuo salvataggio, invi
 - il tuo nome in classifica e il nome del tuo cacciatore
 - il tuo diario di caccia: per ogni preda la specie, il sesso, l'arma, la munizione, la distanza di tiro, il peso, la distanza tracciamento, la condizione, l'ora di gioco, il meteo, se ti ha visto o no, il cane, la valutazione caccia, le stelle, la mappa, il manto, il punteggio trofeo e se è imbalsamato
 - la tua distanza in auto, il tuo titolo e la versione del Toybox
+- quali altre mod, patch del gioco o modifiche al salvataggio sono state trovate, per i lati Vanilla e Moddato
 
 La classifica calcola ogni numero da questo. Nient'altro del tuo salvataggio viene inviato.
+
+## Vanilla e Moddato
+
+Ci sono due gruppi di classifiche: **VANILLA** per le partite normali e **MODDATO** per quelle moddate.
+
+- Cosa ti mette su Moddato: altre mod nel gioco, file del gioco modificati, patch del gioco, trainer e salvataggi modificati. Anche un diario di caccia che non può essere vero: un animale su una mappa dove non vive, una munizione in un'arma di un altro calibro, o un tiro da più di 1.150 m.
+- La mod Toybox Stats no. Nemmeno ReShade e gli strumenti di frame generation o upscaling (OptiScaler, DLSS Enabler, FSR 3 frame gen).
+- Una volta su Moddato ci resti, anche se poi togli le mod.
+- I trofei di stagione e i trofei degli eventi delle feste vengono dati su ogni lato.
 
 ## Uscire
 

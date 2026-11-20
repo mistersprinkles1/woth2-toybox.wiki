@@ -29,11 +29,20 @@ Cuando vendes una cornamenta o unos cuernos, el juego solo guarda las estrellas,
 ### La ficha de la manada dice que una zona está «aún sin encontrar».
 No has encontrado esa zona en el juego. Para verla en el mapa, enciende **Capas › Zonas de necesidad que no he encontrado**. Sale con un icono más oscuro.
 
+### Algunas zonas de necesidad de una manada no salen en el mapa.
+- **Capas › Zonas de necesidad que no he encontrado** está apagado, así que las zonas que no has encontrado en el juego siguen ocultas.
+- **Zonas que usan a menudo** o **Zonas que usan rara vez** está apagado.
+- **Zonas de alimentación**, **Zonas de bebida** o **Zonas de descanso** está apagado.
+- **Zonas en uso a las** está puesto en una hora. Vuelve a ponerlo en *a cualquier hora*.
+
 ### Faltan manadas en el mapa.
 - **Capas › Manadas sin descubrir** está apagado, así que las manadas que no has encontrado están ocultas.
 - Hay un filtro de especie puesto. Pulsa **TODAS LAS ESPECIES**.
 - Está encendido **Solo manadas que he editado** o **Solo manadas sin notas escritas**.
 - Hay una región elegida. Vuelve a ponerlo en **Todas las regiones**.
+
+### Falta un puesto de caza en el mapa.
+Los puestos que aún no has construido no salen como puestos. En su lugar ves la tarea en ese sitio, como en el juego. Mira que **Capas › Hábitat, puentes y limpiezas por hacer** esté encendido. Cuando el puesto está construido en tu partida, o pulsas **MARCAR COMO HECHO** en la tarea, sale como puesto.
 
 ### He ido a una zona de necesidad y no hay nada.
 La zona existe. El juego pone sus señales (encames, sitios de comida y de bebida) en todas las zonas, pero cada manada solo usa una zona de cada tipo, elegida al azar para tu partida. Las demás solo reciben animales después de mucha caza allí, o nunca. Abre tu partida y la ficha de la manada te dice cuáles usa tu manada: **la manada va aquí**. Haz clic en una zona para ver dónde están sus señales como puntitos. El icono de la zona queda en medio de ellos, que puede ser terreno vacío, así que acércate a un punto. La zona sale en tu mapa del juego cuando estás a unos 5 m de una señal. En Competitiva tienes que estar casi encima.
@@ -55,6 +64,9 @@ No. El Toybox es una herramienta no oficial hecha por un fan, no está hecha por
 
 ### ¿Cuesta algo?
 No. Es gratis. Si quieres apoyar el proyecto, puedes [invitarme a un café](https://buymeacoffee.com/thebaadgoaty).
+
+### ¿Hay versión para Linux o Steam Deck?
+Sí. La app tiene una descarga para Linux en la [página de Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest). Te avisa cuando sale una versión nueva. La web funciona en cualquier cosa con navegador.
 
 ### ¿Cómo aviso de un fallo?
 **OPINIÓN** en la barra superior, o **Configuración › Enviar opinión**. Di qué ha pasado, en qué has hecho clic y qué esperabas. Aparece en la [página de Issues](https://github.com/mistersprinkles1/woth2-toybox/issues).

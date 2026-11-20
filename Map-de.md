@@ -92,6 +92,7 @@ Jeder Schalter wird gespeichert.
 | Alle Bedürfniszonen | Die Bedürfniszonen jeder Herde auf dem Bildschirm. Normal siehst du nur die Zonen der gewählten Herde. |
 | Bedürfniszonen, die ich nicht gefunden habe | Standardmäßig aus, damit die Bedürfniszonen, die du im Spiel noch nicht gefunden hast, verborgen bleiben und du sie selbst finden kannst. Schalte es ein, um alle zu sehen. Nur mit Spielstand. |
 | Futter- / Trink- / Raststellen | Jede Zonenart ein- oder ausblenden. |
+| Oft genutzte Stellen / Selten genutzte Stellen | Blendet die Zonen ein oder aus, die eine Herde oft nutzt, oder die, die sie selten nutzt. Zuerst zählen deine eigenen Markierungen OFT / SELTEN, dann das, was dein Spielstand sagt. Zonen, die keins von beiden sind, siehst du immer. |
 | Namen auf der Karte | Der Name der Art unter jeder Herde. |
 | Schlichte Symbole (ohne Kreise) | Herden- und Zonensymbole ohne den runden Hintergrund. |
 | Genutzte Zonen um | Wähl eine Stunde (00:00 bis 23:00), um nur die Zonen zu sehen, die jede Herde dann nutzt. *jederzeit* zeigt alle. Gut für „wo trinken sie um 6“. |
@@ -103,11 +104,11 @@ Jeder Schalter wird gespeichert.
 | Nebel des Krieges | Dein eigener Erkundungsnebel aus dem Spielstand. |
 | Straßen und Flüsse | Straßen, Wege und Flüsse. |
 | Lager, Hütten und Schnellreise | Lager, das Jagdhaus, Hütten, Stationen, Parkplätze, Schießstand. |
-| Hochsitze | Die öffentlichen Hochsitze des Spiels. |
-| Offene Lebensraum-Arbeiten, Brücken und Reinigungen | Arbeiten, die du noch nicht erledigt hast: Lebensraumverbesserungen, kaputte Brücken, versperrte Straßen und umgestürzte Bäume, verschmutzte Seen, invasive Pflanzen. |
+| Hochsitze | Die Hochsitze des Spiels, die gebaut sind. Ein Hochsitz, den du erst noch bauen musst, wird nicht als Hochsitz gezeigt. Du siehst stattdessen seine Arbeit, wie im Spiel. |
+| Offene Lebensraum-Arbeiten, Brücken und Reinigungen | Arbeiten, die du noch nicht erledigt hast: Lebensraumverbesserungen, kaputte Brücken, versperrte Straßen und umgestürzte Bäume, verschmutzte Seen, invasive Pflanzen und Hochsitze, die du bauen kannst. |
 | …auch die schon erledigten | Auch erledigte Arbeiten, grün markiert mit **✓ ERLEDIGT**. Wenn du es einschaltest, wird aufgelistet, was auf dieser Karte erledigt ist. |
 | Namen an Lagern, Hochsitzen und Arbeiten | Die Beschriftungen daran. |
-| Regionsgrenzen / Regionsnamen | Die Linien und großen Namen der Regionen, wie WETIKO-VORBERGE. |
+| Regionsgrenzen / Regionsnamen | Die gestrichelten Grenzlinien und die großen Namen der Regionen, wie WETIKO-VORBERGE. |
 
 **DEINE**
 
@@ -116,7 +117,7 @@ Jeder Schalter wird gespeichert.
 | Aufgestellte Zelte, Hochsitze, Jagdschirme | Ausrüstung, die du im Spiel aufgestellt hast. |
 | Spielmarkierungen auf der Karte | Deine eigenen Markierungen von der Karte im Spiel. |
 | Toybox-Pins | Deine eigenen Pins (siehe [Pins](Herd-Notes-and-Pins-de#toybox-pins)). |
-| Nur Herden, die ich bearbeitet habe | Nur Herden, an denen etwas von dir hängt: eine Farbe, ein Tag, Notizen, ein Kommentar, ein Tier oder eine Zonenmarkierung. |
+| Nur Herden, die ich bearbeitet habe (Notizen, Farbe oder Markierungen) | Nur Herden, an denen etwas von dir hängt: eine Farbe, ein Tag, Notizen, ein Kommentar, ein Tier oder eine Zonenmarkierung. |
 | Nur Herden ohne geschriebene Notizen | Blendet Herden aus, zu denen du schon Notizen, Kommentare oder Tags geschrieben hast. Praktisch, um zu sehen, was du noch nicht ausgekundschaftet hast. |
 
 **ZU MEINER NÄCHSTEN SPIELMARKIERUNG (N)** fliegt deine Spielmarkierungen eine nach der anderen ab und sagt, wie weit jede weg ist.
@@ -165,6 +166,8 @@ Die Herdenkarte listet jede Zone auf, und du kannst die markieren, die sie wirkl
 - Klick auf eine Lebensraum-Arbeit, eine Brücke, eine versperrte Straße oder eine Reinigung für ihre Karte: was es ist, die Region, was es kostet und wem es hilft (z. B. *Fitnessgrenze +5 %: Nelsons Wapiti*).
   - Ist es in deinem Spielstand erledigt, steht da **✓ In deinem Spielstand erledigt**.
   - Sonst kannst du **ALS ERLEDIGT MARKIEREN** drücken. Das gilt nur in der Toybox, nie in deinem Spiel. Die Arbeit verschwindet von der Karte, bis du *…auch die schon erledigten* einschaltest. **NICHT ERLEDIGT** nimmt es zurück.
+  - Ein Hochsitz, den du noch nicht gebaut hast, ist auch eine Arbeit. Auf seiner Karte steht, was er kostet. Sobald er in deinem Spielstand gebaut ist oder du **ALS ERLEDIGT MARKIEREN** drückst, erscheint der Hochsitz auf der Karte.
+  - Bei einer Arbeit, die du selbst markiert hast, steht **✓ Du hast das als erledigt markiert**.
 - Klick auf eine deiner Spielmarkierungen oder aufgestellte Ausrüstung, um zu sehen, was es ist.
 - Dein Jäger ist der rote Punkt mit weißem Ring.
 

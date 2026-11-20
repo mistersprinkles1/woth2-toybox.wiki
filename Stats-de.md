@@ -27,12 +27,18 @@ Jede Zahl, jedes Diagramm und jede Tabelle auf der Seite folgt den Filtern.
 | selten und einzigartig | Erlegungen mit seltenem Fell. Story-Tiere zählen nicht. |
 | Ausrüstung in der Hand | Stunden, die du Ausrüstung in der Hand hattest (Waffen, Fernglas und so weiter). Echte Spielzeit. Stoppt, wenn das Spiel pausiert ist. |
 | gefahren | Wie weit du gefahren bist. |
+| beste Ein-Schuss-Serie | Deine längste Serie von Erlegungen mit einem Schuss, darunter deine Serie im Moment und deine beste in dieser Saison. Braucht die Toybox-Stats-Mod im Spiel. Ohne sie zeigt die Kachel **–**. |
+| Saisonpunkte | Deine Herausforderungspunkte in dieser Saison. |
+
+Diese beiden siehst du nur, wenn kein Filter an ist.
 
 Jagdwertungen gehen **E, D, C, B, A, A+, A++, S, S+, S++** (0–9 bis 90–100). Verkehrsopfer zeigen *Verkehrstot*.
 
-**TROPHÄENWAND**: Weitester Schuss, Schwerstes, Beste Trophäe (meiste Sterne, dann Punkte) und dein neuestes seltenes Fell & Einzigartiges. Jede Karte zeigt Waffe, Munition, Gewicht, Fitness, Jagdwertung, Distanz, Karte und Datum.
+**TROPHÄENWAND**: Weitester Schuss, Schwerstes, Beste Trophäe (meiste Sterne, dann Punkte) und deine 5 neuesten seltenen Felle & Einzigartigen. Jede Karte zeigt Waffe, Munition, Gewicht, Fitness, Jagdwertung, Distanz, Karte und Datum. **BILD SPEICHERN** bei Weitester Schuss, Schwerstes und Beste Trophäe macht ein Bild der Karte zum Teilen.
 
 > **Verkaufte Geweihe.** Wenn du Geweihe oder Hörner verkaufst, behält das Spiel nur die Sterne, nicht die Punkte. Die Toybox zeigt die wahrscheinlichsten Punkte mit einem **~** davor. Schick das Tier zum Präparator, um die echten Punkte zu behalten.
+
+> **Gewichte durch einen Bug im Spiel.** Im Mai und Juni 2026 gab ein Bug im Spiel manchen Tieren Gewichte, die sie nicht haben können (z. B. ein Bison mit 3.333 kg). Diese Erlegungen zeigen weiter das Gewicht, das das Spiel gespeichert hat, markiert mit *(Bug im Spiel)*, und sie zählen nie als dein Schwerstes.
 
 **Diagramme.** Fahr mit der Maus über einen Balken für Details. Klick auf einen Balken, um jede Erlegung darin aufzulisten.
 - **Erlegungen im Verlauf:** pro Tag, Woche oder Monat, Männchen und Weibchen gestapelt.

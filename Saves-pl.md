@@ -2,7 +2,7 @@
 
 # Zapisy
 
-Strona ZAPISY trzyma kopie twojego zapisu Way of the Hunter 2, pozwala przełączać się między zapisami i zacząć nowy. Jest tylko w aplikacji na Windows i tylko wtedy, gdy Toybox korzysta z zapisu.
+Strona ZAPISY trzyma kopie twojego zapisu Way of the Hunter 2, pozwala przełączać się między zapisami i zacząć nowy. Jest tylko w aplikacji, nie na stronie, i tylko wtedy, gdy Toybox korzysta z zapisu.
 
 > **Najpierw zamknij grę**, zanim użyjesz WCZYTAJ, IMPORTUJ ZAPIS… albo ZACZNIJ OD NOWA…. Toybox nie zrobi tego, gdy gra działa.
 >
@@ -30,13 +30,15 @@ Zapis, który wczyta gra: twoja ranga, pieniądze i kiedy ostatnio był zapisany
 
 Przez cały czas trzymaj Steam Cloud wyłączony dla Way of the Hunter 2.
 
+Te kroki są też w aplikacji, pod **▸ JAK TRZYMAĆ DWA ZAPISY** na stronie Zapisy.
+
 ## TWOJE ZAPISANE KOPIE
 
 Na górze: **IMPORTUJ ZAPIS…**, **WYBIERZ** i **SPRZĄTNIJ…**
 
 Lista ma trzy części:
 - **TWOJE ZAPISY:** kopie, które nazwano, przemianowano albo zaimportowano.
-- **▸ AUTOMATYCZNE KOPIE:** kopie zrobione przez Toybox samodzielnie, np. przed wczytaniem innego zapisu. Pogrupowane według dni.
+- **▸ AUTOMATYCZNE KOPIE (N):** kopie zrobione przez Toybox samodzielnie, np. przed wczytaniem innego zapisu. Kliknij, żeby otworzyć listę. Pogrupowane według dni. Widać 10 najnowszych, **POKAŻ N STARSZYCH** pokazuje resztę.
 - **ZACHOWANE NA ZAWSZE:** oryginalny zapis, jeśli jest. Nie da się go usunąć.
 
 Każda kopia pokazuje swoją nazwę (albo powód, dla którego powstała), godzinę, rangę i pieniądze oraz plakietki:
@@ -46,7 +48,7 @@ Każda kopia pokazuje swoją nazwę (albo powód, dla którego powstała), godzi
 
 | Przycisk | Co robi |
 |---|---|
-| **WCZYTAJ** | Wstawia tę kopię do gry. To, co jest teraz w grze, najpierw zapisuje się jako kopia, więc zawsze możesz wrócić. Potem uruchom grę i wczytaj swój zapis. |
+| **WCZYTAJ** | Wstawia tę kopię do gry. To, co jest teraz w grze, najpierw zapisuje się jako kopia, więc zawsze możesz wrócić. Potem uruchom grę i wczytaj swój zapis. Na kopii, która już jest w grze, przycisk ma napis **W GRZE** i nie da się go kliknąć. Tak samo na starszej kopii, która jest taka sama jak zapis w grze. |
 | **USUŃ** | Usuwa kopię na zawsze (najpierw pyta). |
 | **⋯ › Eksportuj kopię…** | Zapisuje kopię, gdzie chcesz. |
 | **⋯ › Zmień nazwę…** | Nadaje jej nową nazwę. Jej notatki idą razem z nią. |

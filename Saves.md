@@ -2,7 +2,7 @@
 
 # Saves
 
-The SAVES page keeps copies of your Way of the Hunter 2 save, lets you switch between saves, and lets you start a new one. It's only in the Windows app, and only when the Toybox uses a save.
+The SAVES page keeps copies of your Way of the Hunter 2 save, lets you switch between saves, and lets you start a new one. It's only in the app, not on the website, and only when the Toybox uses a save.
 
 > **Close the game first** before LOAD, IMPORT A SAVE or START FRESH. The Toybox won't do them while the game runs.
 >
@@ -30,13 +30,15 @@ The save the game will load: your rank, money and when it was last saved.
 
 Keep Steam Cloud off for Way of the Hunter 2 the whole time.
 
+These steps are in the app too, under **▸ HOW TO KEEP TWO SAVES** on the Saves page.
+
 ## YOUR SAVED COPIES
 
 At the top: **IMPORT A SAVE…**, **SELECT** and **CLEAN UP…**
 
 The list has three parts:
 - **YOUR SAVES:** copies you named, renamed or imported.
-- **▸ AUTOMATIC BACKUPS:** copies the Toybox made by itself, like before loading another save. Grouped by day.
+- **▸ AUTOMATIC BACKUPS (N):** copies the Toybox made by itself, like before loading another save. Click it to open the list. Grouped by day. The newest 10 show, **SHOW N OLDER** shows the rest.
 - **KEPT FOR GOOD:** the original save, if there is one. It can't be deleted.
 
 Each copy shows its name (or why it was made), the time, rank and money, and badges:
@@ -46,7 +48,7 @@ Each copy shows its name (or why it was made), the time, rank and money, and bad
 
 | Button | What it does |
 |---|---|
-| **LOAD** | Puts this copy into the game. What's in the game now is saved as a copy first, so you can always go back. Then start the game and load your save. |
+| **LOAD** | Puts this copy into the game. What's in the game now is saved as a copy first, so you can always go back. Then start the game and load your save. On the copy that's already in the game the button says **IN GAME** and can't be pressed. Same for an older copy that is the same as the game's save. |
 | **DELETE** | Deletes the copy for good (it asks first). |
 | **⋯ > Export a copy…** | Saves the copy anywhere you want. |
 | **⋯ > Rename…** | Gives it a new name. Its notes go with it. |

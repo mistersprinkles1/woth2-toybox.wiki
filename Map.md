@@ -92,6 +92,7 @@ Every switch is remembered.
 | All need zones | The need zones of every herd on screen. Normally you only see the zones of the herd you picked. |
 | Need zones I haven't found | Off by default, so the need zones you haven't found in the game yet stay hidden and you can find them yourself. Turn it on to see them all. Only with a save. |
 | Feeding / Drinking / Resting zones | Show or hide each zone type. |
+| Zones used often / Zones used rarely | Show or hide the zones a herd uses often, or the ones it uses rarely. Goes by your own OFTEN / RARELY marks first, then by what your save says. Zones that are neither always show. |
 | Names on the map | The species name under every herd. |
 | Plain icons (no circles) | Herd and zone icons without the round background. |
 | Zones in use at | Pick an hour (00:00 to 23:00) to see only the zones each herd uses then. *any time* shows all. Good for "where do they drink at 6". |
@@ -103,11 +104,11 @@ Every switch is remembered.
 | Fog of war | Your own exploration fog from the save. |
 | Roads & rivers | Roads, tracks and rivers. |
 | Camps, cabins & fast travel | Camps, the lodge, cabins, stations, vehicle parking, shooting range. |
-| Hunting stands | The game's public hunting stands. |
-| Habitat, bridges & clean-ups to do | Jobs you haven't done: habitat improvements, damaged bridges, blocked roads and fallen trees, polluted lakes, invasive plants. |
+| Hunting stands | The game's hunting stands that are built. A stand you still have to build isn't shown as a stand. You see its job instead, like in the game. |
+| Habitat, bridges & clean-ups to do | Jobs you haven't done: habitat improvements, damaged bridges, blocked roads and fallen trees, polluted lakes, invasive plants, and hunting stands you can build. |
 | …also the ones already done | Done jobs too, marked **✓ DONE** in green. Turning it on lists what's done on this map. |
 | Names on camps, stands & jobs | The labels on those. |
-| Region borders / Region names | The lines and big names of the regions, like WETIKO FOOTHILLS. |
+| Region borders / Region names | The dashed border lines and the big names of the regions, like WETIKO FOOTHILLS. |
 
 **YOURS**
 
@@ -116,7 +117,7 @@ Every switch is remembered.
 | Placed tents, stands, blinds | Gear you put down in the game. |
 | In-game map markers | Your custom markers from the game's map. |
 | Toybox pins | Your own pins (see [Pins](Herd-Notes-and-Pins#toybox-pins)). |
-| Only herds I've edited | Only herds with something of yours on them: a color, tag, notes, comment, member or zone mark. |
+| Only herds I've edited (notes, color or marks) | Only herds with something of yours on them: a color, tag, notes, comment, member or zone mark. |
 | Only herds without written notes | Hides herds you've already written notes, comments or tags on. Handy to see what you haven't scouted. |
 
 **GO TO MY NEXT IN-GAME MARKER (N)** flies to your in-game markers one by one and says how far each one is.
@@ -165,6 +166,8 @@ The herd card lists every zone and lets you mark the ones you see them use. See 
 - Click a habitat job, bridge, blocked road or clean-up for its card: what it is, the region, what it costs, and what it helps (like *Fitness cap +5%: Rocky Mountain elk*).
   - If it's done in your save it says **✓ Done in your save**.
   - Otherwise you can press **MARK DONE**. That's only in the Toybox, never in your game. It hides the job from the map until you turn on *…also the ones already done*. **NOT DONE** takes it back.
+  - A hunting stand you haven't built yet is a job too. Its card says what it costs. Once it's built in your save, or you press **MARK DONE**, the stand shows on the map.
+  - A job you marked yourself says **✓ You marked this done**.
 - Click one of your in-game markers or placed gear to see what it is.
 - Your hunter is the red dot with a white ring.
 

@@ -43,7 +43,7 @@ Lleva la cuenta de los animales que has visto en esta manada.
 - Cuando una manada tiene 4 miembros o más, te sale una casilla de búsqueda: *Buscar en esta manada: estado físico, edad, una palabra…* Un número encuentra el estado físico con 2 de margen.
 
 Toca un miembro para abrir su editor:
-- **Sexo**, **Edad** (con − y +), **Estado físico** (de 0 a 100, como lo muestra el Sentido del cazador), estrellas de **Trofeo**, **Pelaje** (Normal, Albino, Leucístico, Melánico, Eritrístico, Moteado).
+- **Sexo**, **Edad** (con − y +), **Estado físico** (de 0 a 100, como lo muestra el Sentido del cazador), estrellas de **Trofeo**, **Pelaje** (Normal, Albino, Leucístico, Melánico, Eritrístico, Moteado). Junto a la edad pone cuántos años le quedan al animal, como *años · le quedan 3 (Año 20)*, o *años · su último año*.
 - **Recuérdamelo en su último año**.
 - *Una nota (opcional): cornamenta, cojera, dónde lo viste…*
 - **GUARDAR** o **CANCELAR**.
@@ -83,6 +83,7 @@ Cada manada usa solo una zona de cada tipo, elegida al azar para tu partida. Las
   - **RARA VEZ:** adonde van cuando hay demasiada presión de caza en la habitual. Se hace más pequeña.
   - Un color más suave quiere decir que viene de tu partida o de otra zona que marcaste A MENUDO.
 - Las de reserva son más pequeñas en el mapa. Las zonas que la manada nunca usa son pequeñas y apagadas.
+- **Capas › Zonas que usan a menudo** y **Zonas que usan rara vez** las muestran u ocultan en el mapa. Mira [Capas](Map-es#página-capas).
 - Las aves visitan cualquiera de sus zonas al azar.
 
 ## Chinchetas del Toybox
@@ -109,9 +110,10 @@ La página NOTAS de la izquierda lista todo lo que has escrito en este mapa.
 - **Busca en tus notas: albino, 4 estrellas, estado físico > 80…** usa la misma búsqueda que la [página Especies](Map-es#qué-entiende-la-búsqueda).
 - Filtros: **Todo, Manadas, Animales, Chinchetas, Recordatorios, ★ 4+, Inusual, Raro, Último año, Sin edad / estado físico**, y además tus otras etiquetas.
 - **Ordenar:** Más cercano, Más estrellas, Mejor estado físico, Más viejo, Último año primero, Más reciente, A–Z.
-- Haz clic en una manada para volar allí y abrir su ficha. Haz clic en un animal para abrirlo en su manada. Haz clic en una chincheta para abrirla.
+- Haz clic en una manada para volar allí y abrir su ficha. Haz clic en un animal para abrirlo en su manada. Haz clic en una chincheta para abrirla. La **✕** junto a una chincheta la borra al momento.
 - **BORRAR N REGISTROS ANTIGUOS…** quita los miembros que se faenaron, murieron o se archivaron hace 3 años o más.
 - **EXPORTAR…** guarda todas tus notas en un archivo. **IMPORTAR…** añade notas desde un archivo. No se borra nada de lo que tienes.
+- **BORRAR…** borra las notas de este mapa. Elige **NOTAS DE MANADA Y CHINCHETAS**, **SOLO NOTAS DE MANADA** o **SOLO CHINCHETAS**. Te lo pregunta una vez más y no se puede deshacer, así que exporta antes si quieres una copia. Tu partida no se toca.
 
 Para una copia completa que incluya también tu configuración, usa **Configuración › Lo tuyo**. Para tener tus notas en más de un ordenador o móvil, usa el [guardado en la nube](Settings-es#guardado-en-la-nube).
 

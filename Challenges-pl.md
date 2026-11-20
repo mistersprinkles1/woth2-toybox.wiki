@@ -17,42 +17,62 @@ Trzy widoki: **DZIŚ**, **TYDZIEŃ** i **NAGRODY**.
 - Mapa, na której jesteś, jest pierwsza. Każda mapa pokazuje, ile ukończono, np. **2/6**.
 - Każda karta ma swój rodzaj, punkty, co trzeba zrobić i twój postęp (*0 / 2* albo **✓ GOTOWE**).
 
-**POLOWANIE** jest zawsze pierwsze: jedno zwierzę z określoną bronią (a na Średnim i Trudnym z konkretną amunicją) oraz dodatkowe zasady, np. płeć, odległość, pora albo waga. **ŁATWE +20, ŚREDNIE +30, TRUDNE +45.**
+**POLOWANIE** jest zawsze pierwsze: jedno zwierzę z określoną bronią (a na Średnim i Trudnym z konkretną amunicją) oraz dodatkowe zasady: płeć, odległość albo waga. Łatwe ma 1 dodatkową zasadę, Średnie 2, Trudne 3. **ŁATWE +20, ŚREDNIE +30, TRUDNE +45.**
 
 Pozostałe pięć jest losowanych spośród tych:
 
 | Rodzaj | Co zrobić |
 |---|---|
 | GATUNKI | Pozyskaj 2 albo 3 zwierzęta jednego gatunku, czasem jednej płci. |
-| BROŃ | Pozyskaj 2 albo 3 zwierzęta z karabinu, łuku, kuszy albo strzelby. |
+| BROŃ | Pozyskaj 2 albo 3 zwierzęta z karabinu, łuku albo kuszy. |
 | DALEKI STRZAŁ | Jedno zwierzę z 200 do 350 m lub dalej. |
 | NIEZAUWAŻONY | 2 albo 3 zwierzęta, które nigdy cię nie zauważyły. |
 | Z PSEM | 1 albo 2 zwierzęta z psem przy sobie. |
-| TROPIENIE | Jedno zwierzę tropione przez 50 do 150 m lub więcej. |
 | CZYSTE POLOWANIE | 1 albo 2 zwierzęta z oceną polowania S, S+ albo S++ lub lepszą. |
 | TROFEUM | Gatunek z 2 albo 3 gwiazdkami lub więcej. |
 | KONDYCJA | Gatunek z kondycją 60, 70 albo 80% lub wyższą. |
 | CIĘŻKI OKAZ | Gatunek ważący co najmniej 50, 60 albo 70% swojej największej wagi. |
-| PORA DNIA | O świcie (05:00–08:00), o zmierzchu (18:00–21:00), w nocy (21:00–05:00) albo w południe (11:00–15:00), według zegara gry. |
 
 Wyzwania dzienne są warte 10 punktów, plus 5 za każde dodatkowe zwierzę.
 
 **Liczą się tylko pozyskania na tej mapie i tego dnia (UTC).** Pozyskanie z wcześniejszej części dnia też się liczy, nawet sprzed otwarcia tablicy.
 
-### Wyzwanie elitarne (+400)
+**Teraz nie ma w wyzwaniach:** strzelb (w dziennych od 4 listopada 2026, w tygodniowych od 9 listopada) ani zasad pory dnia i pogody (od 7 listopada 2026). Wyzwania dzienne PORA DNIA i TROPIENIE też skończyły się 7 listopada 2026.
 
-Ukończ wszystkie sześć na mapie, żeby otworzyć jej wyzwanie **★ ELITA**, najtrudniejsze polowanie, jakie jest. Każde wyzwanie elitarne wymaga jednego strzału na zwierzę. Rodzaje:
+### Wyzwanie elitarne (+150)
+
+Ukończ wszystkie sześć na mapie, żeby otworzyć jej wyzwanie **★ ELITA**. Liczą się do niego tylko pozyskania po ukończeniu tablicy. Każde wyzwanie elitarne wymaga jednego strzału na zwierzę.
 
 | Elita | Co zrobić |
 |---|---|
-| SŁABY KALIBER | Jedno zwierzę z lekkiej broni i konkretną amunicją, z określonej odległości. |
-| EKSTREMALNY DYSTANS | Jedno zwierzę z bardzo daleka, z określoną bronią i amunicją. |
-| PO CICHU | Jedno zwierzę z łuku albo kuszy i nie może cię nigdy zauważyć. |
-| DUBLET | 2 zwierzęta jednego gatunku, każde z określonej odległości, z określoną bronią i amunicją. |
+| JEDNO ZWIERZĘ | Określone zwierzę z określoną bronią i amunicją, z określonej odległości, z kondycją 70, 75 albo 80% lub wyższą. Do tego jedna albo dwie zasady więcej: z ambony albo z czatowni, na stojąco, w kucki, bez pastorałów i dwójnogu, z przyrządów otwartych, do zaalarmowanego zwierzęcia, bez zauważenia albo na wab. |
 | HAT TRICK | 3 zwierzęta, każde z 300 m lub dalej (250 m w Siedzibie). |
-| NA WYŚCIGI | 4 w 1 godzinę, 5 w 90 minut albo 6 w 2 godziny czasu gry, plus dodatkowy haczyk. |
+| NA WYŚCIGI | 4 w 1 godzinę, 5 w 90 minut albo 6 w 2 godziny czasu gry. Każde z 200 m lub dalej (150 m w Siedzibie) albo żadne nie może cię zauważyć. |
 | ROZMAITOŚĆ | 4 albo 5 różnych gatunków (3 w Siedzibie). |
 | ARSENAŁ | 3 zwierzęta, każde innym rodzajem broni. |
+
+Niektóre wyzwania elitarne wymagają moda Toybox Stats działającego w grze, bo tylko mod widzi, jak oddano strzał. Karta o tym mówi.
+
+### Wyzwanie superelitarne (+300)
+
+**SUPERELITA** mapy otwiera się, gdy ukończysz trzy rzeczy: całą tablicę dzienną tej mapy, jej wyzwanie elitarne i wszystkie trzy wyzwania tygodniowe z tego tygodnia. Wymaga moda Toybox Stats działającego w grze.
+
+- Zawsze gruba zwierzyna: określone zwierzę, określona broń i amunicja, odległość oraz kondycja od 75 do 90% lub wyższa.
+- Jeden strzał, w wyznaczone miejsce: serce albo płuca, serce, albo mózg.
+- Do tego dwie albo trzy zasady więcej, takie jak w elitarnych, albo dwa zwierzęta w ciągu jednej godziny czasu gry.
+- Możesz próbować przez cały dzień.
+
+**Szalone (+500):** mniej więcej raz na sześć dni wyzwanie superelitarne mapy jest szalone. Tylko karabin albo kusza, z 450 m lub dalej z karabinu albo z 350 m lub dalej z kuszy, do zwierzęcia z kondycją 85 albo 90% lub wyższą. **Jedna próba:** pierwsze zwierzę tego gatunku pozyskane po otwarciu wyzwania musi spełnić każdą zasadę. Postrzel je i zgub, a próba przepada do jutra.
+
+Ukończ 10 wyzwań superelitarnych, a w rankingach przy twojej nazwie pokaże się oznaczenie **SUPERELITA**.
+
+### Świąteczne tygodnie (+50)
+
+Osiem świąt ma swój świąteczny tydzień: Nowy Rok, Walentynki, Dzień św. Patryka, Wielkanoc, 4 lipca, Halloween, Święto Dziękczynienia i Boże Narodzenie. To tydzień od poniedziałku do niedzieli (UTC), w którym wypada święto. Pierwszy to tydzień Święta Dziękczynienia, od 23 listopada 2026.
+
+- Przez cały tydzień każda mapa dostaje codziennie jedną dodatkową kartę świąteczną, wartą **+50**. Nie należy do tablicy dziennej, więc nie trzeba jej, żeby otworzyć wyzwanie elitarne.
+- To daje 21 kart świątecznych w tygodniu. Ukończ **5 na brązowe, 12 na srebrne, wszystkie 21 na złote** trofeum wydarzenia.
+- Każdy świąteczny tydzień ma własny ranking. Pierwsza trójka też wygrywa trofeum wydarzenia.
 
 ## TYDZIEŃ
 
@@ -62,7 +82,7 @@ Ukończ wszystkie sześć na mapie, żeby otworzyć jej wyzwanie **★ ELITA**, 
 
 Każda karta ma historię od kogoś z gry i zasady na złoto, np.: *To musi być samica kudu wielkiego ważąca co najmniej 165 kg, pozyskana z 150 m lub dalej. Użyj broni Primacy Advance Shift z amunicją Lewellings Grande Hunter (.338 Lapua Magnum).*
 
-- Łatwe ma 1 dodatkową zasadę, Średnie 2, Trudne 3: płeć, odległość, pora dnia, pogoda albo waga.
+- Łatwe ma 1 dodatkową zasadę, Średnie 2, Trudne 3: płeć, odległość albo waga.
 - Liczy się każde pasujące pozyskanie z tego tygodnia.
 - **POKAŻ NA MAPIE** pokazuje tylko stada tego zwierzęcia. **IDŹ DO TEJ MAPY** przełącza mapę.
 - **ZESZŁY TYDZIEŃ** pokazuje trzy wyzwania z zeszłego tygodnia i czy się udały.
@@ -71,29 +91,41 @@ Każda karta ma historię od kogoś z gry i zasady na złoto, np.: *To musi być
 
 ![Nagrody](images/challenges-rewards.png)
 
-- **PUNKTY**, **UKOŃCZONE** (wyzwania, ogółem), **DNI Z RZĘDU** i **MEDALE** (z 21).
+- **PUNKTY**, **UKOŃCZONE** (wyzwania, ogółem), **DNI Z RZĘDU** i **MEDALE** (z 39).
 - **RANGA:** drabinka poniżej.
-- **GABLOTA TROFEÓW:** twoje trofea sezonu (zobacz [Ranking](Leaderboard-pl#sezony)).
-- **MEDALE:** 21 medali, każdy z postępem i tytułem do zdobycia.
+- **GABLOTA TROFEÓW:** twoje trofea sezonu (zobacz [Ranking](Leaderboard-pl#sezony)) i trofea świątecznych wydarzeń.
+- **MEDALE:** 39 medali, każdy z postępem i tytułem do zdobycia.
 - **OSTATNIO:** twoje ostatnie 12 ukończonych wyzwań.
+
+### Punkty
+
+| Wyzwanie | Punkty |
+|---|---|
+| POLOWANIE | Łatwe 20, Średnie 30, Trudne 45 |
+| Każde inne dzienne | 10, plus 5 za każde dodatkowe zwierzę |
+| Karta świąteczna | 50 |
+| Tygodniowe | Łatwe 50, Średnie 100, Trudne 200 |
+| Elitarne | 150 |
+| Superelitarne | 300 |
+| Szalone superelitarne | 500 |
 
 ### Rangi
 
-| Ranga | Punkty |
-|---|---|
-| Żółtodziób | 0 |
-| Myśliwy | 100 |
-| Tropiciel | 300 |
-| Strażnik | 700 |
-| Przewodnik | 1500 |
-| Mistrz łowów | 3000 |
-| Legenda | 6000 |
+| Ranga | Punkty | Potrzeba też |
+|---|---|---|
+| Żółtodziób | 0 | |
+| Myśliwy | 100 | |
+| Tropiciel | 300 | |
+| Strażnik | 700 | |
+| Przewodnik | 1500 | 1 wyzwanie elitarne |
+| Mistrz łowów | 3000 | 1 wyzwanie superelitarne |
+| Legenda | 6000 | 5 wyzwań superelitarnych, w tym jedno szalone |
 
-Ranga, medale i serie nigdy się nie zerują.
+Masz punkty, ale nie masz polowań? Zostajesz na niższej randze, dopóki ich nie ukończysz. Ranga, medale i serie nigdy się nie zerują.
 
 ### Serie
 
-Ukończ co najmniej jedno wyzwanie dzienne danego dnia (UTC), żeby utrzymać serię. Każdy dzień serii sprawia, że wyzwania dzienne są warte 10% więcej, aż do podwójnej wartości po 10 dniach. Premie: **7 dni +100, 14 dni +250, 30 dni +500, 60 dni +1000, 100 dni +2000.** Dziś jeszcze nic? Wczorajsza seria nadal trwa.
+Ukończ co najmniej jedno wyzwanie dzienne danego dnia (UTC), żeby utrzymać serię. Każdy dzień serii sprawia, że wyzwania dzienne są warte 10% więcej, aż do podwójnej wartości po 10 dniach. Wyzwania elitarne, superelitarne i tygodniowe nie rosną. Premie: **7 dni +100, 14 dni +250, 30 dni +500, 60 dni +1000, 100 dni +2000.** Dziś jeszcze nic? Wczorajsza seria nadal trwa.
 
 ### Medale
 
@@ -108,6 +140,12 @@ Ukończ co najmniej jedno wyzwanie dzienne danego dnia (UTC), żeby utrzymać se
 | Czysta robota | Wszystkie trzy wyzwania tygodniowe w jednym tygodniu | Pogromca tygodni |
 | Pełna tablica | Cała tablica dnia na jednej mapie | Pogromca tablic |
 | Elita | Ukończ wyzwanie elitarne | Elita |
+| Elitarny myśliwy | Ukończ 5 wyzwań elitarnych | Elitarny myśliwy |
+| Weteran elity | Ukończ 25 wyzwań elitarnych | Weteran |
+| Legenda elity | Ukończ 100 wyzwań elitarnych | Legenda elity |
+| Superelita | Ukończ wyzwanie superelitarne | Superelita |
+| Ryzykant | Ukończ 10 wyzwań superelitarnych | Ryzykant |
+| Mityczny | Ukończ 50 wyzwań superelitarnych | Mityczny |
 | Złota rączka | Każdy rodzaj wyzwania dziennego | Złota rączka |
 | Wędrowiec | Wyzwanie dzienne na każdej mapie | Wędrowiec |
 | Dobra passa | Wyzwania dzienne 3 dni z rzędu | Wytrwały |
@@ -120,6 +158,18 @@ Ukończ co najmniej jedno wyzwanie dzienne danego dnia (UTC), żeby utrzymać se
 | Duch | 5 wyzwań typu niezauważony | Duch |
 | Najlepszy przyjaciel | 5 wyzwań z psem | Psiarz |
 | Łucznik | 10 wyzwań z łukiem albo kuszą | Łucznik |
+| Galeria sław | Każdy medal powyżej | W galerii sław |
+| Indyczy łowca | Ukończ wyzwanie Święta Dziękczynienia | Indyczy łowca |
+| Bożonarodzeniowy | Ukończ wyzwanie bożonarodzeniowe | Świąteczny myśliwy |
+| Świeże tropy | Ukończ wyzwanie noworoczne | Świeże tropy |
+| Kupidyn | Ukończ wyzwanie walentynkowe | Kupidyn |
+| Szczęśliwy strzał | Ukończ wyzwanie św. Patryka | Szczęściarz |
+| Łowca jajek | Ukończ wyzwanie wielkanocne | Łowca jajek |
+| Petarda | Ukończ wyzwanie 4 lipca | Petarda |
+| Nocny łowca | Ukończ wyzwanie Halloween | Nocny łowca |
+| Duch świąt | Wyzwanie świąteczne każdego dnia jednego świątecznego tygodnia | Duch świąt |
+| Świąteczny | Wyzwania w 4 różnych świątecznych tygodniach | Świąteczny |
+| Cały rok | Wyzwanie w każdym świątecznym tygodniu | Legenda świąt |
 
 Twój tytuł widać po randze na tej stronie i w rankingach.
 

@@ -29,11 +29,20 @@ Quand tu vends des bois ou des cornes, le jeu ne garde que les étoiles, pas le 
 ### La fiche du troupeau dit qu'une zone est « pas encore trouvée ».
 Tu n'as pas encore trouvé cette zone dans le jeu. Pour la voir sur la carte, active **Calques › Zones de besoin que je n'ai pas trouvées**. Elle s'affiche avec une icône plus sombre.
 
+### Certaines zones de besoin d'un troupeau ne s'affichent pas sur la carte.
+- **Calques › Zones de besoin que je n'ai pas trouvées** est désactivé, donc les zones que tu n'as pas trouvées dans le jeu restent cachées.
+- **Points utilisés souvent** ou **Points utilisés rarement** est désactivé.
+- **Points d'alimentation**, **Points d'eau** ou **Points de repos** est désactivé.
+- **Zones utilisées à** est réglé sur une heure. Remets *à toute heure*.
+
 ### Il manque des troupeaux sur la carte.
 - **Calques › Troupeaux non découverts** est désactivé, donc les troupeaux que tu n'as pas trouvés sont cachés.
 - Un filtre d'espèce est actif. Clique sur **TOUTES LES ESPÈCES**.
 - **Seulement les troupeaux que j'ai modifiés** ou **Seulement les troupeaux sans notes écrites** est activé.
 - Une région est choisie. Remets **Toutes les régions**.
+
+### Il manque un observatoire sur la carte.
+Les observatoires que tu n'as pas encore construits ne s'affichent pas comme des observatoires. Tu vois le chantier à cet endroit à la place, comme dans le jeu. Vérifie que **Calques › Habitat, ponts et nettoyages à faire** est activé. Une fois l'observatoire construit dans ta sauvegarde, ou quand tu cliques sur **MARQUER COMME FAIT** sur le chantier, il s'affiche comme un observatoire.
 
 ### Je suis allé à une zone de besoin et il n'y a rien.
 La zone existe bien. Le jeu met ses indices (couches, coins d'alimentation et points d'eau) dans chaque zone, mais chaque troupeau n'utilise qu'une zone de chaque sorte, tirée au hasard pour ta sauvegarde. Les autres n'ont des animaux qu'après une grosse pression de chasse, ou jamais. Ouvre ta sauvegarde et la fiche du troupeau te dit lesquelles ton troupeau utilise : **le troupeau vient ici**. Clique sur une zone pour voir où sont ses indices avec de petits points. L'icône de la zone est au milieu, ce qui peut tomber sur un endroit vide, alors va jusqu'à un point. La zone apparaît sur ta carte du jeu une fois que tu es à environ 5 m d'un indice. En difficulté Rival, il faut presque marcher dessus.
@@ -55,6 +64,9 @@ Non. Le Toybox est un outil non officiel fait par un fan, pas fait par THQ Nordi
 
 ### Est-ce que c'est payant ?
 Non. C'est gratuit. Si tu veux soutenir le projet, tu peux [m'offrir un café](https://buymeacoffee.com/thebaadgoaty).
+
+### Y a-t-il une version Linux ou Steam Deck ?
+Oui. L'appli a un téléchargement Linux sur la [page Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest). Elle te prévient quand une nouvelle version sort. Le site web marche sur tout ce qui a un navigateur.
 
 ### Comment signaler un bug ?
 **AVIS** dans la barre du haut, ou **Paramètres › Donner mon avis**. Dis ce qui s'est passé, sur quoi tu as cliqué et ce que tu attendais. Ça arrive sur la [page Issues](https://github.com/mistersprinkles1/woth2-toybox/issues).

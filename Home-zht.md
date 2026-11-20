@@ -12,13 +12,13 @@ WOTH2 Toybox 是 **Way of the Hunter 2** 的免費輔助應用程式。它會顯
 
 ## 兩種使用方式
 
-| | **Toybox 應用程式（Windows）** | **網站** |
+| | **Toybox 應用程式（Windows 和 Linux）** | **網站** |
 |---|---|---|
 | 在哪裡 | [從 Releases 下載](https://github.com/mistersprinkles1/woth2-toybox/releases/latest) | [woth2toybox.com](https://woth2toybox.com) |
 | 讀取你的存檔 | 遊戲每次存檔時自己讀取 | 要你匯入才會讀取 |
 | 支援 PlayStation 和 Xbox | 可以（無存檔模式） | 可以 |
 | 手機和平板 | 不行 | 可以 |
-| 更新 | 自動更新 | 永遠是最新版 |
+| 更新 | Windows：自動更新。Linux：會通知你，再由你自己下載 | 永遠是最新版 |
 
 ## 頁面
 

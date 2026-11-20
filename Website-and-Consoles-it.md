@@ -27,6 +27,8 @@ Con il tuo salvataggio caricato, il sito ti dà anche Statistiche, nebbia di gue
 
 La prima volta scarica circa 36 MB per leggerlo. Il salvataggio resta in questo browser. Non si aggiorna da solo: dopo altre battute di caccia, importalo di nuovo (**IMPORTA UN SALVATAGGIO PIÙ RECENTE…**). **DIMENTICA IL MIO SALVATAGGIO** lo toglie.
 
+Importare il salvataggio condivide anche i tuoi abbattimenti e una copia del salvataggio senza il tuo nome da cacciatore, per aiutare a migliorare i punteggi dei trofei. Non viene inviato nessun nome, account o Steam ID. Puoi disattivarlo in [Impostazioni](Settings-it#aiuta-a-migliorare-i-punteggi-dei-trofei).
+
 Per leggere un salvataggio serve un browser su PC. Sui telefoni la memoria può finire.
 
 ### Le tue note sul sito
@@ -39,7 +41,7 @@ Apri un branco e premi **CONDIVIDI**. Copia un link che apre il Toybox proprio s
 
 ### Scarica l'app
 
-**SCARICA L'APP** nella barra in alto scarica l'app per Windows. Legge il tuo salvataggio direttamente dal gioco, senza importare niente. Le note del sito non si spostano da sole: usa il Salvataggio cloud, oppure ESPORTA nella pagina Note e IMPORTA nell'app.
+**SCARICA L'APP** nella barra in alto apre una finestra con **SCARICA** (Windows) e **SCARICA PER LINUX**. L'app legge il tuo salvataggio direttamente dal gioco, senza importare niente. Le note del sito non si spostano da sole: usa il Salvataggio cloud, oppure ESPORTA nella pagina Note e IMPORTA nell'app.
 
 ## Su telefono o tablet
 
@@ -48,11 +50,11 @@ Apri un branco e premi **CONDIVIDI**. Copia un link che apre il Toybox proprio s
 - Tieni premuto sulla mappa per mettere una puntina.
 - Un dito sposta, pizzica per lo zoom, ruota due dita per girare (3D), due dita su o giù per inclinare (3D).
 - Tocca la bussola per guardare a nord.
-- Il feedback è in **Impostazioni › INVIA FEEDBACK**.
+- Su telefono la barra in alto è più corta. Il feedback è in **Impostazioni › INVIA FEEDBACK**. La wiki, il Discord e la mod nel gioco sono in **Impostazioni › Aiuto**.
 
 ## PlayStation e Xbox
 
-I salvataggi delle console non si possono leggere, ma tutto il resto funziona. Usa il sito, oppure nell'app per Windows scegli **GIOCO SU CONSOLE** (o **Impostazioni › File di salvataggio › Nessun salvataggio**). Prendi le tue note mentre esplori, spunta tu sfide e trofei e guarda branchi, routine e zone di necessità mentre giochi.
+I salvataggi delle console non si possono leggere, ma tutto il resto funziona. Usa il sito, oppure nell'app scegli **GIOCO SU CONSOLE** (o **Impostazioni › File di salvataggio › Nessun salvataggio**). Prendi le tue note mentre esplori, spunta tu sfide e trofei e guarda branchi, routine e zone di necessità mentre giochi.
 
 ## App o sito?
 
@@ -61,6 +63,6 @@ I salvataggi delle console non si possono leggere, ma tutto il resto funziona. U
 | Legge il tuo salvataggio | Da sola | Lo importi |
 | Sta al passo col gioco | Sì | Lo importi di nuovo |
 | Pagina Salvataggi (backup, copie) | Sì | No |
-| Classifica | Sì | Serve l'app |
+| Classifica | Sì | Serve l'app Toybox o la mod Toybox Stats sul PC dove giochi |
 | Telefoni | No | Sì |
 | CONDIVIDI il link di un branco | No | Sì |

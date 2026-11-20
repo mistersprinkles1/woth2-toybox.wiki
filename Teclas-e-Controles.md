@@ -2,7 +2,7 @@
 
 # Teclas e controles
 
-Aperte **?** na barra de cima ou **F1** para ver isso no app.
+Aperte **?** na barra de cima ou **F1** para ver isso no app. No celular fica em **Ajustes › Ajuda › CONTROLES DE TOQUE**.
 
 ![Keys](images/keys.png)
 

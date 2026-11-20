@@ -27,12 +27,18 @@ Każda liczba, wykres i tabela na stronie idzie za filtrami.
 | rzadkie i unikalne | Pozyskania z rzadkim umaszczeniem. Zwierzęta fabularne się nie liczą. |
 | sprzęt w ręku | Godziny ze sprzętem w ręku (broń, lornetka i tak dalej). Prawdziwy czas gry. Staje, gdy gra jest zapauzowana. |
 | przejechane | Ile przejeżdżasz. |
+| najlepsza seria jednym strzałem | Twoja najdłuższa seria pozyskań jednym strzałem, a pod nią seria, która trwa teraz, i najlepsza w tym sezonie. Wymaga moda Toybox Stats w grze. Bez niego kafelek pokazuje **–**. |
+| punkty sezonu | Twoje punkty wyzwań w tym sezonie. |
+
+Te dwa widać tylko wtedy, gdy żaden filtr nie jest włączony.
 
 Oceny polowania idą **E, D, C, B, A, A+, A++, S, S+, S++** (od 0–9 do 90–100). Przy potrąceniu pojazdem jest *Potrącenie*.
 
-**ŚCIANA TROFEÓW**: Najdalszy strzał, Najcięższe, Najlepsze trofeum (najwięcej gwiazdek, potem punkty) i twoje najnowsze Rzadkie umaszczenie i unikalne. Każda karta pokazuje broń, amunicję, wagę, kondycję, ocenę polowania, odległość, mapę i datę.
+**ŚCIANA TROFEÓW**: Najdalszy strzał, Najcięższe, Najlepsze trofeum (najwięcej gwiazdek, potem punkty) i 5 twoich najnowszych z Rzadkie umaszczenie i unikalne. Każda karta pokazuje broń, amunicję, wagę, kondycję, ocenę polowania, odległość, mapę i datę. **ZAPISZ OBRAZ** przy Najdalszy strzał, Najcięższe i Najlepsze trofeum robi obrazek karty, którym możesz się podzielić.
 
 > **Sprzedane poroża.** Gdy sprzedajesz poroże albo rogi, gra zachowuje tylko gwiazdki, a nie punkty. Toybox pokazuje najbardziej prawdopodobne punkty z **~** z przodu. Oddaj zwierzę do taksydermii, żeby zachować prawdziwe punkty.
+
+> **Wagi z błędu gry.** W maju i czerwcu 2026 błąd gry dał niektórym zwierzętom wagi, jakich mieć nie mogą (np. bizon ważący 3333 kg). Te pozyskania nadal pokazują wagę zapisaną przez grę, z dopiskiem *(błąd gry)*, i nigdy nie liczą się jako twoje Najcięższe.
 
 **Wykresy.** Najedź na słupek, żeby zobaczyć szczegóły. Kliknij słupek, żeby wypisać wszystkie pozyskania w nim.
 - **Pozyskania w czasie:** na dzień, tydzień albo miesiąc, samce i samice jedne na drugich.

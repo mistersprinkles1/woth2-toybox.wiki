@@ -2,7 +2,7 @@
 
 # Klawisze i sterowanie
 
-Kliknij **?** na górnym pasku albo naciśnij **F1**, żeby zobaczyć to w aplikacji.
+Kliknij **?** na górnym pasku albo naciśnij **F1**, żeby zobaczyć to w aplikacji. Na telefonie jest to **Ustawienia › Pomoc › STEROWANIE DOTYKOWE**.
 
 ![Klawisze](images/keys.png)
 

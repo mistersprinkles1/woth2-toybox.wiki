@@ -4,9 +4,9 @@
 
 ## Pobieranie
 
-Pobierz najnowszy plik **WOTH2-Toybox-<version>-windows-x86_64.zip** ze [strony Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest). Ma około 160 MB i jest darmowy. Działa na Windows 10 i 11.
+Pobierz najnowszy plik **WOTH2-Toybox-<version>-windows-x86_64.zip** ze [strony Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest). Ma około 160 MB i jest darmowy. Działa na Windows 10 i 11. Na Linuksa pobierz **WOTH2-Toybox-<version>-linux-x86_64.tar.gz** z tej samej strony.
 
-Nie masz komputera z Windows albo grasz na konsoli? Skorzystaj ze strony: [woth2toybox.com](https://woth2toybox.com). Zobacz [Strona i konsole](Website-and-Consoles-pl).
+Nie masz komputera albo grasz na konsoli? Skorzystaj ze strony: [woth2toybox.com](https://woth2toybox.com). Zobacz [Strona i konsole](Website-and-Consoles-pl).
 
 ## Instalacja
 
@@ -21,9 +21,11 @@ Odinstalować go możesz w każdej chwili w **Ustawienia Windows › Aplikacje �
 
 Działa przy włączonej funkcji Smart App Control w Windows 11. Jedyne programy w pliku zip to oficjalne pliki Godot i Node.js, oba podpisane przez ich twórców. Cała reszta to zwykłe pliki z danymi.
 
+**Linux:** rozpakuj plik i uruchom **WOTH2 Toybox**. Niczego się nie instaluje. Działa z folderu, do którego go rozpakowano.
+
 ## Pierwsze uruchomienie
 
-**1. Komunikat.** Duży komunikat mówi, że Toybox to nieoficjalne narzędzie fanowskie. Kliknij **ROZUMIEM**. Pokazuje się przy każdym uruchomieniu, dopóki nie zaznaczysz **Nie pokazuj więcej**. Możesz go przywrócić przez **Ustawienia › POKAŻ KOMUNIKAT PONOWNIE**.
+**1. Komunikat.** Duży komunikat mówi, że Toybox to nieoficjalne narzędzie fanowskie. Kliknij **ROZUMIEM**. Pokazuje się przy każdym uruchomieniu, dopóki nie zaznaczysz **Nie pokazuj więcej**. Możesz go przywrócić przez **Ustawienia › POKAŻ KOMUNIKAT PONOWNIE**. **DOŁĄCZ DO DISCORDA** na komunikacie otwiera Discorda Toybox w przeglądarce. Komunikat zostaje na ekranie.
 
 ![Komunikat na starcie](images/notice.png)
 
@@ -60,10 +62,13 @@ Górny pasek jest na każdej stronie:
 | **RANKING** | Porównaj swoje polowania z innymi myśliwymi z Toyboxa. Zobacz [Ranking](Leaderboard-pl). |
 | **USTAWIENIA** | Wszystkie opcje. Zobacz [Ustawienia](Settings-pl). |
 | **ODŚWIEŻ** | Czyta zapis jeszcze raz (F5). Bezpieczne, gdy gra działa. |
-| **NOWOŚCI · v1.2.3** | Co się zmieniło, wersja po wersji. |
+| **NOWOŚCI · v1.3.1** | Co się zmieniło, wersja po wersji. Numer to wersja, którą masz. |
+| **MOD DO GRY** | Toybox Stats, mod, który wkłada twoją księgę łowiecką do gry: pobierz go i zobacz, jak go wgrać, na Windows i na Steam Deck / Linux. |
 | **WIKI** | Otwiera tę wiki. |
+| **DISCORD** | Otwiera Discorda Toybox w przeglądarce. |
 | **OPINIA** | Wyślij zgłoszenie błędu, poprawkę, prośbę albo opinię. |
 | **?** | Klawisze i mysz (F1). |
+| **☕** (mały kubek, całkiem po prawej) | Wesprzyj Toybox. Niczego to nie odblokowuje ani nie kupuje. |
 
 Gdy gra działa, górny pasek pokazuje na czerwono **GRA DZIAŁA · TYLKO PODGLĄD**. Wszystko nadal działa. Tylko WCZYTAJ, IMPORTUJ ZAPIS… i ZACZNIJ OD NOWA… na stronie Zapisy czekają, aż zamkniesz grę.
 
@@ -78,6 +83,10 @@ Gra zapisuje plik tylko wtedy, gdy zapisuje stan, więc nowe pozyskania pojawią
 Gdy wyjdzie nowa wersja, karta mówi **Nowa wersja: X**:
 - **ZAKTUALIZUJ TERAZ** pobiera ją (około 160 MB), instaluje i otwiera Toybox ponownie. Twoje notatki, ustawienia i zapisy zostają.
 - **PÓŹNIEJ** zapyta znowu przy następnym uruchomieniu.
+
+Na Linuksie karta ma zamiast tego **POBIERZ**: pobierz nowy plik i rozpakuj go na stary. Twoje notatki, ustawienia i zapisy zostają.
+
+Nie chcesz czekać do następnego uruchomienia? **Ustawienia › Aktualizacje › SPRAWDŹ AKTUALIZACJE** sprawdza od razu.
 
 Po aktualizacji zobaczysz komunikat *Zaktualizowano do X.* Jeśli coś poszło nie tak, napisze dlaczego, a nowy plik zip możesz pobrać ręcznie ze [strony Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest).
 

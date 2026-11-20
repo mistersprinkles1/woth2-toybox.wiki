@@ -92,6 +92,7 @@ Cada opção fica lembrada.
 | Todos os locais de necessidade | Os locais de necessidade de todos os rebanhos na tela. Normalmente você só vê os locais do rebanho que escolheu. |
 | Locais de necessidade que não achei | Desligado por padrão, então os locais de necessidade que você ainda não achou no jogo ficam escondidos e você acha sozinho. Ligue para ver todos. Só com save. |
 | Locais de alimentação / hidratação / descanso | Mostra ou esconde cada tipo de local. |
+| Locais de uso frequente / Locais de uso raro | Mostra ou esconde os locais que um rebanho usa com frequência, ou os que usa raramente. Valem primeiro as suas marcas FREQUENTE / RARAMENTE, depois o que o seu save diz. Os locais que não são nem um nem outro aparecem sempre. |
 | Nomes no mapa | O nome da espécie embaixo de cada rebanho. |
 | Ícones simples (sem círculos) | Ícones de rebanho e de local sem o fundo redondo. |
 | Locais em uso | Escolha uma hora (00:00 a 23:00) para ver só os locais que cada rebanho usa nessa hora. *a qualquer hora* mostra todos. Bom para "onde eles bebem às 6". |
@@ -103,11 +104,11 @@ Cada opção fica lembrada.
 | Névoa de guerra | Sua própria névoa de exploração do save. |
 | Estradas e rios | Estradas, trilhas e rios. |
 | Acampamentos, cabanas e viagem rápida | Acampamentos, o alojamento, cabanas, estações, estacionamentos, estande de tiro. |
-| Postos de caça | Os postos de caça públicos do jogo. |
-| Habitat, pontes e limpezas a fazer | Obras que você ainda não fez: melhorias de habitat, pontes danificadas, estradas bloqueadas e árvores caídas, lagos poluídos, plantas invasoras. |
+| Postos de caça | Os postos de caça do jogo que já estão construídos. Um posto que você ainda tem que construir não aparece como posto. No lugar você vê a obra dele, como no jogo. |
+| Habitat, pontes e limpezas a fazer | Obras que você ainda não fez: melhorias de habitat, pontes danificadas, estradas bloqueadas e árvores caídas, lagos poluídos, plantas invasoras e postos de caça que você pode construir. |
 | …e também os já feitos | As obras feitas também, marcadas com **✓ FEITO** em verde. Ao ligar, aparece a lista do que já foi feito neste mapa. |
 | Nomes de acampamentos, postos e obras | Os nomes desses. |
-| Limites das regiões / Nomes das regiões | As linhas e os nomes grandes das regiões, tipo CONTRAFORTES DE WETIKO. |
+| Limites das regiões / Nomes das regiões | As linhas tracejadas dos limites e os nomes grandes das regiões, tipo CONTRAFORTES DE WETIKO. |
 
 **SEUS**
 
@@ -116,7 +117,7 @@ Cada opção fica lembrada.
 | Barracas, postos e abrigos colocados | Equipamento que você colocou no jogo. |
 | Marcadores do jogo no mapa | Seus marcadores personalizados do mapa do jogo. |
 | Marcadores do Toybox | Seus próprios marcadores (veja [Marcadores](Rebanhos-Anotacoes-e-Marcadores#marcadores-do-toybox)). |
-| Só rebanhos que editei | Só rebanhos com algo seu: uma cor, etiqueta, anotações, comentário, membro ou marca de local. |
+| Só rebanhos que editei (anotações, cor ou marcas) | Só rebanhos com algo seu: uma cor, etiqueta, anotações, comentário, membro ou marca de local. |
 | Só rebanhos sem anotações escritas | Esconde os rebanhos em que você já escreveu anotações, comentários ou etiquetas. Bom para ver o que você ainda não explorou. |
 
 **IR PARA MEU PRÓXIMO MARCADOR DO JOGO (N)** vai até seus marcadores do jogo, um por um, e diz a distância de cada um.
@@ -165,6 +166,8 @@ A ficha do rebanho lista todos os locais e deixa você marcar os que você vê e
 - Clique numa obra de habitat, ponte, estrada bloqueada ou limpeza para ver a ficha dela: o que é, a região, quanto custa e o que melhora (tipo *Limite de condicionamento +5%: Alce das Montanhas Rochosas*).
   - Se já está feita no seu save, aparece **✓ Feito no seu save**.
   - Se não, você pode clicar em **MARCAR FEITO**. Isso fica só no Toybox, nunca no jogo. A obra some do mapa até você ligar *…e também os já feitos*. **NÃO FEITO** desfaz.
+  - Um posto de caça que você ainda não construiu também é uma obra. A ficha diz quanto custa. Quando ele está construído no seu save, ou você clica em **MARCAR FEITO**, o posto aparece no mapa.
+  - Uma obra que você mesmo marcou mostra **✓ Você marcou como feito**.
 - Clique num dos seus marcadores do jogo ou num equipamento colocado para ver o que é.
 - Seu caçador é o ponto vermelho com anel branco.
 

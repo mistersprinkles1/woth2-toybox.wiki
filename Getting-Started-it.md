@@ -4,9 +4,9 @@
 
 ## Download
 
-Scarica il **WOTH2-Toybox-<version>-windows-x86_64.zip** più recente dalla [pagina Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest). Pesa circa 160 MB ed è gratis. Funziona su Windows 10 e 11.
+Scarica il **WOTH2-Toybox-<version>-windows-x86_64.zip** più recente dalla [pagina Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest). Pesa circa 160 MB ed è gratis. Funziona su Windows 10 e 11. Su Linux, scarica **WOTH2-Toybox-<version>-linux-x86_64.tar.gz** dalla stessa pagina.
 
-Non hai un PC Windows o giochi su console? Usa il sito: [woth2toybox.com](https://woth2toybox.com). Vedi [Sito e console](Website-and-Consoles-it).
+Non hai un PC o giochi su console? Usa il sito: [woth2toybox.com](https://woth2toybox.com). Vedi [Sito e console](Website-and-Consoles-it).
 
 ## Installazione
 
@@ -21,9 +21,11 @@ Puoi disinstallarlo quando vuoi da **Impostazioni di Windows › App › App ins
 
 Funziona anche con Smart App Control di Windows 11 attivo. Gli unici programmi nello zip sono i file ufficiali di Godot e Node.js, entrambi firmati da chi li fa. Tutto il resto sono file normali.
 
+**Linux:** estrai il file e avvia **WOTH2 Toybox**. Non c'è la finestra di installazione. Parte dalla cartella in cui l'hai estratto.
+
 ## Primo avvio
 
-**1. L'avviso.** Un grande avviso dice che il Toybox è uno strumento non ufficiale fatto da fan. Premi **HO CAPITO**. Compare a ogni avvio finché non spunti **Non mostrarlo più**. Puoi farlo tornare con **Impostazioni › MOSTRA DI NUOVO L'AVVISO**.
+**1. L'avviso.** Un grande avviso dice che il Toybox è uno strumento non ufficiale fatto da fan. Premi **HO CAPITO**. Compare a ogni avvio finché non spunti **Non mostrarlo più**. Puoi farlo tornare con **Impostazioni › MOSTRA DI NUOVO L'AVVISO**. **UNISCITI AL DISCORD** sull'avviso apre il Discord del Toybox nel browser. L'avviso resta aperto.
 
 ![Avviso all'avvio](images/notice.png)
 
@@ -60,10 +62,13 @@ La barra in alto c'è su ogni pagina:
 | **CLASSIFICA** | Confronta la tua caccia con quella degli altri cacciatori del Toybox. Vedi [Classifica](Leaderboard-it). |
 | **IMPOSTAZIONI** | Ogni opzione. Vedi [Impostazioni](Settings-it). |
 | **AGGIORNA** | Rilegge il salvataggio (F5). Si può fare anche col gioco aperto. |
-| **NOVITÀ · v1.2.3** | Cosa è cambiato, versione per versione. |
+| **NOVITÀ · v1.3.1** | Cosa è cambiato, versione per versione. Il numero è la versione che hai. |
+| **MOD NEL GIOCO** | Toybox Stats, la mod che mette il tuo registro di caccia dentro il gioco: scaricala e guarda come installarla, per Windows e per Steam Deck / Linux. |
 | **WIKI** | Apre questa wiki. |
+| **DISCORD** | Apre il Discord del Toybox nel browser. |
 | **FEEDBACK** | Manda una segnalazione di bug, una correzione, una richiesta o un'opinione. |
 | **?** | Tasti e mouse (F1). |
+| **☕** (tazzina, tutto a destra) | Sostieni il Toybox. Non sblocca e non compra niente. |
 
 Mentre il gioco è aperto, la barra in alto mostra **GIOCO APERTO · SOLO VISIONE** in rosso. Funziona tutto lo stesso. Solo CARICA, IMPORTA UN SALVATAGGIO e RICOMINCIA DA ZERO nella pagina Salvataggi aspettano che il gioco sia chiuso.
 
@@ -78,6 +83,10 @@ Il gioco scrive nel salvataggio solo quando salva, quindi le nuove prede compaio
 Quando esce una nuova versione, una finestra dice **Nuova versione: X**:
 - **AGGIORNA ORA** la scarica (circa 160 MB), la mette al suo posto e riapre il Toybox. Le tue note, impostazioni e salvataggi restano.
 - **DOPO** te lo richiede al prossimo avvio.
+
+Su Linux la finestra ha **SCARICA** al suo posto: prendi il file nuovo ed estrailo sopra quello vecchio. Le tue note, impostazioni e salvataggi restano.
+
+Non vuoi aspettare il prossimo avvio? **Impostazioni › Aggiornamenti › CERCA AGGIORNAMENTI** controlla subito.
 
 Dopo l'aggiornamento un messaggio dice *Aggiornato alla X.* Se qualcosa è andato storto ti dice perché, e puoi scaricare tu lo zip nuovo da [Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest).
 

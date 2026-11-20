@@ -92,6 +92,7 @@ Chaque interrupteur est mémorisé.
 | Toutes les zones de besoin | Les zones de besoin de chaque troupeau à l'écran. Normalement, tu ne vois que les zones du troupeau choisi. |
 | Zones de besoin que je n'ai pas trouvées | Désactivé au départ, pour que les zones de besoin pas encore trouvées dans le jeu restent cachées et que tu les trouves toi-même. Active-le pour toutes les voir. Seulement avec une sauvegarde. |
 | Points d'alimentation / Points d'eau / Points de repos | Affiche ou cache chaque type de zone. |
+| Points utilisés souvent / Points utilisés rarement | Affiche ou cache les zones qu'un troupeau utilise souvent, ou celles qu'il utilise rarement. Ça suit d'abord tes propres marques SOUVENT / RAREMENT, puis ce que dit ta sauvegarde. Les zones qui ne sont ni l'un ni l'autre s'affichent toujours. |
 | Noms sur la carte | Le nom de l'espèce sous chaque troupeau. |
 | Icônes simples (sans cercles) | Les icônes des troupeaux et des zones sans le fond rond. |
 | Zones utilisées à | Choisis une heure (de 00:00 à 23:00) pour ne voir que les zones que chaque troupeau utilise à ce moment-là. *à toute heure* les montre toutes. Pratique pour savoir « où ils boivent à 6 h ». |
@@ -103,11 +104,11 @@ Chaque interrupteur est mémorisé.
 | Brouillard de guerre | Ton propre brouillard d'exploration, tiré de la sauvegarde. |
 | Routes et rivières | Routes, chemins et rivières. |
 | Campements, cabanes et voyage rapide | Campements, le gîte, les cabanes, les stations, les parkings, le champ de tir. |
-| Observatoires | Les observatoires publics du jeu. |
-| Habitat, ponts et nettoyages à faire | Les chantiers pas encore faits : améliorations d'habitat, ponts abîmés, routes bloquées et arbres tombés, lacs pollués, plantes invasives. |
+| Observatoires | Les observatoires du jeu qui sont construits. Un observatoire qu'il te reste à construire ne s'affiche pas comme un observatoire. Tu vois son chantier à la place, comme dans le jeu. |
+| Habitat, ponts et nettoyages à faire | Les chantiers pas encore faits : améliorations d'habitat, ponts abîmés, routes bloquées et arbres tombés, lacs pollués, plantes invasives, et les observatoires que tu peux construire. |
 | …et aussi ceux déjà faits | Les chantiers faits aussi, marqués **✓ FAIT** en vert. L'activer liste ce qui est fait sur cette carte. |
 | Noms des campements, observatoires et chantiers | Leurs étiquettes. |
-| Limites des régions / Noms des régions | Les lignes et les grands noms des régions, comme CONTREFORTS DE WETIKO. |
+| Limites des régions / Noms des régions | Les limites en pointillés et les grands noms des régions, comme CONTREFORTS DE WETIKO. |
 
 **LES TIENS**
 
@@ -116,7 +117,7 @@ Chaque interrupteur est mémorisé.
 | Tentes, observatoires, affûts posés | L'équipement que tu as posé dans le jeu. |
 | Repères de la carte du jeu | Tes repères perso de la carte du jeu. |
 | Épingles Toybox | Tes propres épingles (voir [Épingles](Herd-Notes-and-Pins-fr#épingles-toybox)). |
-| Seulement les troupeaux que j'ai modifiés | Seulement les troupeaux qui ont quelque chose à toi : une couleur, un tag, des notes, un commentaire, un membre ou une marque de zone. |
+| Seulement les troupeaux que j'ai modifiés (notes, couleur ou marques) | Seulement les troupeaux qui ont quelque chose à toi : une couleur, un tag, des notes, un commentaire, un membre ou une marque de zone. |
 | Seulement les troupeaux sans notes écrites | Cache les troupeaux sur lesquels tu as déjà écrit des notes, des commentaires ou des tags. Pratique pour voir ce que tu n'as pas encore repéré. |
 
 **ALLER À MON PROCHAIN REPÈRE DU JEU (N)** va vers tes repères du jeu un par un et dit à quelle distance est chacun.
@@ -165,6 +166,8 @@ La fiche du troupeau liste chaque zone et te laisse marquer celles où tu les vo
 - Clique sur un chantier d'habitat, un pont, une route bloquée ou un nettoyage pour sa fiche : ce que c'est, la région, ce que ça coûte et à quoi ça sert (comme *Limite de condition +5 % : Wapiti des Rocheuses*).
   - S'il est fait dans ta sauvegarde, elle affiche **✓ Fait dans ta sauvegarde**.
   - Sinon, tu peux cliquer sur **MARQUER COMME FAIT**. Ça ne compte que dans le Toybox, jamais dans ton jeu. Ça cache le chantier de la carte jusqu'à ce que tu actives *…et aussi ceux déjà faits*. **PAS FAIT** revient en arrière.
+  - Un observatoire que tu n'as pas encore construit est un chantier aussi. Sa fiche dit ce qu'il coûte. Une fois construit dans ta sauvegarde, ou quand tu cliques sur **MARQUER COMME FAIT**, l'observatoire s'affiche sur la carte.
+  - Un chantier que tu as marqué toi-même affiche **✓ Tu l'as marqué comme fait**.
 - Clique sur un de tes repères du jeu ou sur ton équipement posé pour voir ce que c'est.
 - Ton chasseur, c'est le point rouge avec un anneau blanc.
 

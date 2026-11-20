@@ -2,7 +2,7 @@
 
 # Teclas y controles
 
-Pulsa **?** en la barra superior o **F1** para verlos en la app.
+Pulsa **?** en la barra superior o **F1** para verlos en la app. En el móvil está en **Configuración › Ayuda › CONTROLES TÁCTILES**.
 
 ![Teclas](images/keys.png)
 

@@ -18,6 +18,8 @@
 | **Spoilery** | Rozmyj · Zawsze pokazuj | Strony encyklopedii o tym, jak gra działa od środka, są rozmyte, dopóki ich nie klikniesz. |
 | **Widok mapy** | Ostatnio używany widok · 3D · 2D | 2D albo 3D na starcie aplikacji. |
 
+Na stronie wiersz **Plik zapisu** ma zamiast tego **IMPORTUJ MÓJ ZAPIS…** (a potem **IMPORTUJ NOWSZY ZAPIS…** i **ZAPOMNIJ MÓJ ZAPIS**). Zobacz [Strona i konsole](Website-and-Consoles-pl#zaimportuj-swój-zapis-gracze-na-pc).
+
 Przełączniki warstw mapy (WARSTWY po lewej) są zapamiętywane tak, jak je ustawisz.
 
 ## Twoje dane
@@ -47,6 +49,7 @@ Trzymaj pinezki i notatki o stadach w chmurze i miej je na każdym telefonie i k
 - Twoje notatki są zamknięte kodem, więc nikt inny ich nie przeczyta. Bez kodu kopii w chmurze nie da się otworzyć, nawet nam.
 - Jeśli dwa urządzenia zmieniły coś w tym samym czasie, obie zmiany zostają.
 - Nowy telefon albo wyczyszczona przeglądarka? Wpisz kod jeszcze raz, a notatki wrócą.
+- **UŻYJ KODU…** przełącza to urządzenie na kod z twojego drugiego telefonu albo komputera.
 - **WYŁĄCZ TUTAJ** wyłącza to na tym urządzeniu. Twoje notatki zostają tutaj, a kopia w chmurze zostaje dla twoich innych urządzeń.
 
 Wiersz pod kartą mówi, co się dzieje: *Zapisywanie…*, *Zapisano w chmurze*, *Brak sieci - spróbuję ponownie* i tak dalej.
@@ -60,6 +63,13 @@ Twoje ubicia i twój zapis pomagają ulepszyć punktację trofeów dla wszystkic
 - Raz dziennie kopia twojego zapisu bez imienia twojego myśliwego.
 
 Nie są wysyłane żadne imiona, konta ani Steam ID. Nie ma to nic wspólnego z [Rankingiem](Leaderboard-pl).
+
+## Aktualizacje
+
+Pokazuje, którą wersję masz.
+
+- **SPRAWDŹ AKTUALIZACJE** od razu szuka nowej wersji. Nie ma tego na stronie, bo ona zawsze jest najnowsza.
+- **NOWOŚCI** pokazuje, co się zmieniło, wersja po wersji (tak samo jak na górnym pasku).
 
 ## Wyślij opinię
 
@@ -81,6 +91,8 @@ Trafia to na [stronę Issues](https://github.com/mistersprinkles1/woth2-toybox/i
 **WIKI: JAK WSZYSTKO DZIAŁA** otwiera tę wiki.
 
 **DOŁĄCZ DO DISCORDA** otwiera Discorda Toybox w przeglądarce.
+
+**MOD DO GRY: POBIERZ** otwiera pobieranie Toybox Stats, moda, który wkłada twoją księgę łowiecką do gry, razem z krokami, jak go wgrać.
 
 ## Dół strony
 

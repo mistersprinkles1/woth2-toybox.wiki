@@ -4,7 +4,7 @@
 
 Miss dich mit anderen Toybox-Jägern: Herausforderungspunkte, meiste Erlegungen, weiteste Schüsse, schwerste und beste Trophäen jeder Art und mehr. Ob du mitmachst, entscheidest du.
 
-Die Bestenlisten werden aus dem Jagdprotokoll in deinem Spielstand berechnet, deshalb brauchen sie die Toybox-App auf dem PC, auf dem du spielst.
+Die Bestenlisten werden aus dem Jagdprotokoll in deinem Spielstand berechnet, deshalb brauchen sie die Toybox-App oder die Toybox-Stats-Mod auf dem PC, auf dem du spielst. Mit der Mod kannst du direkt im Spiel beitreten, ohne die App.
 
 ## Beitreten
 
@@ -24,7 +24,9 @@ Jedes Steam-Konto hat einen Platz. Hat ihn schon ein anderer deiner Jäger, frag
 
 Oben: **IN DEN BESTENLISTEN ALS** dein Name, dein Rang und Titel und dein Platz bei den Herausforderungspunkten dieser Saison (*#3 von 11 · 70 Saisonpunkte*).
 
-Gruppen: **REKORDE, AUF DER JAGD, ARTEN, WAFFEN, HERAUSFORDERUNGEN, TROPHÄEN**. Die meisten Bestenlisten haben **GESAMT** und **DIESE SAISON**.
+Gruppen: **REKORDE, AUF DER JAGD, ARTEN, WAFFEN, HERAUSFORDERUNGEN, TROPHÄEN**. Die meisten Bestenlisten haben **GESAMT** und **DIESE SAISON**, und jede Bestenliste hat eine Seite **VANILLA** und eine Seite **GEMODDET** (siehe [Vanilla und Gemoddet](#vanilla-und-gemoddet)). Die Bestenlisten öffnen sich auf deiner eigenen Seite.
+
+Ein grüner Punkt neben einem Namen heißt, dass dieser Jäger gerade im Spiel ist. Klick auf einen Namen für die Karte dieses Jägers.
 
 Jede Bestenliste zeigt deinen Wert und Platz (*Du #2 von 18*) und wer vorne ist. Klick auf eine Bestenliste, um sie ganz zu sehen: die Top 3 auf dem Podest, dann alle anderen bis Platz 100, du in Gold. Bei Gleichstand gewinnt, wer zuerst da war.
 
@@ -32,9 +34,9 @@ Jede Bestenliste zeigt deinen Wert und Platz (*Du #2 von 18*) und wer vorne ist.
 
 **REKORDE**
 - **Weitester Schuss:** dein weitester Schuss bei einer Erlegung.
-- **Längste Verfolgung:** die Verfolgungsdistanz des Spiels aus dem Erlegungsbildschirm, also wie weit das Tier nach dem Treffer noch gelaufen ist.
+- **Längste Ein-Schuss-Serie:** die meisten Erlegungen in Folge, jede mit einem Schuss gestreckt. Triffst du ein Tier und verlierst es, ist die Serie gerissen. Sie braucht die Toybox-Stats-Mod im laufenden Spiel.
 - **Perfekte Jagden (S++):** Erlegungen mit Jagdwertung S++.
-- **Gefahrene Strecke:** die Gesamtstrecke des Spiels. Nur Gesamt.
+- **Saisonpunkte:** die Punkte der Herausforderungen, die du in dieser Saison geschafft hast.
 
 **AUF DER JAGD**
 - **Erlegungen:** alle.
@@ -44,6 +46,7 @@ Jede Bestenliste zeigt deinen Wert und Platz (*Du #2 von 18*) und wer vorne ist.
 
 **ARTEN** (wähl irgendein Tier)
 - **Beste Trophäe**, **Schwerstes**, **Weitester Schuss** für dieses Tier.
+- Der Maultierhirsch hat zwei Bestenlisten für Beste Trophäe, **Typisch** und **Untypisch**, weil untypische Geweihe viel mehr Punkte bringen.
 
 **WAFFEN** (Gewehr, Bogen, Armbrust, Schrotflinte, dann *jedes Gewehr* oder eine bestimmte Waffe)
 - **Erlegungen** und **Weitester Schuss** damit.
@@ -51,15 +54,18 @@ Jede Bestenliste zeigt deinen Wert und Platz (*Du #2 von 18*) und wer vorne ist.
 **HERAUSFORDERUNGEN**
 - **Herausforderungspunkte** (gesamt) oder **Saisonpunkte** (diese Saison).
 - **Diese Woche:** Punkte seit Montag 00:00 UTC.
+- **Elite-Herausforderungen** und **Super-Elite-Herausforderungen:** wie viele du geschafft hast.
 
 **TROPHÄEN**
 - Saisontrophäen, sortiert nach Gold, dann Silber, dann Bronze.
 
 ## Saisons
 
-- Eine neue Saison beginnt am **1. jedes Monats** um 00:00 UTC. Saison 1 war im Oktober 2026.
+- Eine neue Saison beginnt am **1. jedes Monats** um 00:00 UTC. Saison 1 lief vom 20. Oktober bis zum 1. November 2026.
 - Die Bestenlisten **DIESE SAISON** fangen jede Saison neu an. **GESAMT** nie.
-- Wenn eine Saison endet, werden die Top 100 jeder Bestenliste festgehalten, und **die Plätze 1, 2 und 3 jeder Bestenliste gewinnen eine Saisontrophäe**. Sie stehen in deiner **TROPHÄENSCHRANK** (Herausforderungen › Belohnungen) und in der Bestenliste TROPHÄEN.
+- Wenn eine Saison endet, werden die Top 100 jeder Bestenliste festgehalten, und **die Plätze 1, 2 und 3 jeder Bestenliste gewinnen eine Saisontrophäe**, auf der Vanilla-Seite und auf der Gemoddet-Seite. Sie stehen in deiner **TROPHÄENSCHRANK** (Herausforderungen › Belohnungen) und in der Bestenliste TROPHÄEN.
+- Die Trophäen werden 3 Tage nach Saisonende vergeben, damit deine letzten Jagden noch zählen, wenn sie spät ankommen. Gewinnen können nur Jäger, die schon vor Saisonende in den Bestenlisten waren.
+- Zu den Saisonpunkten zählen weder das Wachstum durch Serien noch Serien-Boni. Zu den Herausforderungspunkten gesamt schon.
 - Ältere Saisons stehen als Chips da, damit du zurückschauen kannst.
 
 ## Was gesendet wird
@@ -68,8 +74,18 @@ Erst wenn du beitrittst. Jedes Mal, wenn die Toybox deinen Spielstand liest, sen
 - deinen Namen in der Bestenliste und den Namen deines Jägers
 - dein Jagdprotokoll: für jede Erlegung Art, Geschlecht, Waffe, Munition, Schussdistanz, Gewicht, Verfolgungsdistanz, Fitness, Spielzeit, Wetter, gesehen oder nicht, Hund, Jagdwertung, Sterne, Karte, Fell, Trophäenpunkte und ob es präpariert ist
 - deine gefahrene Strecke, deinen Titel und die Version der Toybox
+- welche anderen Mods, Spiel-Patches oder Spielstand-Änderungen gefunden wurden, für die Seiten Vanilla und Gemoddet
 
 Die Bestenliste berechnet daraus jede Zahl. Sonst wird nichts aus deinem Spielstand gesendet.
+
+## Vanilla und Gemoddet
+
+Es gibt zwei Sätze von Bestenlisten: **VANILLA** für normale Spiele und **GEMODDET** für gemoddete.
+
+- Was dich zu Gemoddet bringt: andere Mods im Spiel, geänderte Spieldateien, Spiel-Patches, Trainer und bearbeitete Spielstände. Ein Jagdprotokoll, das nicht echt sein kann, auch: ein Tier auf einer Karte, auf der es nicht lebt, eine Ladung in einer Waffe mit anderem Kaliber oder ein Schuss aus mehr als 1.150 m.
+- Die Toybox-Stats-Mod nicht. ReShade und Tools für Frame Generation oder Upscaling (OptiScaler, DLSS Enabler, FSR 3 Frame Gen) auch nicht.
+- Bist du einmal bei Gemoddet, bleibst du dort, auch wenn du die Mods später wieder rausnimmst.
+- Saisontrophäen und Event-Trophäen der Feiertage werden auf jeder Seite vergeben.
 
 ## Aussteigen
 

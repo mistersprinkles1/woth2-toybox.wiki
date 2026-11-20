@@ -29,11 +29,20 @@ Gdy sprzedajesz poroże albo rogi, gra zachowuje tylko gwiazdki, a nie punkty. L
 ### Karta stada mówi, że strefy „jeszcze nie znaleziono”.
 Tej strefy nie odkryto jeszcze w grze. Żeby zobaczyć ją na mapie, włącz **Warstwy › Nieodkryte strefy potrzeb**. Pokaże się z ciemniejszą ikoną.
 
+### Na mapie nie widać niektórych stref potrzeb stada.
+- **Warstwy › Nieodkryte strefy potrzeb** jest wyłączone, więc strefy nieodkryte w grze zostają ukryte.
+- Wyłączone jest **Miejsca używane często** albo **Miejsca używane rzadko**.
+- Wyłączone jest **Miejsca żeru**, **Wodopoje** albo **Miejsca odpoczynku**.
+- **Strefy używane o** jest ustawione na godzinę. Ustaw z powrotem *o każdej porze*.
+
 ### Na mapie brakuje stad.
 - **Warstwy › Nieodkryte stada** jest wyłączone, więc nieodkryte stada są ukryte.
 - Włączony jest filtr gatunku. Kliknij **WSZYSTKIE GATUNKI**.
 - Włączone jest **Tylko stada, które edytowano** albo **Tylko stada bez wpisanych notatek**.
 - Wybrany jest region. Ustaw z powrotem **Wszystkie regiony**.
+
+### Na mapie brakuje ambony.
+Ambony, których jeszcze nie zbudowano, nie pokazują się jako ambony. W tym miejscu widać zamiast tego pracę, tak jak w grze. Sprawdź, czy **Warstwy › Siedlisko, mosty i sprzątanie do zrobienia** jest włączone. Gdy ambona zostanie zbudowana w twoim zapisie albo klikniesz **OZNACZ JAKO GOTOWE** na pracy, pokaże się jako ambona.
 
 ### Na miejscu strefy potrzeb nic nie ma.
 Strefa jest prawdziwa. Gra rozmieszcza ślady (legowiska, miejsca żeru i picia) w każdej strefie, ale każde stado używa tylko jednej strefy każdego rodzaju, wylosowanej dla twojego zapisu. Do pozostałych zwierzęta przychodzą dopiero po intensywnych polowaniach w tamtym miejscu albo nigdy. Otwórz swój zapis, a karta stada powie, których używa twoje stado: **stado tu chodzi**. Kliknij strefę, żeby zobaczyć małymi kropkami, gdzie są jej ślady. Ikona strefy stoi pośrodku nich, co może wypaść na pustym terenie, więc podejdź do kropki. Strefa pojawi się na twojej mapie w grze, gdy będziesz w odległości około 5 m od śladu. Na poziomie Rywal trzeba niemal na nim stanąć.
@@ -55,6 +64,9 @@ Nie. Toybox to nieoficjalne narzędzie fanowskie, niezrobione przez THQ Nordic a
 
 ### Czy to coś kosztuje?
 Nie. Jest za darmo. Jeśli chcesz wesprzeć projekt, możesz [postawić mi kawę](https://buymeacoffee.com/thebaadgoaty).
+
+### Czy jest wersja na Linuksa albo Steam Decka?
+Tak. Aplikację na Linuksa pobierzesz ze [strony Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest). Daje znać, gdy wyjdzie nowa wersja. Strona działa na wszystkim, co ma przeglądarkę.
 
 ### Jak zgłosić błąd?
 **OPINIA** na górnym pasku albo **Ustawienia › Wyślij opinię**. Napisz, co się stało, co kliknięto i czego się spodziewano. Trafi to na [stronę Issues](https://github.com/mistersprinkles1/woth2-toybox/issues).

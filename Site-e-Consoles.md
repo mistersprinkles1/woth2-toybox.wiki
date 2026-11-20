@@ -27,6 +27,8 @@ Com o seu save, o site ganha também Estatísticas, névoa de guerra, suas colet
 
 Na primeira vez ele baixa uns 36 MB para ler o save. Seu save fica neste navegador. Ele não atualiza sozinho: depois de caçar mais, importe de novo (**IMPORTAR SAVE MAIS NOVO…**). **ESQUECER MEU SAVE** tira ele.
 
+Importar o save também compartilha seus abates e uma cópia do seu save sem o nome do seu caçador, para ajudar a melhorar a pontuação dos troféus. Nenhum nome, conta ou Steam ID é enviado. Dá para desligar em [Ajustes](Ajustes#ajude-a-melhorar-a-pontuação-dos-troféus).
+
 Ler um save precisa de navegador no PC. No celular a memória pode acabar.
 
 ### Suas anotações no site
@@ -39,7 +41,7 @@ Abra um rebanho e aperte **COMPARTILHAR**. Ele copia um link que abre o Toybox d
 
 ### Baixar o app
 
-**BAIXAR O APP** na barra de cima baixa o app para Windows. Ele lê o save direto do jogo, sem importar nada. Suas anotações do site não passam sozinhas: use o Save na nuvem, ou EXPORTAR na página Anotações e IMPORTAR no app.
+**BAIXAR O APP** na barra de cima abre uma janela com **BAIXAR** (Windows) e **BAIXAR PARA LINUX**. O app lê o save direto do jogo, sem importar nada. Suas anotações do site não passam sozinhas: use o Save na nuvem, ou EXPORTAR na página Anotações e IMPORTAR no app.
 
 ## No celular ou tablet
 
@@ -48,11 +50,11 @@ Abra um rebanho e aperte **COMPARTILHAR**. Ele copia um link que abre o Toybox d
 - Toque e segure no mapa para colocar um marcador.
 - Um dedo move, pinçar dá zoom, girar dois dedos vira (3D), dois dedos para cima ou para baixo inclinam (3D).
 - Toque na bússola para virar ao norte.
-- O feedback fica em **Ajustes › Enviar feedback**.
+- No celular a barra de cima é mais curta. O feedback fica em **Ajustes › Enviar feedback**. A wiki, o Discord e o mod do jogo ficam em **Ajustes › Ajuda**.
 
 ## PlayStation e Xbox
 
-Saves de console não dá para ler, mas todo o resto funciona. Use o site, ou no app para Windows escolha **JOGO NO CONSOLE** (ou **Ajustes › Arquivo de save › Nenhum save**). Faça suas anotações enquanto explora, marque desafios e troféus você mesmo, e consulte rebanhos, rotinas e locais de necessidade enquanto joga.
+Saves de console não dá para ler, mas todo o resto funciona. Use o site, ou no app escolha **JOGO NO CONSOLE** (ou **Ajustes › Arquivo de save › Nenhum save**). Faça suas anotações enquanto explora, marque desafios e troféus você mesmo, e consulte rebanhos, rotinas e locais de necessidade enquanto joga.
 
 ## App ou site?
 
@@ -61,6 +63,6 @@ Saves de console não dá para ler, mas todo o resto funciona. Use o site, ou no
 | Lê seu save | Sozinho | Importando |
 | Acompanha o jogo | Sim | Importe de novo |
 | Página Saves (backups, cópias) | Sim | Não |
-| Ranking | Sim | Precisa do app |
+| Ranking | Sim | Precisa do app do Toybox ou do mod Toybox Stats no PC onde você joga |
 | Celular | Não | Sim |
 | COMPARTILHAR link de rebanho | Não | Sim |

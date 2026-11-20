@@ -27,12 +27,18 @@ Chaque chiffre, graphique et tableau de la page suit les filtres.
 | rares et uniques | Les prélèvements avec un pelage rare. Les animaux d'histoire ne comptent pas. |
 | équipement en main | Les heures passées avec un équipement en main (armes, jumelles, etc.). Du vrai temps de jeu. S'arrête quand le jeu est en pause. |
 | parcourus | La distance parcourue en voiture. |
+| meilleure série en un tir | Ta plus longue série d'animaux abattus d'un seul tir, avec ta série en cours et ta meilleure de la saison en dessous. Il faut le mod Toybox Stats dans le jeu. Sans lui, la case affiche **–**. |
+| points de saison | Tes points de défi de cette saison. |
+
+Ces deux-là ne s'affichent que quand aucun filtre n'est actif.
 
 Les classements de chasse vont de **E, D, C, B, A, A+, A++, S, S+, S++** (de 0–9 à 90–100). Un animal tué sur la route affiche *Animal tué sur la route*.
 
-**MUR DES TROPHÉES** : Tir le plus lointain, Le plus lourd, Meilleur trophée (le plus d'étoiles, puis le score) et ton dernier Pelage rare et unique. Chaque carte montre l'arme, la munition, le poids, la condition, le classement de chasse, la distance, la carte et la date.
+**MUR DES TROPHÉES** : Tir le plus lointain, Le plus lourd, Meilleur trophée (le plus d'étoiles, puis le score) et tes 5 derniers Pelage rare et unique. Chaque carte montre l'arme, la munition, le poids, la condition, le classement de chasse, la distance, la carte et la date. **ENREGISTRER L'IMAGE** sur Tir le plus lointain, Le plus lourd et Meilleur trophée fait une image de la carte à partager.
 
 > **Bois vendus.** Quand tu vends des bois ou des cornes, le jeu ne garde que les étoiles, pas le score. Le Toybox montre le score le plus probable avec un **~** devant. Envoie l'animal à l'empaillage pour garder le vrai score.
+
+> **Poids dus à un bug du jeu.** En mai et juin 2026, un bug du jeu a donné à certains animaux des poids impossibles (comme un bison de 3 333 kg). Ces prélèvements affichent toujours le poids que le jeu a enregistré, marqué *(bug du jeu)*, et ils ne comptent jamais comme ton Le plus lourd.
 
 **Graphiques.** Survole une barre pour les détails. Clique sur une barre pour lister chaque prélèvement qu'elle contient.
 - **Prélèvements dans le temps :** par jour, semaine ou mois, mâles et femelles empilés.

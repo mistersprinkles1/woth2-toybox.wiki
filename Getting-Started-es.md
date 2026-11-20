@@ -4,9 +4,9 @@
 
 ## Descarga
 
-Descarga el **WOTH2-Toybox-<version>-windows-x86_64.zip** más nuevo de la [página de Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest). Ocupa unos 160 MB y es gratis. Funciona en Windows 10 y 11.
+Descarga el **WOTH2-Toybox-<version>-windows-x86_64.zip** más nuevo de la [página de Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest). Ocupa unos 160 MB y es gratis. Funciona en Windows 10 y 11. En Linux, descarga **WOTH2-Toybox-<version>-linux-x86_64.tar.gz** de la misma página.
 
-¿No tienes un ordenador con Windows o juegas en consola? Usa la web: [woth2toybox.com](https://woth2toybox.com). Mira [Web y consolas](Website-and-Consoles-es).
+¿No tienes ordenador o juegas en consola? Usa la web: [woth2toybox.com](https://woth2toybox.com). Mira [Web y consolas](Website-and-Consoles-es).
 
 ## Instalación
 
@@ -21,9 +21,11 @@ Puedes desinstalarlo cuando quieras desde **Configuración de Windows › Aplica
 
 Funciona con el Control inteligente de aplicaciones de Windows 11 activado. Los únicos programas del zip son los archivos oficiales de Godot y Node.js, firmados por sus creadores. Todo lo demás son archivos de contenido.
 
+**Linux:** descomprime el archivo y abre **WOTH2 Toybox**. No sale la ventana de instalar. Funciona desde la carpeta donde lo has descomprimido.
+
 ## Primer arranque
 
-**1. El aviso.** Un aviso grande dice que el Toybox es una herramienta no oficial hecha por un fan. Pulsa **ENTENDIDO**. Sale en cada arranque hasta que marques **No volver a mostrar**. Puedes recuperarlo con **Configuración › VOLVER A MOSTRAR EL AVISO**.
+**1. El aviso.** Un aviso grande dice que el Toybox es una herramienta no oficial hecha por un fan. Pulsa **ENTENDIDO**. Sale en cada arranque hasta que marques **No volver a mostrar**. Puedes recuperarlo con **Configuración › VOLVER A MOSTRAR EL AVISO**. **ÚNETE AL DISCORD** en el aviso abre el Discord de Toybox en tu navegador. El aviso se queda abierto.
 
 ![Aviso de inicio](images/notice.png)
 
@@ -60,10 +62,13 @@ La barra superior está en todas las páginas:
 | **RANKING** | Compara tu caza con la de otros cazadores del Toybox. Mira [Ranking](Leaderboard-es). |
 | **CONFIGURACIÓN** | Todas las opciones. Mira [Configuración](Settings-es). |
 | **RECARGAR** | Vuelve a leer la partida (F5). Sin problema con el juego abierto. |
-| **NOVEDADES · v1.2.3** | Qué ha cambiado, versión a versión. |
+| **NOVEDADES · v1.3.1** | Qué ha cambiado, versión a versión. El número es la versión que tienes. |
+| **MOD PARA EL JUEGO** | Toybox Stats, el mod que pone tu libro de caza dentro del juego: descárgalo y mira cómo instalarlo, en Windows y en Steam Deck / Linux. |
 | **WIKI** | Abre esta wiki. |
+| **DISCORD** | Abre el Discord de Toybox en tu navegador. |
 | **OPINIÓN** | Envía un fallo, una corrección, una petición o tu opinión. |
 | **?** | Teclas y ratón (F1). |
+| **☕** (taza pequeña, a la derecha del todo) | Apoya el Toybox. No desbloquea ni compra nada. |
 
 Con el juego abierto, la barra superior muestra **JUEGO ABIERTO · SOLO VER** en rojo. Todo sigue funcionando. Solo CARGAR, IMPORTAR UNA PARTIDA y EMPEZAR DE CERO en la página Partidas esperan a que cierres el juego.
 
@@ -78,6 +83,10 @@ El juego solo escribe en la partida cuando guarda, así que las piezas nuevas ap
 Cuando sale una versión nueva, una ventana dice **Versión nueva: X**:
 - **ACTUALIZAR AHORA** la descarga (unos 160 MB), la coloca y vuelve a abrir el Toybox. Tus notas, tu configuración y tus partidas se quedan.
 - **MÁS TARDE** te lo vuelve a preguntar en el próximo arranque.
+
+En Linux la ventana tiene **DESCARGAR** en su lugar: descarga el archivo nuevo y descomprímelo encima del antiguo. Tus notas, tu configuración y tus partidas se quedan.
+
+¿No quieres esperar al próximo arranque? **Configuración › Actualizaciones › BUSCAR ACTUALIZACIONES** busca al momento.
 
 Tras la actualización sale el mensaje *Actualizado a la X.* Si algo ha fallado, te dice por qué, y puedes descargar tú el zip nuevo de [Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest).
 

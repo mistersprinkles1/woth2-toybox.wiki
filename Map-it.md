@@ -92,6 +92,7 @@ Ogni interruttore viene ricordato.
 | Tutte le zone di necessità | Le zone di necessità di ogni branco sullo schermo. Di solito vedi solo le zone del branco che hai scelto. |
 | Zone di necessità che non ho trovato | Spento all'inizio, così le zone di necessità che non hai ancora trovato nel gioco restano nascoste e puoi trovarle da solo. Accendilo per vederle tutte. Solo con un salvataggio. |
 | Punti di foraggiamento / di abbeveramento / di riposo | Mostra o nasconde ogni tipo di zona. |
+| Punti usati spesso / Punti usati raramente | Mostra o nasconde le zone che un branco usa spesso, o quelle che usa raramente. Guarda prima i tuoi segni SPESSO / RARAMENTE, poi quello che dice il tuo salvataggio. Le zone che non sono né l'uno né l'altro si vedono sempre. |
 | Nomi sulla mappa | Il nome della specie sotto ogni branco. |
 | Icone semplici (senza cerchi) | Icone di branchi e zone senza lo sfondo rotondo. |
 | Zone usate alle | Scegli un'ora (da 00:00 a 23:00) per vedere solo le zone che ogni branco usa a quell'ora. *a qualsiasi ora* le mostra tutte. Utile per "dove bevono alle 6". |
@@ -103,11 +104,11 @@ Ogni interruttore viene ricordato.
 | Nebbia di guerra | La tua nebbia di esplorazione dal salvataggio. |
 | Strade e fiumi | Strade, sentieri e fiumi. |
 | Accampamenti, capanni e viaggio veloce | Accampamenti, lo chalet, capanni, stazioni, parcheggi dei veicoli, poligono di tiro. |
-| Postazioni da caccia | Le postazioni da caccia pubbliche del gioco. |
-| Habitat, ponti e pulizie da fare | I lavori che non hai fatto: miglioramenti dell'habitat, ponti danneggiati, strade bloccate e alberi caduti, laghi inquinati, piante invasive. |
+| Postazioni da caccia | Le postazioni da caccia del gioco che sono costruite. Una postazione ancora da costruire non compare come postazione. Al suo posto vedi il lavoro, come nel gioco. |
+| Habitat, ponti e pulizie da fare | I lavori che non hai fatto: miglioramenti dell'habitat, ponti danneggiati, strade bloccate e alberi caduti, laghi inquinati, piante invasive, e le postazioni da caccia che puoi costruire. |
 | …anche quelli già fatti | Anche i lavori fatti, segnati **✓ FATTO** in verde. Quando lo accendi elenca cosa è fatto su questa mappa. |
 | Nomi su accampamenti, postazioni e lavori | Le scritte su queste cose. |
-| Confini delle regioni / Nomi delle regioni | Le linee e i nomi grandi delle regioni, come COLLINE DI WETIKO. |
+| Confini delle regioni / Nomi delle regioni | I confini tratteggiati e i nomi grandi delle regioni, come COLLINE DI WETIKO. |
 
 **TUOI**
 
@@ -116,7 +117,7 @@ Ogni interruttore viene ricordato.
 | Tende, postazioni e nascondigli piazzati | Gli strumenti che hai piazzato nel gioco. |
 | Segnali della mappa del gioco | I tuoi segnali personali dalla mappa del gioco. |
 | Puntine del Toybox | Le tue puntine (vedi [Puntine](Herd-Notes-and-Pins-it#puntine-del-toybox)). |
-| Solo i branchi che ho modificato | Solo i branchi con qualcosa di tuo sopra: un colore, un'etichetta, note, un commento, un membro o il segno di una zona. |
+| Solo i branchi che ho modificato (note, colore o segni) | Solo i branchi con qualcosa di tuo sopra: un colore, un'etichetta, note, un commento, un membro o il segno di una zona. |
 | Solo i branchi senza note scritte | Nasconde i branchi su cui hai già scritto note, commenti o etichette. Comodo per vedere cosa non hai ancora esplorato. |
 
 **VAI AL MIO PROSSIMO SEGNALE DEL GIOCO (N)** vola ai tuoi segnali del gioco uno alla volta e dice quanto è lontano ognuno.
@@ -165,6 +166,8 @@ La scheda del branco elenca ogni zona e ti fa segnare quelle in cui li vedi. Ved
 - Clicca un lavoro all'habitat, un ponte, una strada bloccata o una pulizia per la sua scheda: cos'è, la regione, quanto costa e a cosa serve (per esempio *Limite di condizione +5%: Wapiti delle Montagne Rocciose*).
   - Se è fatto nel tuo salvataggio dice **✓ Fatto nel tuo salvataggio**.
   - Altrimenti puoi premere **SEGNA COME FATTO**. Vale solo nel Toybox, mai nel tuo gioco. Nasconde il lavoro dalla mappa finché non accendi *…anche quelli già fatti*. **NON FATTO** lo annulla.
+  - Anche una postazione da caccia che non hai ancora costruito è un lavoro. La sua scheda dice quanto costa. Quando è costruita nel tuo salvataggio, o premi **SEGNA COME FATTO**, la postazione compare sulla mappa.
+  - Un lavoro che hai segnato tu dice **✓ L'hai segnata come fatta**.
 - Clicca uno dei tuoi segnali del gioco o uno strumento piazzato per vedere cos'è.
 - Il tuo cacciatore è il punto rosso con il cerchio bianco.
 

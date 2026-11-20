@@ -43,7 +43,7 @@ Acompanhe os animais que você viu neste rebanho.
 - Quando um rebanho tem 4 membros ou mais, aparece uma caixa de busca: *Buscar neste rebanho: condicionamento, idade, uma palavra…* Um número acha condicionamento com diferença de até 2.
 
 Toque num membro para abrir o editor dele:
-- **Sexo**, **Idade** (com − e +), **Condicionamento** (0 a 100, como o Sentido de caçador mostra), estrelas de **Troféu**, **Pelagem** (Normal, Albino, Leucístico, Melanístico, Eritrístico, Malhado).
+- **Sexo**, **Idade** (com − e +), **Condicionamento** (0 a 100, como o Sentido de caçador mostra), estrelas de **Troféu**, **Pelagem** (Normal, Albino, Leucístico, Melanístico, Eritrístico, Malhado). Do lado da idade aparece quantos anos o animal ainda tem, tipo *anos · faltam 3 (Ano 20)*, ou *anos · último ano dele*.
 - **Me lembrar no último ano dele**.
 - *Uma anotação (opcional): galhada, mancando, onde você viu…*
 - **SALVAR** ou **CANCELAR**.
@@ -83,6 +83,7 @@ Cada rebanho usa só um local de cada tipo, sorteado no seu save. Os outros têm
   - **RARAMENTE:** onde eles vão quando tem pressão de caça demais no local de costume. Fica menor.
   - Uma cor mais suave quer dizer que vem do seu save ou de outro local que você marcou como FREQUENTE.
 - Os reservas ficam menores no mapa. Os locais que o rebanho nunca usa ficam pequenos e apagados.
+- **Camadas › Locais de uso frequente** e **Locais de uso raro** mostram ou escondem eles no mapa. Veja [Camadas](Mapa#página-camadas).
 - As aves visitam qualquer um dos locais delas, ao acaso.
 
 ## Marcadores do Toybox
@@ -109,9 +110,10 @@ A página ANOTAÇÕES à esquerda lista tudo que você escreveu neste mapa.
 - **Buscar nas anotações: albino, 4 estrelas, cond acima de 80…** usa a mesma busca da [página ESPÉCIE](Mapa#o-que-a-busca-entende).
 - Filtros: **Tudo, Rebanhos, Animais, Marcadores, Lembretes, ★ 4+, Raro, Atípico, Último ano, Sem idade / cond.**, e mais suas outras etiquetas.
 - **Ordem:** Mais perto, Mais estrelas, Melhor condicionamento, Mais velhos, Último ano primeiro, Mais recentes, A–Z.
-- Clique num rebanho para ir até ele e abrir a ficha. Clique num animal para abrir ele no rebanho. Clique num marcador para abrir.
+- Clique num rebanho para ir até ele e abrir a ficha. Clique num animal para abrir ele no rebanho. Clique num marcador para abrir. O **✕** do lado de um marcador apaga ele na hora.
 - **LIMPAR N REGISTROS ANTIGOS…** tira os membros que foram coletados, morreram ou foram arquivados há 3 anos ou mais.
 - **EXPORTAR…** salva todas as suas anotações num arquivo. **IMPORTAR…** adiciona anotações de um arquivo. Nada do que você tem é apagado.
+- **LIMPAR…** apaga as anotações deste mapa. Escolha **ANOTAÇÕES DE REBANHO E MARCADORES**, **SÓ ANOTAÇÕES DE REBANHO** ou **SÓ MARCADORES**. Ele pergunta mais uma vez e não dá para desfazer, então exporte antes se quiser uma cópia. Seu save não é mexido.
 
 Para um backup completo com seus ajustes também, use **Ajustes › Seus dados**. Para ter suas anotações em mais de um PC ou celular, use o [Save na nuvem](Ajustes#save-na-nuvem).
 

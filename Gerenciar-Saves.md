@@ -2,7 +2,7 @@
 
 # Saves
 
-A página SAVES guarda cópias do seu save do Way of the Hunter 2, deixa você trocar de save e começar um novo. Ela só existe no app para Windows, e só quando o Toybox usa um save.
+A página SAVES guarda cópias do seu save do Way of the Hunter 2, deixa você trocar de save e começar um novo. Ela só existe no app, não no site, e só quando o Toybox usa um save.
 
 > **Feche o jogo antes** de usar CARREGAR, IMPORTAR SAVE… ou COMEÇAR DO ZERO… O Toybox não faz isso com o jogo aberto.
 >
@@ -30,13 +30,15 @@ O save que o jogo vai carregar: seu ranque, seu dinheiro e quando foi salvo pela
 
 Deixe o Steam Cloud do Way of the Hunter 2 desligado o tempo todo.
 
+Esses passos também estão no app, em **▸ COMO MANTER DOIS SAVES** na página Saves.
+
 ## SUAS CÓPIAS SALVAS
 
 No topo: **IMPORTAR SAVE…**, **SELECIONAR** e **LIMPAR…**
 
 A lista tem três partes:
 - **SEUS SAVES:** cópias que você deu nome, renomeou ou importou.
-- **▸ BACKUPS AUTOMÁTICOS:** cópias que o Toybox fez sozinho, por exemplo antes de carregar outro save. Agrupadas por dia.
+- **▸ BACKUPS AUTOMÁTICOS (N):** cópias que o Toybox fez sozinho, por exemplo antes de carregar outro save. Clique para abrir a lista. Agrupadas por dia. Aparecem as 10 mais novas, e **MOSTRAR OS N MAIS ANTIGOS** mostra o resto.
 - **GUARDADOS PARA SEMPRE:** o save original, se tiver. Não dá para excluir.
 
 Cada cópia mostra o nome (ou por que foi feita), a hora, o ranque e o dinheiro, e selos:
@@ -46,7 +48,7 @@ Cada cópia mostra o nome (ou por que foi feita), a hora, o ranque e o dinheiro,
 
 | Botão | O que faz |
 |---|---|
-| **CARREGAR** | Coloca essa cópia no jogo. O que está no jogo agora é guardado como cópia antes, então você sempre pode voltar. Depois abra o jogo e carregue seu save. |
+| **CARREGAR** | Coloca essa cópia no jogo. O que está no jogo agora é guardado como cópia antes, então você sempre pode voltar. Depois abra o jogo e carregue seu save. Na cópia que já está no jogo o botão mostra **NO JOGO** e não dá para clicar. O mesmo vale para uma cópia mais antiga que é igual ao save do jogo. |
 | **EXCLUIR** | Exclui a cópia de vez (ele pergunta antes). |
 | **⋯ › Exportar uma cópia…** | Salva a cópia onde você quiser. |
 | **⋯ › Renomear…** | Dá um nome novo. As anotações vão junto. |

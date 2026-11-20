@@ -27,12 +27,18 @@ Ogni numero, grafico e tabella della pagina segue i filtri.
 | rari e unici | Prede con un manto raro. Gli animali della storia non contano. |
 | strumento in mano | Le ore in cui hai tenuto in mano uno strumento (armi, binocolo e così via). Tempo di gioco vero. Si ferma quando il gioco è in pausa. |
 | percorsi | Quanta strada hai fatto in auto. |
+| miglior serie con un colpo | La tua serie più lunga di abbattimenti con un colpo solo, con sotto la serie di adesso e la migliore di questa stagione. Serve la mod Toybox Stats nel gioco. Senza, il riquadro mostra **–**. |
+| punti stagione | I tuoi punti sfida di questa stagione. |
+
+Questi due si vedono solo quando non c'è nessun filtro attivo.
 
 Le valutazioni caccia vanno **E, D, C, B, A, A+, A++, S, S+, S++** (da 0–9 a 90–100). Gli animali investiti mostrano *Investito*.
 
-**PARETE DEI TROFEI**: Tiro più lungo, Più pesante, Miglior trofeo (più stelle, poi punteggio) e il tuo ultimo Manto raro e unici. Ogni scheda mostra l'arma, la munizione, il peso, la condizione, la valutazione caccia, la distanza, la mappa e la data.
+**PARETE DEI TROFEI**: Tiro più lungo, Più pesante, Miglior trofeo (più stelle, poi punteggio) e i tuoi ultimi 5 Manto raro e unici. Ogni scheda mostra l'arma, la munizione, il peso, la condizione, la valutazione caccia, la distanza, la mappa e la data. **SALVA IMMAGINE** su Tiro più lungo, Più pesante e Miglior trofeo fa un'immagine della scheda da condividere.
 
 > **Palchi venduti.** Quando vendi palchi o corna, il gioco tiene solo le stelle, non il punteggio. Il Toybox mostra il punteggio più probabile con una **~** davanti. Manda l'animale dal tassidermista per tenere il punteggio vero.
+
+> **Pesi da bug del gioco.** A maggio e giugno 2026 un bug del gioco ha dato ad alcuni animali pesi impossibili (per esempio un bisonte di 3.333 kg). Quelle prede mostrano ancora il peso salvato dal gioco, segnato *(bug del gioco)*, e non contano mai come il tuo Più pesante.
 
 **Grafici.** Passa sopra una barra per i dettagli. Clicca una barra per elencare tutte le prede che contiene.
 - **Prede nel tempo:** per giorno, settimana o mese, maschi e femmine uno sopra l'altro.

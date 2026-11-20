@@ -92,6 +92,7 @@ Cada interruptor se recuerda.
 | Todas las zonas de necesidad | Las zonas de necesidad de cada manada en pantalla. Normalmente solo ves las zonas de la manada que has elegido. |
 | Zonas de necesidad que no he encontrado | Apagado de serie, así las zonas de necesidad que aún no has encontrado en el juego siguen ocultas y puedes encontrarlas tú. Enciéndelo para verlas todas. Solo con partida. |
 | Zonas de alimentación / de bebida / de descanso | Muestra u oculta cada tipo de zona. |
+| Zonas que usan a menudo / Zonas que usan rara vez | Muestra u oculta las zonas que una manada usa a menudo, o las que usa rara vez. Primero cuentan tus marcas A MENUDO / RARA VEZ, y luego lo que dice tu partida. Las zonas que no son ni una cosa ni otra siempre se ven. |
 | Nombres en el mapa | El nombre de la especie debajo de cada manada. |
 | Iconos simples (sin círculos) | Iconos de manadas y zonas sin el fondo redondo. |
 | Zonas en uso a las | Elige una hora (de 00:00 a 23:00) para ver solo las zonas que usa cada manada a esa hora. *a cualquier hora* las muestra todas. Muy útil para «¿dónde beben a las 6?». |
@@ -103,11 +104,11 @@ Cada interruptor se recuerda.
 | Niebla de guerra | Tu propia niebla de exploración, sacada de la partida. |
 | Carreteras y ríos | Carreteras, caminos y ríos. |
 | Campamentos, chozas y desplazamiento rápido | Campamentos, la cabaña, chozas, estaciones, aparcamientos de vehículos, campo de tiro. |
-| Puestos de caza | Los puestos de caza públicos del juego. |
-| Hábitat, puentes y limpiezas por hacer | Tareas que no has hecho: mejoras de hábitat, puentes dañados, caminos cortados y árboles caídos, lagos contaminados, plantas invasoras. |
+| Puestos de caza | Los puestos de caza del juego que están construidos. Un puesto que aún tienes que construir no sale como puesto. En su lugar ves su tarea, como en el juego. |
+| Hábitat, puentes y limpiezas por hacer | Tareas que no has hecho: mejoras de hábitat, puentes dañados, caminos cortados y árboles caídos, lagos contaminados, plantas invasoras y puestos de caza que puedes construir. |
 | …también los ya hechos | También las tareas hechas, marcadas **✓ HECHO** en verde. Al encenderlo se listan las hechas en este mapa. |
 | Nombres en campamentos, puestos y tareas | Los rótulos de todo eso. |
-| Límites de las regiones / Nombres de las regiones | Las líneas y los nombres grandes de las regiones, como COLINAS WETIKO. |
+| Límites de las regiones / Nombres de las regiones | Las líneas discontinuas de los límites y los nombres grandes de las regiones, como COLINAS WETIKO. |
 
 **TUYOS**
 
@@ -116,7 +117,7 @@ Cada interruptor se recuerda.
 | Tiendas, puestos y puestos de camuflaje colocados | El equipo que has colocado en el juego. |
 | Marcadores del mapa del juego | Tus marcadores personalizados del mapa del juego. |
 | Chinchetas del Toybox | Tus propias chinchetas (mira [Chinchetas](Herd-Notes-and-Pins-es#chinchetas-del-toybox)). |
-| Solo manadas que he editado | Solo las manadas que tienen algo tuyo: un color, una etiqueta, notas, un comentario, un miembro o una marca de zona. |
+| Solo manadas que he editado (notas, color o marcas) | Solo las manadas que tienen algo tuyo: un color, una etiqueta, notas, un comentario, un miembro o una marca de zona. |
 | Solo manadas sin notas escritas | Oculta las manadas en las que ya has escrito notas, comentarios o etiquetas. Viene bien para ver lo que aún no has explorado. |
 
 **IR A MI SIGUIENTE MARCADOR DEL JUEGO (N)** vuela a tus marcadores del juego uno por uno y dice a qué distancia está cada uno.
@@ -165,6 +166,8 @@ La ficha de la manada lista cada zona y te deja marcar las que les ves usar. Mir
 - Haz clic en una tarea de hábitat, un puente, un camino cortado o una limpieza para ver su ficha: qué es, la región, lo que cuesta y a qué ayuda (como *Límite de estado físico +5%: Wapití de las Montañas Rocosas*).
   - Si está hecha en tu partida, pone **✓ Hecho en tu partida**.
   - Si no, puedes pulsar **MARCAR COMO HECHO**. Eso es solo en el Toybox, nunca en tu juego. Oculta la tarea del mapa hasta que enciendas *…también los ya hechos*. **SIN HACER** lo deshace.
+  - Un puesto de caza que aún no has construido también es una tarea. Su ficha dice lo que cuesta. Cuando está construido en tu partida, o pulsas **MARCAR COMO HECHO**, el puesto sale en el mapa.
+  - Una tarea que has marcado tú pone **✓ Lo has marcado como hecho**.
 - Haz clic en uno de tus marcadores del juego o en el equipo que has colocado para ver qué es.
 - Tu cazador es el punto rojo con un anillo blanco.
 

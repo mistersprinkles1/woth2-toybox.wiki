@@ -18,6 +18,8 @@
 | **Spoilers** | Les flouter · Toujours afficher | Les pages de l'encyclopédie qui expliquent comment le jeu marche en coulisses restent floutées jusqu'à ce que tu cliques dessus. |
 | **Vue de la carte** | La dernière vue utilisée · 3D · 2D | 2D ou 3D au lancement de l'appli. |
 
+Sur le site web, la ligne **Fichier de sauvegarde** a **IMPORTER MA SAUVEGARDE…** à la place (puis **IMPORTER UNE SAUVEGARDE PLUS RÉCENTE…** et **OUBLIER MA SAUVEGARDE**). Voir [Site web et consoles](Website-and-Consoles-fr#importer-ta-sauvegarde-joueurs-pc).
+
 Les interrupteurs des calques de la carte (CALQUES à gauche) restent comme tu les as réglés.
 
 ## Tes infos
@@ -47,6 +49,7 @@ Garde tes épingles et tes notes de troupeau dans le cloud et retrouve-les sur c
 - Tes notes sont verrouillées avec le code, donc personne d'autre ne peut les lire. Sans le code, la copie dans le cloud ne peut pas être ouverte, même pas par nous.
 - Si deux appareils ont changé des choses en même temps, les deux changements sont gardés.
 - Nouveau téléphone, ou le navigateur a été vidé ? Retape le code et tes notes reviennent.
+- **UTILISER UN CODE…** fait passer cet appareil au code de ton autre téléphone ou PC.
 - **DÉSACTIVER ICI** l'arrête sur cet appareil. Tes notes restent ici, et la copie dans le cloud reste pour tes autres appareils.
 
 La ligne sous la fenêtre dit ce qu'il fait : *Enregistrement…*, *Enregistré dans le cloud*, *Hors ligne - nouvel essai bientôt*, etc.
@@ -60,6 +63,13 @@ Tes abattages et ta sauvegarde aident à améliorer les scores de trophée pour 
 - Une fois par jour, une copie de ta sauvegarde sans ton nom de chasseur.
 
 Aucun nom, compte ni Steam ID n'est envoyé. Ça n'a rien à voir avec le [Classement](Leaderboard-fr).
+
+## Mises à jour
+
+Indique la version que tu as.
+
+- **CHERCHER UNE MISE À JOUR** cherche une nouvelle version tout de suite. Pas sur le site web, qui est toujours la dernière version.
+- **NOUVEAUTÉS** montre ce qui a changé, version par version (comme dans la barre du haut).
 
 ## Donner mon avis
 
@@ -81,6 +91,8 @@ C'est publié sur la [page Issues](https://github.com/mistersprinkles1/woth2-toy
 **WIKI : COMMENT TOUT MARCHE** ouvre ce wiki.
 
 **REJOINDRE LE DISCORD** ouvre le Discord de Toybox dans votre navigateur.
+
+**MOD POUR LE JEU : TÉLÉCHARGER** ouvre le téléchargement de Toybox Stats, le mod qui met ton carnet de chasse dans le jeu, avec les étapes pour l'installer.
 
 ## Bas de la page
 

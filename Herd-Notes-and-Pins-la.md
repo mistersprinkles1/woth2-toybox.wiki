@@ -43,7 +43,7 @@ Lleva la cuenta de los animales que viste en esta manada.
 - Cuando una manada tiene 4 miembros o más, te sale un cuadro de búsqueda: *Buscar en esta manada: estado físico, edad, una palabra…* Un número encuentra el estado físico con 2 de diferencia.
 
 Toca un miembro para abrir su editor:
-- **Sexo**, **Edad** (con − y +), **Estado físico** (de 0 a 100, como lo muestra el Sentido del cazador), estrellas de **Trofeo**, **Pelaje** (Normal, Albino, Leucístico, Melánico, Eritrístico, Picazo).
+- **Sexo**, **Edad** (con − y +), **Estado físico** (de 0 a 100, como lo muestra el Sentido del cazador), estrellas de **Trofeo**, **Pelaje** (Normal, Albino, Leucístico, Melánico, Eritrístico, Picazo). Junto a la edad dice cuántos años le quedan al animal, como *años · le quedan 3 (Año 20)*, o *años · su último año*.
 - **Recordarme en su último año**.
 - *Una nota (opcional): cornamenta, si cojea, dónde lo viste…*
 - **GUARDAR** o **CANCELAR**.
@@ -83,6 +83,7 @@ Cada manada usa un solo punto de cada tipo, elegido al azar para tu partida. Los
   - **RARA VEZ:** a donde van cuando hay demasiada presión de caza en el de siempre. Se ve más chico.
   - Un color más suave quiere decir que viene de tu partida o de otro punto que marcaste SEGUIDO.
 - Los puntos de reserva se ven más chicos en el mapa. Los que la manada nunca usa se ven chicos y pálidos.
+- **CAPAS › Puntos que usan seguido** y **Puntos que usan rara vez** los muestran u ocultan en el mapa. Mira [Capas](Map-la#página-capas).
 - Las aves visitan cualquiera de sus puntos al azar.
 
 ## Pines de Toybox
@@ -109,9 +110,10 @@ La página NOTAS de la izquierda lista todo lo que escribiste en este mapa.
 - **Busca en tus notas: albino, 4 estrellas, estado físico > 80…** usa la misma búsqueda que la [página Especies](Map-la#qué-entiende-la-búsqueda).
 - Filtros: **Todo, Manadas, Animales, Pines, Recordatorios, ★ 4+, Raro, No típico, Último año, Sin edad / fís.**, y tus otras etiquetas.
 - **Ordenar:** Más cerca, Más estrellas, Mejor estado físico, Más viejos, Último año primero, Más nuevos, A–Z.
-- Haz clic en una manada para volar ahí y abrir su ficha. Haz clic en un animal para abrirlo en su manada. Haz clic en un pin para abrirlo.
+- Haz clic en una manada para volar ahí y abrir su ficha. Haz clic en un animal para abrirlo en su manada. Haz clic en un pin para abrirlo. La **✕** junto a un pin lo borra en el momento.
 - **BORRAR N REGISTROS VIEJOS…** quita los miembros que fueron cazados, murieron o se archivaron hace 3 años o más.
 - **EXPORTAR…** guarda todas tus notas en un archivo. **IMPORTAR…** agrega notas desde un archivo. No se quita nada de lo que tienes.
+- **BORRAR…** borra las notas de este mapa. Elige **NOTAS DE MANADA Y PINES**, **SOLO NOTAS DE MANADA** o **SOLO PINES**. Te pregunta una vez más y no se puede deshacer, así que exporta antes si quieres una copia. Tu partida no se toca.
 
 Para un respaldo completo que también incluya tus ajustes, usa **Ajustes › Tu información**. Para tener tus notas en más de una computadora o celular, usa el [Guardado en la nube](Settings-la#guardado-en-la-nube).
 

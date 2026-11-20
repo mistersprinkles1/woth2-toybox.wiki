@@ -12,13 +12,13 @@ Nunca cambia tu juego. Solo lee tu partida.
 
 ## Dos formas de usarlo
 
-| | **App del Toybox (Windows)** | **Web** |
+| | **App del Toybox (Windows y Linux)** | **Web** |
 |---|---|---|
 | Dónde | [Descárgala en Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest) | [woth2toybox.com](https://woth2toybox.com) |
 | Lee tu partida | Sola, cada vez que el juego guarda | Solo si la importas |
 | Sirve para PlayStation y Xbox | Sí (modo sin partida) | Sí |
 | Móviles y tablets | No | Sí |
-| Actualizaciones | Se actualiza sola | Siempre la más nueva |
+| Actualizaciones | Windows: se actualiza sola. Linux: te avisa y la descargas tú | Siempre la más nueva |
 
 ## Páginas
 

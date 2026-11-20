@@ -27,12 +27,18 @@ Todo número, gráfico e tabela da página segue os filtros.
 | raros e únicos | Coletas com pelagem rara. Animais da história não contam. |
 | equipamento na mão | Horas com equipamento na mão (armas, binóculos e por aí vai). Tempo real de jogo. Para quando o jogo está pausado. |
 | rodados | Quanto você rodou de carro. |
+| melhor sequência de um tiro | Sua maior sequência de coletas com um tiro só, com a sequência de agora e a melhor desta temporada embaixo. Precisa do mod Toybox Stats no jogo. Sem ele o bloco mostra **–**. |
+| pontos da temporada | Seus pontos de desafio nesta temporada. |
+
+Esses dois só aparecem quando não tem nenhum filtro ligado.
 
 As classificações da caça vão **E, D, C, B, A, A+, A++, S, S+, S++** (0–9 até 90–100). Atropelamento aparece como *Atropelamento*.
 
-**PAREDE DE TROFÉUS**: Tiro mais longo, Mais pesado, Melhor troféu (mais estrelas, depois pontuação) e o mais recente em Pelagem rara e únicos. Cada cartão mostra a arma, a munição, o peso, o condicionamento, a classificação da caça, a distância, o mapa e a data.
+**PAREDE DE TROFÉUS**: Tiro mais longo, Mais pesado, Melhor troféu (mais estrelas, depois pontuação) e os 5 mais recentes em Pelagem rara e únicos. Cada cartão mostra a arma, a munição, o peso, o condicionamento, a classificação da caça, a distância, o mapa e a data. **SALVAR IMAGEM** em Tiro mais longo, Mais pesado e Melhor troféu faz uma imagem do cartão para compartilhar.
 
 > **Galhadas vendidas.** Quando você vende galhadas ou chifres, o jogo guarda só as estrelas, não a pontuação. O Toybox mostra a pontuação mais provável com um **~** na frente. Mande o animal para a taxidermia para guardar a pontuação real.
+
+> **Pesos de bug do jogo.** Em maio e junho de 2026 um bug do jogo deu a alguns animais pesos que eles não podem ter (tipo um bisão de 3.333 kg). Essas coletas continuam mostrando o peso que o jogo salvou, marcado como *(bug do jogo)*, e nunca contam como seu Mais pesado.
 
 **Gráficos.** Passe o mouse numa barra para ver os detalhes. Clique numa barra para listar todas as coletas dela.
 - **Coletas ao longo do tempo:** por dia, semana ou mês, machos e fêmeas empilhados.

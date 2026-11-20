@@ -29,11 +29,20 @@ Quando vendi palchi o corna, il gioco tiene solo le stelle, non il punteggio. Il
 ### La scheda del branco dice che una zona è "non ancora trovato".
 Non hai trovato quella zona nel gioco. Per vederla sulla mappa, accendi **LIVELLI › Zone di necessità che non ho trovato**. Compare con un'icona più scura.
 
+### Alcune zone di necessità di un branco non si vedono sulla mappa.
+- **LIVELLI › Zone di necessità che non ho trovato** è spento, quindi le zone che non hai trovato nel gioco restano nascoste.
+- **Punti usati spesso** o **Punti usati raramente** è spento.
+- **Punti di foraggiamento**, **Punti di abbeveramento** o **Punti di riposo** è spento.
+- **Zone usate alle** è impostato su un'ora. Rimetti *a qualsiasi ora*.
+
 ### Mancano dei branchi sulla mappa.
 - **LIVELLI › Branchi non scoperti** è spento, quindi i branchi che non hai trovato sono nascosti.
 - È acceso un filtro per specie. Premi **TUTTE LE SPECIE**.
 - È acceso **Solo i branchi che ho modificato** o **Solo i branchi senza note scritte**.
 - È scelta una regione. Rimetti **Tutte le regioni**.
+
+### Manca una postazione da caccia sulla mappa.
+Le postazioni che non hai ancora costruito non compaiono come postazioni. In quel punto vedi il lavoro, come nel gioco. Controlla che **LIVELLI › Habitat, ponti e pulizie da fare** sia acceso. Quando la postazione è costruita nel tuo salvataggio, o premi **SEGNA COME FATTO** sul lavoro, compare come postazione.
 
 ### Sono andato in una zona di necessità e non c'è niente.
 La zona esiste. Il gioco mette i suoi segni (giacigli, punti di foraggiamento e di abbeveramento) in ogni zona, ma ogni branco usa una sola zona di ogni tipo, scelta a caso per il tuo salvataggio. Nelle altre arrivano animali solo dopo tanta caccia lì, o mai. Apri il tuo salvataggio e la scheda del branco ti dice quali usa il tuo branco: **il branco viene qui**. Clicca una zona per vedere dove sono i suoi segni come piccoli punti. L'icona della zona sta in mezzo a loro, e lì può non esserci niente, quindi avvicinati a un punto. La zona compare sulla mappa del gioco quando sei a circa 5 m da un segno. A Rivale devi starci quasi sopra.
@@ -55,6 +64,9 @@ No. Il Toybox è uno strumento non ufficiale fatto da fan, non è fatto da THQ N
 
 ### Costa qualcosa?
 No. È gratis. Se vuoi sostenere il progetto, puoi [offrirmi un caffè](https://buymeacoffee.com/thebaadgoaty).
+
+### C'è una versione per Linux o Steam Deck?
+Sì. L'app ha un download per Linux nella [pagina Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest). Ti avvisa quando esce una nuova versione. Il sito funziona su qualsiasi cosa abbia un browser.
 
 ### Come segnalo un bug?
 **FEEDBACK** nella barra in alto, o **Impostazioni › INVIA FEEDBACK**. Di' cosa è successo, cosa hai cliccato e cosa ti aspettavi. Finisce nella [pagina Issues](https://github.com/mistersprinkles1/woth2-toybox/issues).

@@ -4,9 +4,9 @@
 
 ## 下载
 
-从 [Releases 页面](https://github.com/mistersprinkles1/woth2-toybox/releases/latest)下载最新的 **WOTH2-Toybox-<version>-windows-x86_64.zip**。大约 160 MB，免费。支持 Windows 10 和 11。
+从 [Releases 页面](https://github.com/mistersprinkles1/woth2-toybox/releases/latest)下载最新的 **WOTH2-Toybox-<version>-windows-x86_64.zip**。大约 160 MB，免费。支持 Windows 10 和 11。Linux 上，在同一个页面下载 **WOTH2-Toybox-<version>-linux-x86_64.tar.gz**。
 
-没有 Windows 电脑，或者在主机上玩？用网站：[woth2toybox.com](https://woth2toybox.com)。见 [网站和主机](Website-and-Consoles-zhs)。
+没有电脑，或者在主机上玩？用网站：[woth2toybox.com](https://woth2toybox.com)。见 [网站和主机](Website-and-Consoles-zhs)。
 
 ## 安装
 
@@ -21,9 +21,11 @@
 
 开着 Windows 11 的智能应用控制也能运行。zip 里的程序只有官方的 Godot 和 Node.js 文件，都有它们开发者的签名。其他都是普通文件。
 
+**Linux：** 解压文件，运行 **WOTH2 Toybox**。没有安装卡片。它直接在你解压出来的文件夹里运行。
+
 ## 第一次启动
 
-**1. 提示。** 一个大提示会告诉你 Toybox 是非官方的粉丝自制工具。点击 **我明白了**。每次启动都会显示，直到你勾选 **不再显示**。可以用 **设置 › 再次显示提示** 把它找回来。
+**1. 提示。** 一个大提示会告诉你 Toybox 是非官方的粉丝自制工具。点击 **我明白了**。每次启动都会显示，直到你勾选 **不再显示**。可以用 **设置 › 再次显示提示** 把它找回来。提示上的 **加入 DISCORD** 会在浏览器中打开 Toybox 的 Discord。提示不会关掉。
 
 ![启动提示](images/notice.png)
 
@@ -60,10 +62,13 @@
 | **排行榜** | 和其他 Toybox 猎人比比狩猎成绩。见 [排行榜](Leaderboard-zhs)。 |
 | **设置** | 所有选项。见 [设置](Settings-zhs)。 |
 | **刷新** | 重新读取存档（F5）。游戏运行时也可以放心用。 |
-| **更新内容 · v1.2.3** | 每个版本改了什么。 |
+| **更新内容 · v1.3.1** | 每个版本改了什么。数字是你现在用的版本。 |
+| **游戏内模组** | Toybox Stats，把你的狩猎手记放进游戏里的模组：下载它，看看怎么装，Windows 和 Steam Deck / Linux 都有。 |
 | **WIKI** | 打开这个 wiki。 |
+| **DISCORD** | 在浏览器中打开 Toybox 的 Discord。 |
 | **反馈** | 发送问题报告、纠正、建议或意见。 |
 | **?** | 键盘和鼠标（F1）。 |
+| **☕**（最右边的小杯子） | 支持 Toybox。它不会解锁或买到任何东西。 |
 
 游戏运行时，顶栏会用红字显示 **游戏正在运行 · 只能查看**。一切照常能用。只有「存档」页面上的 加载、导入存档 和 从头开始 要等游戏关掉。
 
@@ -78,6 +83,10 @@
 有新版本时，会弹出一张卡片：**新版本：X**：
 - **立即更新** 下载它（约 160 MB），装好后重新打开 Toybox。你的备注、设置和存档都会留着。
 - **以后** 下次启动再问。
+
+在 Linux 上，卡片上是 **下载**：下载新文件，解压后盖掉旧的。你的备注、设置和存档都会留着。
+
+不想等到下次启动？**设置 › 更新 › 检查更新** 会马上检查。
 
 更新后会显示 *已更新到 X。* 如果出了问题，它会说明原因，你可以自己从 [Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest) 下载新的 zip。
 

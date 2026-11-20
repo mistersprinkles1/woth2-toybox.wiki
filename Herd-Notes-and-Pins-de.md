@@ -43,7 +43,7 @@ Behalte die Tiere im Blick, die du in dieser Herde gesehen hast.
 - Sobald eine Herde 4 oder mehr Tiere hat, bekommst du ein Suchfeld: *In dieser Herde suchen: Fitness, Alter, ein Wort …* Eine Zahl findet Fitness auf 2 genau.
 
 Tipp auf ein Tier, um es zu bearbeiten:
-- **Geschlecht**, **Alter** (mit − und +), **Fitness** (0 bis 100, so wie das Jagdgespür sie zeigt), **Trophäe**-Sterne, **Fell** (Normal, Albinistisch, Leuzistisch, Melanistisch, Erythristisch, Scheckig).
+- **Geschlecht**, **Alter** (mit − und +), **Fitness** (0 bis 100, so wie das Jagdgespür sie zeigt), **Trophäe**-Sterne, **Fell** (Normal, Albinistisch, Leuzistisch, Melanistisch, Erythristisch, Scheckig). Neben dem Alter steht, wie viele Jahre das Tier noch hat, z. B. *Jahre · noch 3 (Jahr 20)* oder *Jahre · sein letztes Jahr*.
 - **Im letzten Jahr erinnern**.
 - *Eine Notiz dazu (optional): Geweih, Hinken, wo du es gesehen hast …*
 - **SPEICHERN** oder **ABBRECHEN**.
@@ -83,6 +83,7 @@ Jede Herde nutzt nur eine Zone jeder Art, für deinen Spielstand zufällig gewä
   - **SELTEN:** wohin sie gehen, wenn an der üblichen zu viel Jagddruck ist. Sie wird kleiner.
   - Eine sanftere Farbe heißt, es kommt aus deinem Spielstand oder von einer anderen Zone, die du als OFT markiert hast.
 - Ausweichzonen sind auf der Karte kleiner. Zonen, die die Herde nie nutzt, sind klein und blass.
+- **Ebenen › Oft genutzte Stellen** und **Selten genutzte Stellen** blenden sie auf der Karte ein oder aus. Siehe [Ebenen](Map-de#seite-ebenen).
 - Vögel besuchen jede ihrer Zonen zufällig.
 
 ## Toybox-Pins
@@ -109,9 +110,10 @@ Die Seite NOTIZEN links listet alles auf, was du auf dieser Karte geschrieben ha
 - **Notizen durchsuchen: albinistisch, 4 Sterne, fit > 80…** nutzt dieselbe Suche wie die [Seite ARTEN](Map-de#was-die-suche-versteht).
 - Filter-Chips: **Alle, Herden, Tiere, Pins, Erinnerungen, ★ 4+, Selten, Untypisch, Letztes Jahr, Kein Alter / Fitness**, dazu deine anderen Tags.
 - **Sortieren:** Am nächsten, Beste Sterne, Fittester, Älteste, Letztes Jahr zuerst, Neueste, A–Z.
-- Klick auf eine Herde, um dorthin zu fliegen und ihre Karte zu öffnen. Klick auf ein Tier, um es in seiner Herde zu öffnen. Klick auf einen Pin, um ihn zu öffnen.
+- Klick auf eine Herde, um dorthin zu fliegen und ihre Karte zu öffnen. Klick auf ein Tier, um es in seiner Herde zu öffnen. Klick auf einen Pin, um ihn zu öffnen. Das **✕** neben einem Pin löscht ihn sofort.
 - **N ALTE EINTRÄGE LÖSCHEN…** entfernt Tiere, die vor 3 oder mehr Jahren erlegt wurden, verendet sind oder archiviert wurden.
 - **EXPORTIEREN…** speichert alle deine Notizen in eine Datei. **IMPORTIEREN…** fügt Notizen aus einer Datei hinzu. Nichts, was du schon hast, wird entfernt.
+- **LEEREN…** löscht die Notizen dieser Karte. Wähl **HERDENNOTIZEN UND PINS**, **NUR HERDENNOTIZEN** oder **NUR PINS**. Es fragt noch einmal nach, und es lässt sich nicht rückgängig machen, also exportier vorher, wenn du eine Kopie willst. Dein Spielstand wird nicht angefasst.
 
 Für ein komplettes Backup mit deinen Einstellungen nimm **Einstellungen › Deine Daten**. Um deine Notizen auf mehr als einem PC oder Handy zu haben, nimm den [Cloud-Speicher](Settings-de#cloud-speicher).
 

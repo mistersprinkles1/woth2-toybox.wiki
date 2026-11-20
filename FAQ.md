@@ -29,11 +29,20 @@ When you sell antlers or horns, the game keeps only the stars, not the score. Th
 ### The herd card says a zone is "not found yet".
 You haven't found that zone in the game. To see it on the map, turn on **Layers > Need zones I haven't found**. It shows with a darker icon.
 
+### Some of a herd's need zones don't show on the map.
+- **Layers > Need zones I haven't found** is off, so zones you haven't found in the game stay hidden.
+- **Zones used often** or **Zones used rarely** is off.
+- **Feeding zones**, **Drinking zones** or **Resting zones** is off.
+- **Zones in use at** is set to an hour. Set it back to *any time*.
+
 ### Herds are missing from the map.
 - **Layers > Undiscovered herds** is off, so herds you haven't found are hidden.
 - A species filter is on. Press **ALL SPECIES**.
 - **Only herds I've edited** or **Only herds without written notes** is on.
 - A region is picked. Set it back to **All regions**.
+
+### A hunting stand is missing from the map.
+Stands you haven't built yet don't show as stands. You see the job at that spot instead, like in the game. Check that **Layers > Habitat, bridges & clean-ups to do** is on. Once the stand is built in your save, or you press **MARK DONE** on the job, it shows as a stand.
 
 ### I went to a need zone and there's nothing there.
 The zone is real. The game puts its signs (beds, feeding and drinking spots) in every zone, but each herd only uses one zone of each kind, picked at random for your save. The others get animals only after heavy hunting there, or never. Open your save and the herd card says which ones your herd uses: **the herd goes here**. Click a zone to see where its signs are as small dots. The zone icon sits in the middle of them, which can be empty ground, so walk up to a dot. The zone shows on your in-game map once you're within about 5 m of a sign. On Rival you have to be almost standing on it.
@@ -55,6 +64,9 @@ No. The Toybox is an unofficial fan-made tool, not made by or affiliated with TH
 
 ### Does it cost anything?
 No. It's free. If you'd like to support the project, you can [buy me a coffee](https://buymeacoffee.com/thebaadgoaty).
+
+### Is there a Linux or Steam Deck version?
+Yes. The app has a Linux download on the [Releases page](https://github.com/mistersprinkles1/woth2-toybox/releases/latest). It tells you when a new version is out. The website works on anything with a browser.
 
 ### How do I report a bug?
 **FEEDBACK** in the top bar, or **Settings > Send feedback**. Say what happened, what you clicked and what you expected. It shows up on the [Issues page](https://github.com/mistersprinkles1/woth2-toybox/issues).

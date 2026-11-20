@@ -27,6 +27,8 @@ Con tu partida cargada, el sitio web también te da Estadísticas, niebla de gue
 
 La primera vez descarga unos 36 MB para leerla. Tu partida se queda en este navegador. No se actualiza sola: después de cazar más, vuelve a importarla (**IMPORTAR UNA PARTIDA MÁS NUEVA…**). **OLVIDAR MI PARTIDA** la quita.
 
+Al importar tu partida también se comparten tus abatidos y una copia de tu partida sin tu nombre de cazador, para ayudar a mejorar las puntuaciones de trofeo. No se envía ningún nombre, cuenta ni Steam ID. Lo puedes apagar en [Ajustes](Settings-la#ayuda-a-mejorar-las-puntuaciones-de-trofeo).
+
 Para leer una partida necesitas el navegador de una computadora. En el celular se puede quedar sin memoria.
 
 ### Tus notas en el sitio web
@@ -39,7 +41,7 @@ Abre una manada y toca **COMPARTIR**. Copia un enlace que abre el Toybox justo e
 
 ### Descargar la app
 
-**DESCARGAR LA APP** en la barra de arriba descarga la app para Windows. Lee tu partida directo del juego, sin importar nada. Tus notas del sitio web no se pasan solas: usa el Guardado en la nube, o EXPORTAR… en la página de Notas e IMPORTAR… en la app.
+**DESCARGAR LA APP** en la barra de arriba abre una ventana con **DESCARGAR** (Windows) y **DESCARGAR PARA LINUX**. La app lee tu partida directo del juego, sin importar nada. Tus notas del sitio web no se pasan solas: usa el Guardado en la nube, o EXPORTAR… en la página de Notas e IMPORTAR… en la app.
 
 ## En el celular o la tablet
 
@@ -48,11 +50,11 @@ Abre una manada y toca **COMPARTIR**. Copia un enlace que abre el Toybox justo e
 - Mantén presionado el mapa para poner un pin.
 - Un dedo mueve, pellizca para hacer zoom, gira dos dedos para rotar (3D), dos dedos arriba o abajo para inclinar (3D).
 - Toca la brújula para mirar al norte.
-- Los comentarios están en **Ajustes › Enviar comentarios**.
+- En el celular la barra de arriba es más corta. Los comentarios están en **Ajustes › Enviar comentarios**. La wiki, el Discord y el mod del juego están en **Ajustes › Ayuda**.
 
 ## PlayStation y Xbox
 
-Las partidas de consola no se pueden leer, pero todo lo demás funciona. Usa el sitio web o, en la app de Windows, elige **JUEGO EN CONSOLA** (o **Ajustes › Archivo de guardado › Sin partida**). Anota lo que vas viendo mientras exploras, marca tú mismo los desafíos y trofeos, y consulta manadas, rutinas y puntos de necesidad mientras juegas.
+Las partidas de consola no se pueden leer, pero todo lo demás funciona. Usa el sitio web o, en la app, elige **JUEGO EN CONSOLA** (o **Ajustes › Archivo de guardado › Sin partida**). Anota lo que vas viendo mientras exploras, marca tú mismo los desafíos y trofeos, y consulta manadas, rutinas y puntos de necesidad mientras juegas.
 
 ## ¿App o sitio web?
 
@@ -61,6 +63,6 @@ Las partidas de consola no se pueden leer, pero todo lo demás funciona. Usa el 
 | Lee tu partida | Sola | Hay que importarla |
 | Al día con el juego | Sí | Hay que volver a importarla |
 | Página de Partidas (respaldos, copias) | Sí | No |
-| Ranking | Sí | Necesita la app |
+| Ranking | Sí | Necesita la app del Toybox o el mod Toybox Stats en la computadora donde juegas |
 | Celulares | No | Sí |
 | Enlace para COMPARTIR una manada | No | Sí |

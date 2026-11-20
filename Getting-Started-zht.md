@@ -4,9 +4,9 @@
 
 ## 下載
 
-從 [Releases 頁面](https://github.com/mistersprinkles1/woth2-toybox/releases/latest)下載最新的 **WOTH2-Toybox-<version>-windows-x86_64.zip**。大約 160 MB，免費，支援 Windows 10 和 11。
+從 [Releases 頁面](https://github.com/mistersprinkles1/woth2-toybox/releases/latest)下載最新的 **WOTH2-Toybox-<version>-windows-x86_64.zip**。大約 160 MB，免費，支援 Windows 10 和 11。在 Linux 上，從同一個頁面下載 **WOTH2-Toybox-<version>-linux-x86_64.tar.gz**。
 
-沒有 Windows 電腦，或是在主機上玩？用網站：[woth2toybox.com](https://woth2toybox.com)。見 [網站和主機](Website-and-Consoles-zht)。
+沒有電腦，或是在主機上玩？用網站：[woth2toybox.com](https://woth2toybox.com)。見 [網站和主機](Website-and-Consoles-zht)。
 
 ## 安裝
 
@@ -21,9 +21,11 @@
 
 開著 Windows 11 的智慧型應用程式控制也能執行。zip 裡的程式只有官方的 Godot 和 Node.js 檔案，都有原廠的簽章，其他全是資料檔。
 
+**Linux：** 解壓縮檔案，執行 **WOTH2 Toybox**。沒有安裝卡片。它直接在你解壓縮出來的資料夾裡執行。
+
 ## 第一次啟動
 
-**1. 提示。** 一則大提示會說明 Toybox 是非官方的玩家自製工具。按 **我了解**。每次啟動都會顯示，直到你勾選 **不再顯示**。可以用 **設定 › 再次顯示提示** 讓它回來。
+**1. 提示。** 一則大提示會說明 Toybox 是非官方的玩家自製工具。按 **我了解**。每次啟動都會顯示，直到你勾選 **不再顯示**。可以用 **設定 › 再次顯示提示** 讓它回來。提示上的 **加入 DISCORD** 會在瀏覽器中開啟 Toybox 的 Discord。提示不會關掉。
 
 ![啟動提示](images/notice.png)
 
@@ -60,10 +62,13 @@
 | **排行榜** | 和其他 Toybox 獵人比一比。見 [排行榜](Leaderboard-zht)。 |
 | **設定** | 所有選項。見 [設定](Settings-zht)。 |
 | **重新整理** | 重新讀取存檔（F5）。遊戲執行中也能安全使用。 |
-| **更新內容 · v1.2.3** | 每個版本改了什麼。 |
+| **更新內容 · v1.3.1** | 每個版本改了什麼。數字是你目前用的版本。 |
+| **遊戲內模組** | Toybox Stats，把你的狩獵手札放進遊戲裡的模組：下載並看看怎麼安裝，Windows 和 Steam Deck / Linux 都有。 |
 | **WIKI** | 開啟這個 wiki。 |
+| **DISCORD** | 在瀏覽器中開啟 Toybox 的 Discord。 |
 | **意見回饋** | 回報錯誤、提出更正、需求或想法。 |
 | **?** | 鍵盤和滑鼠操作（F1）。 |
+| **☕**（最右邊的小杯子） | 支持 Toybox。它不會解鎖或買到任何東西。 |
 
 遊戲執行時，頂端列會用紅字顯示 **遊戲執行中 · 只能檢視**。所有功能照常可用，只有「存檔」頁面的「載入」、「匯入存檔…」和「重新開始」要等遊戲關閉後才能用。
 
@@ -78,6 +83,10 @@
 有新版本時，會出現一張卡片寫著 **新版本：X**：
 - **立即更新**：下載新版本（大約 160 MB），裝好後重新開啟 Toybox。你的筆記、設定和存檔都會保留。
 - **稍後**：下次啟動時再問。
+
+在 Linux 上，卡片上是 **下載**：下載新檔案，解壓縮後蓋掉舊的。你的筆記、設定和存檔都會保留。
+
+不想等到下次啟動？**設定 › 更新 › 檢查更新** 會馬上檢查。
 
 更新後會顯示 *已更新到 X。* 如果出了問題，它會告訴你原因，你也可以自己從 [Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest) 下載新的 zip。
 

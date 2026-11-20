@@ -51,7 +51,7 @@ Wie Punkte, Sterne und das Altern funktionieren.
 
 ### TIERE
 Jedes Tier, das du jagen kannst, unter jeder Karte, auf der es lebt. Jede Seite hat:
-- die Beschreibung aus dem Spiel und **Auf einen Blick** (Stufe, aktive Zeit, Größe, Höchstgeschwindigkeit, Gewicht, höchstes Alter)
+- die Beschreibung aus dem Spiel und **Auf einen Blick** (Stufe, aktive Zeit, Lebensweise, Jagdschwierigkeit, Höhe und Länge, Höchstgeschwindigkeit, das Höchstgewicht für Männchen und für Weibchen, höchstes Alter)
 - Aussehen und Jagd
 - **Sinne:** Reichweite von Sehen, Hören und Nase
 - **Fleisch und EP:** Preis, bester Verkauf, EP
@@ -67,7 +67,7 @@ Jedes Tier, das du jagen kannst, unter jeder Karte, auf der es lebt. Jede Seite 
 - **New Laurentia, Kilimaya-Reservat, Hearth & Hunt-Hauptquartier:** jedes Gebiet mit seinen Tieren, Herdenstart und Herdengrenze.
 
 ### ANLEITUNGEN
-- **Spiel-Updates:** die Patchnotes und die Liste bekannter Probleme.
+- **Spiel-Updates:** die offizielle Liste bekannter Probleme, die offizielle Roadmap und die Patchnotes jedes Spiel-Updates (1.1 bis 1.5).
 - **Jagdanleitungen:** Stirnlampe, Ausrüstung verkaufen, DLC, Wie Tiere dich bemerken, Wohin schießen, Geld und EP aus einem Abschuss, Gut zu wissen, Jagdtipps.
 - Die Anleitungen des Spiels selbst: Pirsch, Auflauern, Pirschjagd, Vogeljagd, Jagdvorbereitung, Tiere finden und anpirschen, Zielen, Blutspurverfolgung, Keulung, seltene Felle, der Foxhound und mehr.
 

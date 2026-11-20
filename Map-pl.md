@@ -92,6 +92,7 @@ Każdy przełącznik jest zapamiętywany.
 | Wszystkie strefy potrzeb | Strefy potrzeb każdego stada na ekranie. Normalnie widać tylko strefy wybranego stada. |
 | Nieodkryte strefy potrzeb | Domyślnie wyłączone, więc strefy potrzeb, których jeszcze nie odkryto w grze, zostają ukryte i możesz je znaleźć samodzielnie. Włącz, żeby widzieć wszystkie. Tylko z zapisem. |
 | Miejsce żeru / Wodopój / Miejsce odpoczynku | Pokazuje lub chowa każdy rodzaj strefy. |
+| Miejsca używane często / Miejsca używane rzadko | Pokazuje lub chowa strefy, których stado używa często, albo te, których używa rzadko. Najpierw liczą się twoje własne oznaczenia CZĘSTO / RZADKO, potem to, co mówi twój zapis. Strefy, które nie są ani takie, ani takie, widać zawsze. |
 | Nazwy na mapie | Nazwa gatunku pod każdym stadem. |
 | Proste ikony (bez kółek) | Ikony stad i stref bez okrągłego tła. |
 | Strefy używane o | Wybierz godzinę (od 00:00 do 23:00), żeby widzieć tylko strefy, których każde stado wtedy używa. *o każdej porze* pokazuje wszystkie. Przydaje się przy pytaniu „gdzie piją o 6?”. |
@@ -103,11 +104,11 @@ Każdy przełącznik jest zapamiętywany.
 | Mgła wojny | Twoja własna mgła odkrywania z zapisu. |
 | Drogi i rzeki | Drogi, dukty i rzeki. |
 | Obozy, chaty i szybka podróż | Obozowiska, domek myśliwski, chaty, stacje, parkingi, strzelnica. |
-| Ambony | Publiczne ambony z gry. |
-| Siedlisko, mosty i sprzątanie do zrobienia | Prace, których jeszcze nie wykonano: ulepszenia siedliska, uszkodzone mosty, zablokowane drogi i powalone drzewa, zanieczyszczone jeziora, rośliny inwazyjne. |
+| Ambony | Ambony z gry, które są zbudowane. Ambona, którą dopiero trzeba zbudować, nie jest pokazana jako ambona. Zamiast niej widać jej pracę, tak jak w grze. |
+| Siedlisko, mosty i sprzątanie do zrobienia | Prace, których jeszcze nie wykonano: ulepszenia siedliska, uszkodzone mosty, zablokowane drogi i powalone drzewa, zanieczyszczone jeziora, rośliny inwazyjne i ambony, które możesz zbudować. |
 | …także te już wykonane | Także wykonane prace, oznaczone na zielono **✓ GOTOWE**. Po włączeniu pokazuje listę tego, co zrobiono na tej mapie. |
 | Nazwy obozów, ambon i prac | Podpisy przy nich. |
-| Granice regionów / Nazwy regionów | Linie i duże nazwy regionów, np. PODNÓŻA WETIKO. |
+| Granice regionów / Nazwy regionów | Przerywane linie granic i duże nazwy regionów, np. PODNÓŻA WETIKO. |
 
 **TWOJE**
 
@@ -116,7 +117,7 @@ Każdy przełącznik jest zapamiętywany.
 | Postawione namioty, ambony, czatownie | Sprzęt, który rozstawiasz w grze. |
 | Znaczniki na mapie w grze | Twoje własne znaczniki z mapy w grze. |
 | Pinezki Toyboxa | Twoje własne pinezki (zobacz [Pinezki](Herd-Notes-and-Pins-pl#pinezki-toyboxa)). |
-| Tylko stada, które edytowano | Tylko stada, na których jest coś twojego: kolor, tag, notatki, komentarz, członek stada albo oznaczenie strefy. |
+| Tylko stada, które edytowano (notatki, kolor lub oznaczenia) | Tylko stada, na których jest coś twojego: kolor, tag, notatki, komentarz, członek stada albo oznaczenie strefy. |
 | Tylko stada bez wpisanych notatek | Chowa stada, przy których są już twoje notatki, komentarze albo tagi. Przydaje się, żeby zobaczyć, czego jeszcze nie sprawdzono. |
 
 **IDŹ DO MOJEGO NASTĘPNEGO ZNACZNIKA W GRZE (N)** leci po kolei do twoich znaczników z gry i mówi, jak daleko jest każdy z nich.
@@ -165,6 +166,8 @@ Karta stada wypisuje każdą strefę i pozwala oznaczyć te, w których je wida�
 - Kliknij pracę w siedlisku, most, zablokowaną drogę albo sprzątanie, żeby zobaczyć kartę: co to jest, region, ile kosztuje i w czym pomaga (np. *Limit kondycji +5%: Jeleń Gór Skalistych*).
   - Jeśli jest wykonana w twoim zapisie, pisze **✓ Wykonane w twoim zapisie**.
   - W innym razie możesz kliknąć **OZNACZ JAKO GOTOWE**. To działa tylko w Toyboxie, nigdy w twojej grze. Chowa pracę z mapy, dopóki nie włączysz *…także te już wykonane*. **NIEGOTOWE** to cofa.
+  - Ambona, której jeszcze nie zbudowano, to też praca. Jej karta mówi, ile kosztuje. Gdy zostanie zbudowana w twoim zapisie albo klikniesz **OZNACZ JAKO GOTOWE**, ambona pokaże się na mapie.
+  - Praca oznaczona przez ciebie ma napis **✓ Oznaczono jako gotowe**.
 - Kliknij jeden ze swoich znaczników z gry albo rozstawiony sprzęt, żeby zobaczyć, co to jest.
 - Twój myśliwy to czerwona kropka z białym kółkiem.
 

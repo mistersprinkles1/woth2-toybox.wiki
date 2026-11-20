@@ -51,7 +51,7 @@ How scores, stars and aging work.
 
 ### ANIMALS
 Every animal you can hunt, under each map it lives on. Each page has:
-- the game's description and **At a glance** (tier, active time, size, top speed, weight, oldest age)
+- the game's description and **At a glance** (tier, active time, lifestyle, hunting difficulty, height and length, top speed, the top weight for males and for females, oldest age)
 - Appearance and Hunting
 - **Senses:** sight, hearing and nose ranges
 - **Meat and XP:** price, best sale, XP
@@ -67,7 +67,7 @@ Every animal you can hunt, under each map it lives on. Each page has:
 - **New Laurentia, Kilimaya Reserve, Hearth & Hunt Headquarters:** every land with its animals, herd start and herd cap.
 
 ### GUIDES
-- **Game updates:** the patch notes and the known issues list.
+- **Game updates:** the official known issues list, the official roadmap, and the patch notes of every game update (1.1 to 1.5).
 - **Hunting guides:** Head lamp, Selling gear, DLC, How animals notice you, Where to shoot, Money and XP from a kill, Good to know, Hunting tips.
 - The game's own guides: spot-and-stalk, ambushing, still-hunting, bird hunting, preparing hunts, finding and approaching animals, aiming, blood-tracking, culling, rare furs, the foxhound and more.
 

@@ -27,6 +27,8 @@ With your save in, the website also gets Stats, fog of war, your harvests, what 
 
 The first time it downloads about 36 MB to read it. Your save stays in this browser. It doesn't update by itself: after more hunting, import it again (**IMPORT A NEWER SAVE…**). **FORGET MY SAVE** removes it.
 
+Importing your save also shares your kills and a copy of your save with your hunter name taken out, to help make trophy scores better. No name, account or Steam ID is sent. You can turn it off in [Settings](Settings#help-make-trophy-scores-better).
+
 Reading a save needs a PC browser. Phones can run out of memory.
 
 ### Your notes on the website
@@ -39,7 +41,7 @@ Open a herd and press **SHARE**. It copies a link that opens the Toybox right on
 
 ### Get the app
 
-**GET THE APP** in the top bar downloads the Windows app. It reads your save straight from the game with no importing. Your website notes don't move over by themselves: use Cloud save, or EXPORT on the Notes page and IMPORT in the app.
+**GET THE APP** in the top bar opens a card with **DOWNLOAD** (Windows) and **DOWNLOAD FOR LINUX**. The app reads your save straight from the game with no importing. Your website notes don't move over by themselves: use Cloud save, or EXPORT on the Notes page and IMPORT in the app.
 
 ## On a phone or tablet
 
@@ -48,11 +50,11 @@ Open a herd and press **SHARE**. It copies a link that opens the Toybox right on
 - Press and hold the map to put a pin.
 - One finger moves, pinch zooms, twist two fingers to turn (3D), two fingers up or down to tilt (3D).
 - Tap the compass to face north.
-- Feedback is under **Settings > Send feedback**.
+- The top bar is shorter on a phone. Feedback is under **Settings > Send feedback**. The wiki, the Discord and the in-game mod are under **Settings > Help**.
 
 ## PlayStation and Xbox
 
-Console saves can't be read, but everything else works. Use the website, or on the Windows app pick **I PLAY ON CONSOLE** (or **Settings > Save file > No save**). Keep your notes as you scout, tick off challenges and trophies yourself, and look up herds, routines and need zones while you play.
+Console saves can't be read, but everything else works. Use the website, or in the app pick **I PLAY ON CONSOLE** (or **Settings > Save file > No save**). Keep your notes as you scout, tick off challenges and trophies yourself, and look up herds, routines and need zones while you play.
 
 ## App or website?
 
@@ -61,6 +63,6 @@ Console saves can't be read, but everything else works. Use the website, or on t
 | Reads your save | By itself | Import it |
 | Keeps up with the game | Yes | Import again |
 | Saves page (backups, copies) | Yes | No |
-| Leaderboard | Yes | Needs the app |
+| Leaderboard | Yes | Needs the Toybox app or the Toybox Stats mod on the PC where you play |
 | Phones | No | Yes |
 | SHARE a herd link | No | Yes |

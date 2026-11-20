@@ -12,13 +12,13 @@ It never changes your game. It only reads your save.
 
 ## Two ways to use it
 
-| | **Toybox app (Windows)** | **Website** |
+| | **Toybox app (Windows and Linux)** | **Website** |
 |---|---|---|
 | Where | [Download from Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest) | [woth2toybox.com](https://woth2toybox.com) |
 | Reads your save | By itself, every time the game saves | Only if you import it |
 | Works for PlayStation and Xbox | Yes (no save mode) | Yes |
 | Phones and tablets | No | Yes |
-| Updates | Updates itself | Always the newest |
+| Updates | Windows: updates itself. Linux: tells you, then you download it | Always the newest |
 
 ## Pages
 

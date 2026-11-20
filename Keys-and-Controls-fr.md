@@ -2,7 +2,7 @@
 
 # Touches et commandes
 
-Clique sur **?** dans la barre du haut ou appuie sur **F1** pour les voir dans l'appli.
+Clique sur **?** dans la barre du haut ou appuie sur **F1** pour les voir dans l'appli. Sur téléphone, c'est **Paramètres › Aide › COMMANDES TACTILES**.
 
 ![Touches](images/keys.png)
 

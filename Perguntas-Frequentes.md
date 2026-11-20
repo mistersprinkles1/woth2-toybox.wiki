@@ -29,11 +29,20 @@ Quando você vende galhadas ou chifres, o jogo guarda só as estrelas, não a po
 ### O cartão do rebanho diz que um local está "ainda não encontrado".
 Você ainda não encontrou esse local no jogo. Para ver no mapa, ligue **Camadas > Locais de necessidade que não achei**. Ele aparece com um ícone mais escuro.
 
+### Alguns locais de necessidade de um rebanho não aparecem no mapa.
+- **Camadas › Locais de necessidade que não achei** está desligado, então os locais que você não achou no jogo ficam escondidos.
+- **Locais de uso frequente** ou **Locais de uso raro** está desligado.
+- **Locais de alimentação**, **Locais de hidratação** ou **Locais de descanso** está desligado.
+- **Locais em uso** está numa hora. Volte para *a qualquer hora*.
+
 ### Faltam rebanhos no mapa.
 - **Camadas › Rebanhos não descobertos** está desligado, então os rebanhos que você não encontrou ficam escondidos.
 - Tem um filtro de espécie ligado. Aperte **TODAS AS ESPÉCIES**.
 - **Só rebanhos que editei** ou **Só rebanhos sem anotações escritas** está ligado.
 - Tem uma região escolhida. Volte para **Todas as regiões**.
+
+### Falta um posto de caça no mapa.
+Os postos que você ainda não construiu não aparecem como postos. No lugar você vê a obra naquele ponto, como no jogo. Veja se **Camadas › Habitat, pontes e limpezas a fazer** está ligado. Quando o posto está construído no seu save, ou você clica em **MARCAR FEITO** na obra, ele aparece como posto.
 
 ### Fui até um local de necessidade e não tem nada lá.
 O local existe. O jogo coloca os sinais dele (camas, pontos de alimentação e de água) em todos os locais, mas cada rebanho só usa um local de cada tipo, sorteado no seu save. Os outros só recebem animais depois de muita caça ali, ou nunca. Abra o seu save e o card do rebanho diz quais o seu rebanho usa: **o rebanho vem aqui**. Clique num local para ver onde ficam os sinais dele, como pontinhos. O ícone do local fica no meio deles, o que pode ser chão vazio, então vá até um pontinho. O local aparece no mapa do jogo quando você chega a uns 5 m de um sinal. No Rival você precisa estar quase em cima.
@@ -55,6 +64,9 @@ Não. O Toybox é uma ferramenta não oficial feita por fã, não é feita pela 
 
 ### Custa alguma coisa?
 Não. É grátis. Se quiser apoiar o projeto, você pode [me pagar um café](https://buymeacoffee.com/thebaadgoaty).
+
+### Tem versão para Linux ou Steam Deck?
+Sim. O app tem um download para Linux na [página de Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest). Ele avisa quando sai uma versão nova. O site funciona em qualquer coisa com navegador.
 
 ### Como aviso de um bug?
 **FEEDBACK** na barra de cima, ou **Ajustes › Enviar feedback**. Diga o que aconteceu, onde você clicou e o que esperava. Ele aparece na [página de Issues](https://github.com/mistersprinkles1/woth2-toybox/issues).

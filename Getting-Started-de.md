@@ -4,9 +4,9 @@
 
 ## Download
 
-Hol dir die neueste **WOTH2-Toybox-<version>-windows-x86_64.zip** von der [Releases-Seite](https://github.com/mistersprinkles1/woth2-toybox/releases/latest). Sie ist etwa 160 MB groß und kostenlos. Sie läuft unter Windows 10 und 11.
+Hol dir die neueste **WOTH2-Toybox-<version>-windows-x86_64.zip** von der [Releases-Seite](https://github.com/mistersprinkles1/woth2-toybox/releases/latest). Sie ist etwa 160 MB groß und kostenlos. Sie läuft unter Windows 10 und 11. Für Linux holst du dir **WOTH2-Toybox-<version>-linux-x86_64.tar.gz** von derselben Seite.
 
-Kein Windows-PC, oder du spielst auf Konsole? Nimm die Website: [woth2toybox.com](https://woth2toybox.com). Siehe [Website und Konsolen](Website-and-Consoles-de).
+Kein PC, oder du spielst auf Konsole? Nimm die Website: [woth2toybox.com](https://woth2toybox.com). Siehe [Website und Konsolen](Website-and-Consoles-de).
 
 ## Installieren
 
@@ -21,9 +21,11 @@ Deinstallieren kannst du sie jederzeit unter **Windows-Einstellungen › Apps �
 
 Sie läuft auch mit eingeschalteter intelligenter App-Steuerung (Smart App Control) von Windows 11. Die einzigen Programme in der ZIP sind die offiziellen Dateien von Godot und Node.js, beide von ihren Herstellern signiert. Alles andere sind Daten.
 
+**Linux:** Entpack die Datei und starte **WOTH2 Toybox**. Es wird nichts installiert. Sie läuft aus dem Ordner, in den du sie entpackt hast.
+
 ## Erster Start
 
-**1. Der Hinweis.** Ein großer Hinweis sagt dir, dass die Toybox ein inoffizielles Fan-Tool ist. Drück **VERSTANDEN**. Er kommt bei jedem Start, bis du **Nicht mehr anzeigen** ankreuzt. Zurückholen kannst du ihn mit **Einstellungen › HINWEIS WIEDER ZEIGEN**.
+**1. Der Hinweis.** Ein großer Hinweis sagt dir, dass die Toybox ein inoffizielles Fan-Tool ist. Drück **VERSTANDEN**. Er kommt bei jedem Start, bis du **Nicht mehr anzeigen** ankreuzt. Zurückholen kannst du ihn mit **Einstellungen › HINWEIS WIEDER ZEIGEN**. **DEM DISCORD BEITRETEN** im Hinweis öffnet den Toybox-Discord im Browser. Der Hinweis bleibt offen.
 
 ![Hinweis beim Start](images/notice.png)
 
@@ -60,10 +62,13 @@ Die obere Leiste ist auf jeder Seite:
 | **BESTENLISTE** | Vergleich deine Jagd mit anderen Toybox-Jägern. Siehe [Bestenliste](Leaderboard-de). |
 | **EINSTELLUNGEN** | Jede Option. Siehe [Einstellungen](Settings-de). |
 | **AKTUALISIEREN** | Liest den Spielstand neu ein (F5). Geht auch, während das Spiel läuft. |
-| **NEUIGKEITEN · v1.2.3** | Was sich geändert hat, Version für Version. |
+| **NEUIGKEITEN · v1.3.1** | Was sich geändert hat, Version für Version. Die Nummer ist die Version, die du hast. |
+| **MOD IM SPIEL** | Toybox Stats, die Mod, die dein Jagdbuch ins Spiel bringt: Lade sie herunter und sieh nach, wie du sie einbaust, für Windows und für Steam Deck / Linux. |
 | **WIKI** | Öffnet dieses Wiki. |
+| **DISCORD** | Öffnet den Toybox-Discord im Browser. |
 | **FEEDBACK** | Schick einen Bug, eine Korrektur, einen Wunsch oder deine Meinung. |
 | **?** | Tasten und Maus (F1). |
+| **☕** (kleine Tasse, ganz rechts) | Unterstütz die Toybox. Das schaltet nichts frei und kauft nichts. |
 
 Solange das Spiel läuft, zeigt die obere Leiste in Rot **SPIEL LÄUFT · NUR ANSEHEN**. Alles geht trotzdem. Nur LADEN, SPIELSTAND IMPORTIEREN und NEU ANFANGEN auf der Seite Spielstände warten, bis das Spiel zu ist.
 
@@ -78,6 +83,10 @@ Das Spiel schreibt nur beim Speichern in den Spielstand, also tauchen neue Erleg
 Wenn eine neue Version raus ist, sagt ein Fenster **Neue Version: X**:
 - **JETZT AKTUALISIEREN** lädt sie herunter (etwa 160 MB), setzt sie ein und öffnet die Toybox wieder. Deine Notizen, Einstellungen und Spielstände bleiben.
 - **SPÄTER** fragt beim nächsten Start wieder.
+
+Unter Linux hat das Fenster stattdessen **HERUNTERLADEN**: Hol dir die neue Datei und entpack sie über die alte. Deine Notizen, Einstellungen und Spielstände bleiben.
+
+Du willst nicht bis zum nächsten Start warten? **Einstellungen › Updates › NACH UPDATES SUCHEN** schaut sofort nach.
 
 Nach dem Update kommt die Meldung *Auf X aktualisiert.* Ist etwas schiefgegangen, steht da warum, und du kannst die neue ZIP selbst von [Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest) holen.
 

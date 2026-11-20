@@ -12,13 +12,13 @@ Non modifica mai il tuo gioco. Legge solo il tuo salvataggio.
 
 ## Due modi per usarlo
 
-| | **App Toybox (Windows)** | **Sito** |
+| | **App Toybox (Windows e Linux)** | **Sito** |
 |---|---|---|
 | Dove | [Scaricala da Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest) | [woth2toybox.com](https://woth2toybox.com) |
 | Legge il tuo salvataggio | Da sola, ogni volta che il gioco salva | Solo se lo importi |
 | Va bene per PlayStation e Xbox | Sì (modalità senza salvataggio) | Sì |
 | Telefoni e tablet | No | Sì |
-| Aggiornamenti | Si aggiorna da sola | Sempre la versione più nuova |
+| Aggiornamenti | Windows: si aggiorna da sola. Linux: ti avvisa, poi la scarichi tu | Sempre la versione più nuova |
 
 ## Pagine
 

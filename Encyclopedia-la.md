@@ -51,7 +51,7 @@ Cómo funcionan las puntuaciones, las estrellas y el envejecimiento.
 
 ### ANIMALES
 Todos los animales que puedes cazar, debajo de cada mapa donde viven. Cada página tiene:
-- la descripción del juego y **De un vistazo** (nivel, horario activo, tamaño, velocidad máxima, peso, edad máxima)
+- la descripción del juego y **De un vistazo** (nivel, horario activo, comportamiento, dificultad de caza, altura y largo, velocidad máxima, el peso máximo de los machos y de las hembras, edad máxima)
 - Apariencia y Caza
 - **Sentidos:** alcance de la vista, el oído y el olfato
 - **Carne y EXP:** precio, mejor venta, EXP
@@ -67,7 +67,7 @@ Todos los animales que puedes cazar, debajo de cada mapa donde viven. Cada pági
 - **Nueva Laurencia, Reserva Kilimaya, Oficinas de Hearth & Hunt:** cada tierra con sus animales, el inicio de la manada y el límite de la manada.
 
 ### GUÍAS
-- **Actualizaciones del juego:** las notas de los parches y la lista de problemas conocidos.
+- **Actualizaciones del juego:** la lista oficial de problemas conocidos, la hoja de ruta oficial y las notas de los parches de cada actualización del juego (de la 1.1 a la 1.5).
 - **Guías de caza:** Linterna de cabeza, Vender equipo, DLC, Cómo te detectan los animales, Dónde disparar, Dinero y EXP de un abatido, Bueno saber, Consejos de caza.
 - Las guías propias del juego: rastrear y acechar, emboscar, caza al acecho, caza de aves, preparar cacerías, encontrar animales y acercarse, apuntar, seguir el rastro de sangre, caza selectiva, pelajes raros, el sabueso y más.
 

@@ -43,7 +43,7 @@ Tieni traccia degli animali che hai visto in questo branco.
 - Quando un branco ha 4 o più membri compare una casella di ricerca: *Cerca in questo branco: condizione, età, una parola…* Un numero trova la condizione entro 2 punti.
 
 Tocca un membro per aprire la sua modifica:
-- **Sesso**, **Età** (con − e +), **Condizione** (da 0 a 100, come la mostra l'Istinto da cacciatore), stelle **Trofeo**, **Manto** (Normale, Albino, Leucistico, Melanico, Eritristico, Pezzato).
+- **Sesso**, **Età** (con − e +), **Condizione** (da 0 a 100, come la mostra l'Istinto da cacciatore), stelle **Trofeo**, **Manto** (Normale, Albino, Leucistico, Melanico, Eritristico, Pezzato). Accanto all'età c'è scritto quanti anni restano all'animale, per esempio *anni · ancora 3 (Anno 20)*, o *anni · il suo ultimo anno*.
 - **Ricordamelo al suo ultimo anno**.
 - *Una nota (facoltativa): palchi, zoppia, dove l'hai visto…*
 - **SALVA** o **ANNULLA**.
@@ -83,6 +83,7 @@ Ogni branco usa una sola zona di ogni tipo, scelta a caso per il tuo salvataggio
   - **RARAMENTE:** dove vanno quando c'è troppa pressione di caccia in quella abituale. Diventa più piccola.
   - Un colore più tenue vuol dire che viene dal tuo salvataggio o da un'altra zona che hai segnato SPESSO.
 - Le zone di riserva sono più piccole sulla mappa. Le zone che il branco non usa mai sono piccole e sbiadite.
+- **LIVELLI › Punti usati spesso** e **Punti usati raramente** le mostrano o le nascondono sulla mappa. Vedi [Livelli](Map-it#pagina-livelli).
 - Gli uccelli visitano a caso una qualsiasi delle loro zone.
 
 ## Puntine del Toybox
@@ -109,9 +110,10 @@ La pagina NOTE a sinistra elenca tutto quello che hai scritto su questa mappa.
 - **Cerca nelle note: albino, 4 stelle, condizione > 80…** usa la stessa ricerca della [pagina Specie](Map-it#cosa-capisce-la-ricerca).
 - Filtri: **Tutti, Branchi, Animali, Puntine, Promemoria, ★ 4+, Raro, Non tipico, Ultimo anno, Senza età / cond.**, più le altre tue etichette.
 - **Ordine:** Il più vicino, Stelle migliori, Miglior condizione, Il più vecchio, Prima l'ultimo anno, Il più recente, A–Z.
-- Clicca un branco per volare lì e aprire la sua scheda. Clicca un animale per aprirlo nel suo branco. Clicca una puntina per aprirla.
+- Clicca un branco per volare lì e aprire la sua scheda. Clicca un animale per aprirlo nel suo branco. Clicca una puntina per aprirla. La **✕** accanto a una puntina la elimina subito.
 - **CANCELLA N VECCHI RECORD…** toglie i membri cacciati, morti o archiviati 3 o più anni fa.
 - **ESPORTA…** salva tutte le tue note in un file. **IMPORTA…** aggiunge note da un file. Non viene tolto niente di quello che hai.
+- **CANCELLA…** cancella le note di questa mappa. Scegli **NOTE DEI BRANCHI E PUNTINE**, **SOLO NOTE DEI BRANCHI** o **SOLO PUNTINE**. Te lo chiede un'altra volta, e non si può annullare, quindi prima esporta se vuoi una copia. Il tuo salvataggio non viene toccato.
 
 Per un backup completo anche delle impostazioni, usa **Impostazioni › I tuoi dati**. Per avere le tue note su più di un PC o telefono, usa il [Salvataggio cloud](Settings-it#salvataggio-cloud).
 

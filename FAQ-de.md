@@ -29,11 +29,20 @@ Wenn du Geweihe oder Hörner verkaufst, behält das Spiel nur die Sterne, nicht 
 ### Die Herdenkarte sagt, eine Zone ist „noch nicht gefunden“.
 Du hast diese Zone im Spiel noch nicht gefunden. Um sie auf der Karte zu sehen, schalte **Ebenen › Bedürfniszonen, die ich nicht gefunden habe** ein. Sie erscheint mit einem dunkleren Symbol.
 
+### Manche Bedürfniszonen einer Herde fehlen auf der Karte.
+- **Ebenen › Bedürfniszonen, die ich nicht gefunden habe** ist aus, also bleiben Zonen, die du im Spiel nicht gefunden hast, ausgeblendet.
+- **Oft genutzte Stellen** oder **Selten genutzte Stellen** ist aus.
+- **Futterstellen**, **Trinkstellen** oder **Raststellen** ist aus.
+- **Genutzte Zonen um** steht auf einer Stunde. Stell es zurück auf *jederzeit*.
+
 ### Auf der Karte fehlen Herden.
 - **Ebenen › Unentdeckte Herden** ist aus, also sind Herden, die du nicht gefunden hast, ausgeblendet.
 - Ein Arten-Filter ist an. Drück **ALLE ARTEN**.
 - **Nur Herden, die ich bearbeitet habe** oder **Nur Herden ohne geschriebene Notizen** ist an.
 - Eine Region ist gewählt. Stell sie zurück auf **Alle Regionen**.
+
+### Auf der Karte fehlt ein Hochsitz.
+Hochsitze, die du noch nicht gebaut hast, werden nicht als Hochsitze gezeigt. Du siehst an der Stelle stattdessen die Arbeit, wie im Spiel. Schau nach, ob **Ebenen › Offene Lebensraum-Arbeiten, Brücken und Reinigungen** an ist. Sobald der Hochsitz in deinem Spielstand gebaut ist oder du bei der Arbeit **ALS ERLEDIGT MARKIEREN** drückst, erscheint er als Hochsitz.
 
 ### Ich bin zu einer Bedürfniszone gegangen und da ist nichts.
 Die Zone gibt es wirklich. Das Spiel legt seine Spuren (Liegeplätze, Fress- und Trinkstellen) in jede Zone, aber jede Herde nutzt nur eine Zone jeder Art, für deinen Spielstand zufällig gewählt. Die anderen bekommen nur nach starkem Jagddruck dort Tiere, oder nie. Öffne deinen Spielstand, und die Herdenkarte sagt dir, welche deine Herde nutzt: **die Herde geht hierhin**. Klick auf eine Zone, um als kleine Punkte zu sehen, wo ihre Spuren liegen. Das Zonensymbol sitzt in ihrer Mitte, und da kann leerer Boden sein, also geh zu einem Punkt hin. Die Zone erscheint auf deiner Karte im Spiel, sobald du etwa 5 m an einer Spur dran bist. Auf Rivale musst du fast draufstehen.
@@ -55,6 +64,9 @@ Nein. Die Toybox ist ein inoffizielles Fan-Tool, nicht von THQ Nordic oder Nine 
 
 ### Kostet sie etwas?
 Nein. Sie ist kostenlos. Wenn du das Projekt unterstützen willst, kannst du [mir einen Kaffee spendieren](https://buymeacoffee.com/thebaadgoaty).
+
+### Gibt es eine Version für Linux oder Steam Deck?
+Ja. Die App gibt es für Linux auf der [Releases-Seite](https://github.com/mistersprinkles1/woth2-toybox/releases/latest). Sie sagt dir Bescheid, wenn eine neue Version raus ist. Die Website läuft auf allem, was einen Browser hat.
 
 ### Wie melde ich einen Bug?
 **FEEDBACK** in der oberen Leiste oder **Einstellungen › Feedback senden**. Sag, was passiert ist, was du geklickt hast und was du erwartet hast. Es taucht auf der [Issues-Seite](https://github.com/mistersprinkles1/woth2-toybox/issues) auf.

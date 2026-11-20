@@ -43,7 +43,7 @@ Keep track of the animals you've seen in this herd.
 - Once a herd has 4 or more members you get a search box: *Find in this herd: fitness, age, a word…* A number finds fitness within 2.
 
 Tap a member to open its editor:
-- **Sex**, **Age** (with − and +), **Fitness** (0 to 100, like Hunter Sense shows it), **Trophy** stars, **Coat** (Normal, Albino, Leucistic, Melanistic, Erythristic, Piebald).
+- **Sex**, **Age** (with − and +), **Fitness** (0 to 100, like Hunter Sense shows it), **Trophy** stars, **Coat** (Normal, Albino, Leucistic, Melanistic, Erythristic, Piebald). Next to the age it says how many years the animal has left, like *yrs · 3 left (Year 20)*, or *yrs · its last year*.
 - **Remind me in its last year**.
 - *A note on it (optional): rack, limp, where you saw it…*
 - **SAVE** or **CANCEL**.
@@ -83,6 +83,7 @@ Each herd uses just one zone of each kind, picked at random for your save. The o
   - **RARELY:** where they go when there's too much hunting pressure at the usual one. It gets smaller.
   - A softer color means it comes from your save or from another zone you marked OFTEN.
 - Backups are smaller on the map. Zones the herd never uses are small and faint.
+- **Layers > Zones used often** and **Zones used rarely** show or hide these on the map. See [Layers](Map#layers-page).
 - Birds visit any of their zones at random.
 
 ## Toybox pins
@@ -109,9 +110,10 @@ The NOTES page on the left lists everything you wrote on this map.
 - **Search your notes: albino, 4 stars, fit > 80…** uses the same search as the [Species page](Map#what-the-search-understands).
 - Filter chips: **All, Herds, Animals, Pins, Reminders, ★ 4+, Rare, Non-typical, Last year, No age / fit**, plus your other tags.
 - **Sort:** Nearest, Best stars, Fittest, Oldest, Last year first, Newest, A–Z.
-- Click a herd to fly there and open its card. Click an animal to open it in its herd. Click a pin to open it.
+- Click a herd to fly there and open its card. Click an animal to open it in its herd. Click a pin to open it. The **✕** next to a pin deletes it right away.
 - **CLEAR N OLD RECORDS…** removes members that were harvested, died or archived 3 or more years ago.
 - **EXPORT…** saves all your notes to a file. **IMPORT…** adds notes from a file. Nothing you have is removed.
+- **CLEAR…** wipes this map's notes. Pick **HERD NOTES AND PINS**, **JUST HERD NOTES** or **JUST PINS**. It asks once more, and it can't be undone, so export first if you want a copy. Your save isn't touched.
 
 For a full backup with your settings too, use **Settings > Your data**. To have your notes on more than one PC or phone, use [Cloud save](Settings#cloud-save).
 

@@ -51,7 +51,7 @@ Comment marchent les scores, les étoiles et le vieillissement.
 
 ### ANIMAUX
 Chaque animal que tu peux chasser, sous chaque carte où il vit. Chaque page a :
-- la description du jeu et **En bref** (niveau, heures d'activité, taille, vitesse max, poids, âge maximal)
+- la description du jeu et **En bref** (niveau, heures d'activité, mode de vie, difficulté de la chasse, hauteur et longueur, vitesse max, le poids maximal des mâles et des femelles, âge maximal)
 - Apparence et Chasse
 - **Sens :** portée de la vue, de l'ouïe et de l'odorat
 - **Viande et EXP :** prix, meilleure vente, EXP
@@ -67,7 +67,7 @@ Chaque animal que tu peux chasser, sous chaque carte où il vit. Chaque page a :
 - **New Laurentia, Réserve de Kilimaya, Siège de Hearth & Hunt :** chaque terrain avec ses animaux, le départ du troupeau et sa limite.
 
 ### GUIDES
-- **Mises à jour du jeu :** les notes de version et la liste des problèmes connus.
+- **Mises à jour du jeu :** la liste officielle des problèmes connus, la feuille de route officielle, et les notes de version de chaque mise à jour du jeu (de 1.1 à 1.5).
 - **Guides de chasse :** Lampe frontale, Revente d'équipement, DLC, Comment les animaux te remarquent, Où tirer, Argent et EXP d'un abattage, Bon à savoir, Conseils de chasse.
 - Les guides du jeu : chasse à l'approche, à l'affût, à la billebaude, chasse aux oiseaux, préparer ses chasses, trouver et approcher les animaux, viser, la traque au sang, la régulation, les pelages rares, le foxhound et plus encore.
 

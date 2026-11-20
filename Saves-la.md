@@ -2,7 +2,7 @@
 
 # Partidas
 
-La página PARTIDAS guarda copias de tu partida de Way of the Hunter 2, te deja cambiar entre partidas y te deja empezar una nueva. Solo está en la app de Windows, y solo cuando el Toybox usa una partida.
+La página PARTIDAS guarda copias de tu partida de Way of the Hunter 2, te deja cambiar entre partidas y te deja empezar una nueva. Solo está en la app, no en el sitio web, y solo cuando el Toybox usa una partida.
 
 > **Primero cierra el juego** antes de CARGAR, IMPORTAR UNA PARTIDA o EMPEZAR DE CERO. El Toybox no los hace mientras el juego está abierto.
 >
@@ -30,13 +30,15 @@ La partida que va a cargar el juego: tu rango, tu dinero y cuándo se guardó po
 
 Deja Steam Cloud desactivado para Way of the Hunter 2 todo el tiempo.
 
+Estos pasos también están en la app, en **▸ CÓMO TENER DOS PARTIDAS** en la página de Partidas.
+
 ## TUS COPIAS GUARDADAS
 
 Arriba: **IMPORTAR UNA PARTIDA…**, **SELECCIONAR** y **LIMPIAR…**
 
 La lista tiene tres partes:
 - **TUS PARTIDAS:** copias a las que les pusiste nombre, que renombraste o que importaste.
-- **▸ RESPALDOS AUTOMÁTICOS:** copias que el Toybox hizo solo, como antes de cargar otra partida. Agrupadas por día.
+- **▸ RESPALDOS AUTOMÁTICOS (N):** copias que el Toybox hizo solo, como antes de cargar otra partida. Haz clic para abrir la lista. Agrupadas por día. Salen las 10 más nuevas, y **MOSTRAR N ANTERIORES** muestra el resto.
 - **GUARDADOS PARA SIEMPRE:** la partida original, si hay una. No se puede borrar.
 
 Cada copia muestra su nombre (o por qué se hizo), la hora, el rango y el dinero, y unas insignias:
@@ -46,7 +48,7 @@ Cada copia muestra su nombre (o por qué se hizo), la hora, el rango y el dinero
 
 | Botón | Qué hace |
 |---|---|
-| **CARGAR** | Pone esta copia en el juego. Lo que está ahora en el juego se guarda antes como copia, así que siempre puedes volver. Después abre el juego y carga tu partida. |
+| **CARGAR** | Pone esta copia en el juego. Lo que está ahora en el juego se guarda antes como copia, así que siempre puedes volver. Después abre el juego y carga tu partida. En la copia que ya está en el juego el botón dice **EN EL JUEGO** y no se puede presionar. Lo mismo con una copia más vieja que es igual a la partida del juego. |
 | **BORRAR** | Borra la copia para siempre (primero pregunta). |
 | **⋯ › Exportar una copia…** | Guarda la copia donde quieras. |
 | **⋯ › Renombrar…** | Le pone un nombre nuevo. Sus notas se van con ella. |

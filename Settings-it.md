@@ -18,6 +18,8 @@
 | **Spoiler** | Sfocali · Mostra sempre | Le pagine dell'enciclopedia su come funziona il gioco dietro le quinte restano sfocate finché non le clicchi. |
 | **Vista mappa** | L'ultima vista che ho usato · 3D · 2D | 2D o 3D all'avvio dell'app. |
 
+Sul sito la riga **File di salvataggio** ha invece **IMPORTA IL MIO SALVATAGGIO…** (poi **IMPORTA UN SALVATAGGIO PIÙ RECENTE…** e **DIMENTICA IL MIO SALVATAGGIO**). Vedi [Sito e console](Website-and-Consoles-it#importa-il-tuo-salvataggio-giocatori-pc).
+
 Gli interruttori dei livelli della mappa (LIVELLI a sinistra) vengono ricordati come li lasci.
 
 ## I tuoi dati
@@ -47,6 +49,7 @@ Tieni le tue puntine e le note sui branchi nel cloud e ritrovale su ogni telefon
 - Le tue note sono chiuse con il codice, quindi nessun altro può leggerle. Senza il codice la copia nel cloud non si apre, nemmeno per noi.
 - Se due dispositivi hanno cambiato qualcosa nello stesso momento, vengono tenute tutte e due le modifiche.
 - Telefono nuovo, o il browser è stato svuotato? Scrivi di nuovo il codice e le tue note tornano.
+- **USA UN CODICE…** passa questo dispositivo al codice del tuo altro telefono o PC.
 - **DISATTIVA QUI** lo ferma su questo dispositivo. Le tue note restano qui, e la copia nel cloud resta per gli altri dispositivi.
 
 La riga sotto la scheda dice cosa sta facendo: *Salvataggio…*, *Salvato nel cloud*, *Offline - riproverà* e così via.
@@ -60,6 +63,13 @@ I tuoi abbattimenti e il tuo salvataggio aiutano a migliorare i punteggi dei tro
 - Una volta al giorno, una copia del tuo salvataggio senza il tuo nome da cacciatore.
 
 Non viene inviato nessun nome, account o Steam ID. Non c'entra niente con la [Classifica](Leaderboard-it).
+
+## Aggiornamenti
+
+Dice che versione hai.
+
+- **CERCA AGGIORNAMENTI** cerca subito una nuova versione. Non sul sito, che è sempre la versione più nuova.
+- **NOVITÀ** mostra cosa è cambiato, versione per versione (come nella barra in alto).
 
 ## Invia feedback
 
@@ -81,6 +91,8 @@ Viene pubblicato nella [pagina Issues](https://github.com/mistersprinkles1/woth2
 **WIKI: COME FUNZIONA TUTTO** apre questa wiki.
 
 **UNISCITI AL DISCORD** apre il Discord di Toybox nel browser.
+
+**MOD NEL GIOCO: SCARICA** apre il download di Toybox Stats, la mod che mette il tuo registro di caccia dentro il gioco, con i passaggi per installarla.
 
 ## In fondo alla pagina
 

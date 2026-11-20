@@ -27,12 +27,18 @@ Todos los números, gráficas y tablas de la página siguen los filtros.
 | raros y únicos | Presas con pelaje raro. Los animales de la historia no cuentan. |
 | equipo en mano | Horas que tuviste equipo en la mano (armas, binoculares, etc.). Tiempo real de juego. Se detiene cuando el juego está en pausa. |
 | recorridos | Cuánto manejaste. |
+| mejor racha de un tiro | Tu racha más larga de presas de un solo tiro, con tu racha de ahora y la mejor de esta temporada abajo. Necesita el mod Toybox Stats en el juego. Sin él el recuadro muestra **–**. |
+| puntos de temporada | Tus puntos de desafío de esta temporada. |
+
+Estos dos solo salen cuando no hay ningún filtro puesto.
 
 Las clasificaciones de caza van **E, D, C, B, A, A+, A++, S, S+, S++** (de 0–9 hasta 90–100). Un animal atropellado muestra *Animal atropellado*.
 
-**Pared de trofeos**: Tiro más largo, Más pesado, Mejor trofeo (más estrellas, y después puntuación) y tu Pelaje raro y únicos más nuevo. Cada tarjeta muestra el arma, la munición, el peso, el estado físico, la clasificación de caza, la distancia, el mapa y la fecha.
+**Pared de trofeos**: Tiro más largo, Más pesado, Mejor trofeo (más estrellas, y después puntuación) y tus 5 Pelaje raro y únicos más nuevos. Cada tarjeta muestra el arma, la munición, el peso, el estado físico, la clasificación de caza, la distancia, el mapa y la fecha. **GUARDAR IMAGEN** en Tiro más largo, Más pesado y Mejor trofeo hace una imagen de la tarjeta para compartir.
 
 > **Cornamentas vendidas.** Cuando vendes cornamentas o cuernos, el juego solo guarda las estrellas, no la puntuación. El Toybox muestra la puntuación más probable con una **~** adelante. Manda el animal a disecar para quedarte con la puntuación real.
+
+> **Pesos por un error del juego.** En mayo y junio de 2026 un error del juego les dio a algunos animales pesos que no pueden tener (como un bisonte de 3,333 kg). Esas presas siguen mostrando el peso que guardó el juego, marcado como *(error del juego)*, y nunca cuentan como tu Más pesado.
 
 **Gráficas.** Pasa el mouse sobre una barra para ver los detalles. Haz clic en una barra para ver todas las presas que tiene.
 - **Presas a lo largo del tiempo:** por día, semana o mes, con machos y hembras apilados.

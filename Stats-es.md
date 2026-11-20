@@ -27,12 +27,18 @@ Cada número, gráfico y tabla de la página sigue los filtros.
 | inusual y único | Piezas con pelaje inusual. Los animales de la historia no cuentan. |
 | equipo en mano | Horas que has llevado equipo en la mano (armas, prismáticos, etc.). Tiempo de juego real. Se para cuando el juego está en pausa. |
 | recorrido | Cuánto has conducido. |
+| mejor racha de un disparo | Tu racha más larga de piezas de un solo disparo, con tu racha de ahora y la mejor de esta temporada debajo. Hace falta el mod Toybox Stats en el juego. Sin él el recuadro muestra **–**. |
+| puntos de temporada | Tus puntos de desafío de esta temporada. |
+
+Estos dos solo salen cuando no hay ningún filtro puesto.
 
 Las clasificaciones de caza van **E, D, C, B, A, A+, A++, S, S+, S++** (de 0–9 hasta 90–100). Un animal atropellado sale como *Animal atropellado*.
 
-**PARED DE TROFEOS**: Disparo más largo, Más pesado, Mejor trofeo (más estrellas y luego puntuación) y tu Pelaje inusual y únicos más reciente. Cada ficha muestra el arma, la munición, el peso, el estado físico, la clasificación de caza, la distancia, el mapa y la fecha.
+**PARED DE TROFEOS**: Disparo más largo, Más pesado, Mejor trofeo (más estrellas y luego puntuación) y tus 5 Pelaje inusual y únicos más recientes. Cada ficha muestra el arma, la munición, el peso, el estado físico, la clasificación de caza, la distancia, el mapa y la fecha. **GUARDAR IMAGEN** en Disparo más largo, Más pesado y Mejor trofeo hace una imagen de la ficha para compartir.
 
 > **Cornamentas vendidas.** Cuando vendes una cornamenta o unos cuernos, el juego solo guarda las estrellas, no la puntuación. El Toybox muestra la puntuación más probable con un **~** delante. Manda el animal al taxidermista para guardar la puntuación real.
+
+> **Pesos por un fallo del juego.** En mayo y junio de 2026 un fallo del juego dio a algunos animales pesos que no pueden tener (como un bisonte de 3333 kg). Esas piezas siguen mostrando el peso que guardó el juego, marcado como *(fallo del juego)*, y nunca cuentan como tu Más pesado.
 
 **Gráficos.** Pasa el ratón por una barra para ver detalles. Haz clic en una barra para listar todas sus piezas.
 - **Piezas a lo largo del tiempo:** por día, semana o mes, machos y hembras apilados.

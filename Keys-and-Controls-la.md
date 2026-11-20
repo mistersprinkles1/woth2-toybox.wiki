@@ -2,7 +2,7 @@
 
 # Teclas y controles
 
-Presiona **?** en la barra de arriba o **F1** para verlos en la app.
+Presiona **?** en la barra de arriba o **F1** para verlos en la app. En el celular está en **Ajustes › Ayuda › CONTROLES TÁCTILES**.
 
 ![Teclas](images/keys.png)
 

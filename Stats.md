@@ -27,12 +27,18 @@ Every number, chart and table on the page follows the filters.
 | rare & unique | Harvests with a rare coat. Story animals don't count. |
 | gear in hand | Hours you held gear (guns, binoculars and so on). Real play time. Stops when the game is paused. |
 | driven | How far you drove. |
+| best one-shot run | Your longest run of one-shot kills, with your run right now and your best this season under it. Needs the Toybox Stats mod in the game. Without it the tile shows **–**. |
+| season points | Your challenge points this season. |
+
+These two only show when no filter is on.
 
 Hunt ratings go **E, D, C, B, A, A+, A++, S, S+, S++** (0–9 up to 90–100). Roadkill shows *Roadkill*.
 
-**TROPHY WALL**: Longest shot, Heaviest, Best trophy (most stars, then score) and your newest Rare fur & unique. Each card shows the weapon, ammo, weight, fitness, hunt rating, distance, map and date.
+**TROPHY WALL**: Longest shot, Heaviest, Best trophy (most stars, then score) and your 5 newest Rare fur & unique. Each card shows the weapon, ammo, weight, fitness, hunt rating, distance, map and date. **SAVE PICTURE** on Longest shot, Heaviest and Best trophy makes a picture of the card to share.
 
 > **Sold racks.** When you sell antlers or horns, the game keeps only the stars, not the score. The Toybox shows the most likely score with a **~** in front. Send the animal to taxidermy to keep the real score.
+
+> **Game bug weights.** In May and June 2026 a game bug gave some animals weights they can't have (like a 3,333 kg bison). Those harvests still show the weight the game saved, marked *(game bug)*, and they never count as your Heaviest.
 
 **Charts.** Hover a bar for details. Click a bar to list every harvest in it.
 - **Harvests over time:** per day, week or month, males and females stacked.

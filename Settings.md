@@ -18,6 +18,8 @@
 | **Spoilers** | Blur them · Always show | Encyclopedia pages on how the game works under the hood stay blurred until you click them. |
 | **Map view** | The view I used last · 3D · 2D | 2D or 3D when the app starts. |
 
+On the website the **Save file** row has **IMPORT MY SAVE…** instead (then **IMPORT A NEWER SAVE…** and **FORGET MY SAVE**). See [Website and consoles](Website-and-Consoles#import-your-save-pc-players).
+
 Map layer switches (LAYERS on the left) are remembered as you set them.
 
 ## Your data
@@ -47,6 +49,7 @@ Keep your pins and herd notes in the cloud and have them on every phone and PC. 
 - Your notes are locked with the code, so nobody else can read them. Without the code the cloud copy can't be opened, not even by us.
 - If two devices changed things at the same time, both changes are kept.
 - New phone, or the browser was cleared? Type the code again and your notes come back.
+- **USE A CODE…** switches this device to the code from your other phone or PC.
 - **TURN OFF HERE** stops it on this device. Your notes stay here, and the cloud copy stays for your other devices.
 
 The line under the card says what it's doing: *Saving…*, *Saved in the cloud*, *Offline - will try again*, and so on.
@@ -60,6 +63,13 @@ Your kills and your save help make the trophy scores better for everyone. What's
 - Once a day, a copy of your save with your hunter name taken out.
 
 No name, account or Steam ID is sent. This has nothing to do with the [Leaderboard](Leaderboard).
+
+## Updates
+
+Says which version you have.
+
+- **CHECK FOR UPDATES** looks for a new version right away. Not on the website, which is always the newest.
+- **WHAT'S NEW** shows what changed, version by version (same as in the top bar).
 
 ## Send feedback
 
@@ -81,6 +91,8 @@ It's posted on the [Issues page](https://github.com/mistersprinkles1/woth2-toybo
 **WIKI: HOW EVERYTHING WORKS** opens this wiki.
 
 **JOIN THE DISCORD** opens the Toybox Discord in your browser.
+
+**IN-GAME MOD: DOWNLOAD** opens the download for Toybox Stats, the mod that puts your hunting ledger inside the game, with the steps to put it in.
 
 ## Bottom of the page
 

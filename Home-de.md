@@ -12,13 +12,13 @@ Sie ändert nie etwas an deinem Spiel. Sie liest nur deinen Spielstand.
 
 ## Zwei Wege, sie zu nutzen
 
-| | **Toybox-App (Windows)** | **Website** |
+| | **Toybox-App (Windows und Linux)** | **Website** |
 |---|---|---|
 | Wo | [Download unter Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest) | [woth2toybox.com](https://woth2toybox.com) |
 | Liest deinen Spielstand | Von selbst, jedes Mal wenn das Spiel speichert | Nur wenn du ihn importierst |
 | Geht für PlayStation und Xbox | Ja (ohne Spielstand) | Ja |
 | Handys und Tablets | Nein | Ja |
-| Updates | Aktualisiert sich selbst | Immer die neueste Version |
+| Updates | Windows: aktualisiert sich selbst. Linux: sagt dir Bescheid, dann lädst du sie herunter | Immer die neueste Version |
 
 ## Seiten
 

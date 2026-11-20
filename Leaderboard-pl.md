@@ -4,7 +4,7 @@
 
 Zmierz swoje polowania z innymi myśliwymi z Toyboxa: punkty wyzwań, najwięcej pozyskań, najdalsze strzały, najcięższe i najlepsze trofea każdego gatunku i nie tylko. Dołączenie zależy od ciebie.
 
-Rankingi są liczone z dziennika polowań w twoim zapisie, więc potrzebują aplikacji Toybox na komputerze, na którym grasz.
+Rankingi są liczone z dziennika polowań w twoim zapisie, więc potrzebują aplikacji Toybox albo moda Toybox Stats na komputerze, na którym grasz. Z modem możesz dołączyć prosto w grze, bez aplikacji.
 
 ## Dołączanie
 
@@ -24,7 +24,9 @@ Każde konto Steam ma jedno miejsce. Jeśli zajmuje je już inny z twoich myśli
 
 Na górze: **W RANKINGACH JAKO** twoja nazwa, twoja ranga i tytuł oraz twoje miejsce w punktach wyzwań w tym sezonie (*#3 z 11 · 70 pkt sezonu*).
 
-Grupy: **REKORDY, POLOWANIE, GATUNKI, BRONIE, WYZWANIA, TROFEA**. Większość rankingów ma **OGÓŁEM** i **TEN SEZON**.
+Grupy: **REKORDY, POLOWANIE, GATUNKI, BRONIE, WYZWANIA, TROFEA**. Większość rankingów ma **OGÓŁEM** i **TEN SEZON**, a każdy ranking ma stronę **VANILLA** i stronę **Z MODAMI** (zobacz [Vanilla i Z modami](#vanilla-i-z-modami)). Rankingi otwierają się po twojej stronie.
+
+Zielona kropka przy nazwie znaczy, że ten myśliwy jest teraz w grze. Kliknij nazwę, żeby zobaczyć kartę tego myśliwego.
 
 Każdy ranking pokazuje twój wynik i miejsce (*Ty #2 z 18*) oraz kto jest pierwszy. Kliknij ranking, żeby zobaczyć go w całości: pierwsza trójka na podium, potem wszyscy pozostali do 100. miejsca, a ty na złoto. Przy remisie wyżej jest ten, kto osiągnął wynik wcześniej.
 
@@ -32,9 +34,9 @@ Każdy ranking pokazuje twój wynik i miejsce (*Ty #2 z 18*) oraz kto jest pierw
 
 **REKORDY**
 - **Najdalszy strzał:** twój najdalszy strzał przy pozyskaniu.
-- **Najdłuższe tropienie:** dystans tropienia z ekranu pozyskania w grze, czyli jak daleko zwierzę poszło po trafieniu.
+- **Najdłuższa seria jednym strzałem:** najwięcej pozyskań z rzędu, każde położone jednym strzałem. Traf zwierzę i je zgub, a seria się urywa. Wymaga moda Toybox Stats działającego w grze.
 - **Doskonałe polowania (S++):** pozyskania z oceną polowania S++.
-- **Przejechany dystans:** suma liczona przez samą grę. Tylko ogółem.
+- **Punkty sezonu:** punkty za wyzwania ukończone w tym sezonie.
 
 **POLOWANIE**
 - **Pozyskania:** wszystkie.
@@ -44,6 +46,7 @@ Każdy ranking pokazuje twój wynik i miejsce (*Ty #2 z 18*) oraz kto jest pierw
 
 **GATUNKI** (wybierz dowolne zwierzę)
 - **Najlepsze trofeum**, **Najcięższe**, **Najdalszy strzał** dla tego zwierzęcia.
+- Mulak ma dwa rankingi Najlepsze trofeum, **Typowe** i **Niestandardowe**, bo poroża niestandardowe dają dużo więcej punktów.
 
 **BRONIE** (Karabin, Łuk, Kusza, Strzelba, a potem *Każdy karabin* albo jedna konkretna broń)
 - **Pozyskania** i **Najdalszy strzał** tą bronią.
@@ -51,15 +54,18 @@ Każdy ranking pokazuje twój wynik i miejsce (*Ty #2 z 18*) oraz kto jest pierw
 **WYZWANIA**
 - **Punkty wyzwań** (ogółem) albo **Punkty sezonu** (ten sezon).
 - **Ten tydzień:** punkty od poniedziałku 00:00 UTC.
+- **Wyzwania elitarne** i **Wyzwania superelitarne:** ile ich ukończono.
 
 **TROFEA**
 - Trofea sezonu, według liczby złotych, potem srebrnych, potem brązowych.
 
 ## Sezony
 
-- Nowy sezon zaczyna się **1. dnia każdego miesiąca** o 00:00 UTC. Sezon 1 był w październiku 2026.
+- Nowy sezon zaczyna się **1. dnia każdego miesiąca** o 00:00 UTC. Sezon 1 trwał od 20 października do 1 listopada 2026.
 - Rankingi **TEN SEZON** zaczynają się od nowa co sezon. **OGÓŁEM** nigdy.
-- Gdy sezon się kończy, pierwsza setka każdego rankingu zostaje zachowana, a **1., 2. i 3. miejsce w każdym rankingu wygrywa trofeum sezonu**. Widać je w zakładce **GABLOTA TROFEÓW** (Wyzwania › Nagrody) i w rankingu TROFEA.
+- Gdy sezon się kończy, pierwsza setka każdego rankingu zostaje zachowana, a **1., 2. i 3. miejsce w każdym rankingu wygrywa trofeum sezonu**, po stronie Vanilla i po stronie Z modami. Widać je w zakładce **GABLOTA TROFEÓW** (Wyzwania › Nagrody) i w rankingu TROFEA.
+- Trofea są przyznawane 3 dni po końcu sezonu, więc twoje ostatnie polowania jeszcze się liczą, jeśli dotrą późno. Wygrać je mogą tylko myśliwi, którzy byli w rankingach przed końcem sezonu.
+- Punkty sezonu nie obejmują wzrostu z serii ani premii za serie. Punkty wyzwań ogółem obejmują.
 - Starsze sezony są widoczne jako przyciski, żeby można było do nich wrócić.
 
 ## Co jest wysyłane
@@ -68,8 +74,18 @@ Tylko po dołączeniu. Za każdym razem, gdy Toybox czyta twój zapis, wysyła:
 - twoją nazwę w rankingu i imię twojego myśliwego
 - twój dziennik polowań: przy każdym pozyskaniu gatunek, płeć, broń, amunicję, dystans strzału, wagę, dystans tropienia, kondycję, czas w grze, pogodę, czy cię zauważyło, psa, ocenę polowania, gwiazdki, mapę, umaszczenie, punktację trofeum i to, czy jest wypchane
 - twój przejechany dystans, twój tytuł i wersję Toyboxa
+- jakie inne mody, łatki gry albo zmiany w zapisie znaleziono, na potrzeby stron Vanilla i Z modami
 
 Ranking wylicza z tego każdą liczbę. Nic innego z twojego zapisu nie jest wysyłane.
+
+## Vanilla i Z modami
+
+Są dwa zestawy rankingów: **VANILLA** dla zwykłych gier i **Z MODAMI** dla zmodowanych.
+
+- Co przenosi cię do Z modami: inne mody w grze, zmienione pliki gry, łatki gry, trainery i edytowane zapisy. Tak samo dziennik polowań, który nie może być prawdziwy: zwierzę na mapie, na której nie żyje, amunicja w broni innego kalibru albo strzał z ponad 1150 m.
+- Mod Toybox Stats tego nie robi. ReShade i narzędzia do generowania klatek albo skalowania obrazu (OptiScaler, DLSS Enabler, FSR 3 frame gen) też nie.
+- Gdy raz trafisz do Z modami, zostajesz tam, nawet jeśli później usuniesz mody.
+- Trofea sezonu i trofea świątecznych wydarzeń są przyznawane po każdej stronie.
 
 ## Odejście
 

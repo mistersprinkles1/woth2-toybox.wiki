@@ -2,7 +2,7 @@
 
 # Spielstände
 
-Die Seite SPIELSTÄNDE hebt Kopien deines Spielstands von Way of the Hunter 2 auf, lässt dich zwischen Spielständen wechseln und einen neuen anfangen. Es gibt sie nur in der Windows-App, und nur wenn die Toybox einen Spielstand nutzt.
+Die Seite SPIELSTÄNDE hebt Kopien deines Spielstands von Way of the Hunter 2 auf, lässt dich zwischen Spielständen wechseln und einen neuen anfangen. Es gibt sie nur in der App, nicht auf der Website, und nur wenn die Toybox einen Spielstand nutzt.
 
 > **Schließ erst das Spiel**, bevor du LADEN, SPIELSTAND IMPORTIEREN oder NEU ANFANGEN nutzt. Die Toybox macht das nicht, solange das Spiel läuft.
 >
@@ -30,13 +30,15 @@ Der Spielstand, den das Spiel laden wird: dein Rang, dein Geld und wann zuletzt 
 
 Lass die Steam Cloud für Way of the Hunter 2 die ganze Zeit aus.
 
+Diese Schritte stehen auch in der App, unter **▸ SO BEHÄLTST DU ZWEI SPIELSTÄNDE** auf der Seite Spielstände.
+
 ## DEINE GESICHERTEN KOPIEN
 
 Oben: **SPIELSTAND IMPORTIEREN…**, **AUSWÄHLEN** und **AUFRÄUMEN…**
 
 Die Liste hat drei Teile:
 - **DEINE SPIELSTÄNDE:** Kopien, die du benannt, umbenannt oder importiert hast.
-- **▸ AUTOMATISCHE BACKUPS:** Kopien, die die Toybox selbst gemacht hat, z. B. bevor ein anderer Spielstand geladen wurde. Nach Tag gruppiert.
+- **▸ AUTOMATISCHE BACKUPS (N):** Kopien, die die Toybox selbst gemacht hat, z. B. bevor ein anderer Spielstand geladen wurde. Klick darauf, um die Liste zu öffnen. Nach Tag gruppiert. Die neuesten 10 siehst du gleich, **N ÄLTERE ANZEIGEN** zeigt den Rest.
 - **FÜR IMMER BEHALTEN:** der Original-Spielstand, falls es einen gibt. Er lässt sich nicht löschen.
 
 Jede Kopie zeigt ihren Namen (oder warum sie gemacht wurde), die Zeit, Rang und Geld und Abzeichen:
@@ -46,7 +48,7 @@ Jede Kopie zeigt ihren Namen (oder warum sie gemacht wurde), die Zeit, Rang und 
 
 | Button | Was er macht |
 |---|---|
-| **LADEN** | Legt diese Kopie ins Spiel. Was gerade im Spiel ist, wird vorher als Kopie gesichert, du kannst also immer zurück. Dann starte das Spiel und lade deinen Spielstand. |
+| **LADEN** | Legt diese Kopie ins Spiel. Was gerade im Spiel ist, wird vorher als Kopie gesichert, du kannst also immer zurück. Dann starte das Spiel und lade deinen Spielstand. Bei der Kopie, die schon im Spiel ist, steht auf dem Button **IM SPIEL**, und er lässt sich nicht drücken. Genauso bei einer älteren Kopie, die gleich ist wie der Spielstand im Spiel. |
 | **LÖSCHEN** | Löscht die Kopie für immer (es fragt vorher). |
 | **⋯ › Eine Kopie exportieren …** | Speichert die Kopie, wo du willst. |
 | **⋯ › Umbenennen …** | Gibt ihr einen neuen Namen. Ihre Notizen gehen mit. |

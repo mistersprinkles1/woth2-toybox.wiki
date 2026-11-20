@@ -18,6 +18,8 @@
 | **Spoilers** | Desfocar · Sempre mostrar | As páginas da enciclopédia sobre como o jogo funciona por dentro ficam desfocadas até você clicar nelas. |
 | **Visão do mapa** | A última visão que usei · 3D · 2D | 2D ou 3D quando o app abre. |
 
+No site, a linha **Arquivo de save** tem **IMPORTAR MEU SAVE…** no lugar (depois **IMPORTAR SAVE MAIS NOVO…** e **ESQUECER MEU SAVE**). Veja [Site e consoles](Site-e-Consoles#importar-seu-save-quem-joga-no-pc).
+
 As camadas do mapa (CAMADAS, à esquerda) ficam do jeito que você deixou.
 
 ## Seus dados
@@ -47,6 +49,7 @@ Guarde seus marcadores e anotações de rebanho na nuvem e tenha tudo em todo ce
 - Suas anotações ficam trancadas com o código, então ninguém mais consegue ler. Sem o código a cópia na nuvem não abre, nem para nós.
 - Se dois aparelhos mudaram coisas ao mesmo tempo, as duas mudanças ficam.
 - Celular novo, ou o navegador foi limpo? Digite o código de novo e suas anotações voltam.
+- **USAR UM CÓDIGO…** passa este aparelho para o código do seu outro celular ou PC.
 - **DESLIGAR AQUI** desliga só neste aparelho. Suas anotações ficam aqui, e a cópia na nuvem continua para os seus outros aparelhos.
 
 A linha embaixo do cartão diz o que está acontecendo: *Salvando…*, *Salvo na nuvem*, *Sem internet - vou tentar de novo* e assim por diante.
@@ -60,6 +63,13 @@ Seus abates e seu save ajudam a melhorar a pontuação dos troféus para todo mu
 - Uma vez por dia, uma cópia do seu save sem o nome do seu caçador.
 
 Nenhum nome, conta ou Steam ID é enviado. Isso não tem nada a ver com o [Ranking](Ranking).
+
+## Atualizações
+
+Mostra qual versão você tem.
+
+- **PROCURAR ATUALIZAÇÃO** procura uma versão nova na hora. Não tem no site, que é sempre a versão mais nova.
+- **NOVIDADES** mostra o que mudou, versão por versão (igual na barra de cima).
 
 ## Enviar feedback
 
@@ -81,6 +91,8 @@ Ele vai para a [página de Issues](https://github.com/mistersprinkles1/woth2-toy
 **WIKI: COMO TUDO FUNCIONA** abre esta wiki.
 
 **ENTRE NO DISCORD** abre o Discord do Toybox no seu navegador.
+
+**MOD DO JOGO: BAIXAR** abre o download do Toybox Stats, o mod que coloca seu caderno de caça dentro do jogo, com os passos para instalar.
 
 ## Fim da página
 

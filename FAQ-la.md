@@ -29,11 +29,20 @@ Cuando vendes cornamentas o cuernos, el juego solo guarda las estrellas, no la p
 ### La ficha de la manada dice que un punto está "todavía no encontrado".
 No encontraste ese punto en el juego. Para verlo en el mapa, enciende **CAPAS › Puntos de necesidad que no encontré**. Sale con un ícono más oscuro.
 
+### Algunos puntos de necesidad de una manada no salen en el mapa.
+- **CAPAS › Puntos de necesidad que no encontré** está apagado, así que los puntos que no encontraste en el juego quedan ocultos.
+- **Puntos que usan seguido** o **Puntos que usan rara vez** está apagado.
+- **Puntos de alimentación**, **Puntos de hidratación** o **Puntos de descanso** está apagado.
+- **Puntos en uso a las** está puesto en una hora. Vuelve a ponerlo en *a cualquier hora*.
+
 ### Faltan manadas en el mapa.
 - **CAPAS › Manadas sin descubrir** está apagado, así que las manadas que no encontraste están ocultas.
 - Hay un filtro de especies puesto. Presiona **TODAS LAS ESPECIES**.
 - Está encendido **Solo manadas que edité (notas, color o marcas)** o **Solo manadas sin notas escritas**.
 - Hay una región elegida. Vuelve a ponerla en **Todas las regiones**.
+
+### Falta un puesto de caza en el mapa.
+Los puestos que todavía no construiste no salen como puestos. En su lugar ves la tarea en ese lugar, como en el juego. Revisa que **CAPAS › Hábitat, puentes y limpiezas pendientes** esté encendido. Cuando el puesto ya está construido en tu partida, o presionas **MARCAR COMO HECHO** en la tarea, sale como puesto.
 
 ### Fui a un punto de necesidad y no hay nada.
 El punto es real. El juego pone sus señales (echaderos, lugares de comida y de agua) en todos los puntos, pero cada manada usa un solo punto de cada tipo, elegido al azar para tu partida. Los otros solo reciben animales después de mucha caza ahí, o nunca. Abre tu partida y la ficha de la manada te dice cuáles usa tu manada: **la manada va aquí**. Haz clic en un punto para ver dónde están sus señales con puntitos. El ícono del punto queda en medio de ellos, que puede ser suelo vacío, así que camina hasta uno de los puntitos. El punto aparece en tu mapa del juego cuando estás a unos 5 m de una señal. En Rival tienes que estar casi parado encima.
@@ -55,6 +64,9 @@ No. El Toybox es una herramienta no oficial hecha por fans, no está hecha por T
 
 ### ¿Cuesta algo?
 No. Es gratis. Si quieres apoyar el proyecto, me puedes [invitar un café](https://buymeacoffee.com/thebaadgoaty).
+
+### ¿Hay versión para Linux o Steam Deck?
+Sí. La app tiene una descarga para Linux en la [página de Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest). Te avisa cuando sale una versión nueva. El sitio web funciona en cualquier cosa con navegador.
 
 ### ¿Cómo reporto un error?
 **COMENTARIOS** en la barra de arriba, o **Ajustes › Enviar comentarios**. Di qué pasó, en qué hiciste clic y qué esperabas. Aparece en la [página de Issues](https://github.com/mistersprinkles1/woth2-toybox/issues).

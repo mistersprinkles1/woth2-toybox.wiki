@@ -4,7 +4,7 @@
 
 Put your hunting up against other Toybox hunters: challenge points, most harvests, longest shots, heaviest and best trophies of every species, and more. Joining is up to you.
 
-The leaderboards are worked out from the hunting log in your save, so they need the Toybox app on the PC where you play.
+The leaderboards are worked out from the hunting log in your save, so they need the Toybox app or the Toybox Stats mod on the PC where you play. With the mod you can join right in the game, without the app.
 
 ## Joining
 
@@ -24,7 +24,9 @@ Each Steam account has one spot. If another of your hunters already has it, the 
 
 At the top: **ON THE BOARDS AS** your name, your rank and title, and your place on this season's challenge points (*#3 of 11 · 70 season points*).
 
-Groups: **RECORDS, HUNTING, SPECIES, WEAPONS, CHALLENGES, TROPHIES**. Most boards have **ALL TIME** and **THIS SEASON**.
+Groups: **RECORDS, HUNTING, SPECIES, WEAPONS, CHALLENGES, TROPHIES**. Most boards have **ALL TIME** and **THIS SEASON**, and every board has a **VANILLA** and a **MODDED** side (see [Vanilla and Modded](#vanilla-and-modded)). The boards open on your own side.
+
+A green dot beside a name means that hunter is in the game right now. Click a name for that hunter's card.
 
 Each board shows your value and place (*You #2 of 18*) and who's first. Click a board to see it in full: the top 3 on a podium, then everyone else down to 100, with you in gold. Ties go to whoever got there first.
 
@@ -32,9 +34,9 @@ Each board shows your value and place (*You #2 of 18*) and who's first. Click a 
 
 **RECORDS**
 - **Longest shot:** your longest harvest shot.
-- **Longest track:** the game's tracking distance from the harvest screen, how far the animal went after it was hit.
+- **Longest one-shot streak:** the most harvests in a row, each dropped with one shot. Hit an animal and lose it, and the streak is broken. It needs the Toybox Stats mod running in the game.
 - **Perfect hunts (S++):** harvests with an S++ hunt rating.
-- **Distance driven:** the game's own total. All time only.
+- **Season points:** the points of the challenges you finished this season.
 
 **HUNTING**
 - **Harvests:** all of them.
@@ -44,6 +46,7 @@ Each board shows your value and place (*You #2 of 18*) and who's first. Click a 
 
 **SPECIES** (pick any animal)
 - **Best trophy**, **Heaviest**, **Longest shot** for that animal.
+- Rocky Mountain mule deer has two Best trophy boards, **Typical** and **Non-typical**, because non-typical racks score far higher.
 
 **WEAPONS** (Rifle, Bow, Crossbow, Shotgun, then *every rifle* or one exact weapon)
 - **Harvests** and **Longest shot** with it.
@@ -51,15 +54,18 @@ Each board shows your value and place (*You #2 of 18*) and who's first. Click a 
 **CHALLENGES**
 - **Challenge points** (all time) or **Season points** (this season).
 - **This week:** points since Monday 00:00 UTC.
+- **Elite challenges** and **Super elite challenges:** how many you have finished.
 
 **TROPHIES**
 - Season trophies, ranked by golds, then silvers, then bronzes.
 
 ## Seasons
 
-- A new season starts on the **1st of every month** at 00:00 UTC. Season 1 was October 2026.
+- A new season starts on the **1st of every month** at 00:00 UTC. Season 1 ran from October 20 to November 1, 2026.
 - **THIS SEASON** boards start over each season. **ALL TIME** never does.
-- When a season ends, the top 100 of every board are kept, and **1st, 2nd and 3rd on every board win a season trophy**. They show in your **TROPHY CASE** (Challenges > Rewards) and on the TROPHIES board.
+- When a season ends, the top 100 of every board are kept, and **1st, 2nd and 3rd on every board win a season trophy**, on the Vanilla side and on the Modded side. They show in your **TROPHY CASE** (Challenges > Rewards) and on the TROPHIES board.
+- The trophies are decided 3 days after the season ends, so your last hunts still count if they come in late. Only hunters who were on the boards before the season ended can win them.
+- Season points don't include streak growth or streak bonuses. All-time challenge points do.
 - Older seasons show as chips so you can look back.
 
 ## What gets sent
@@ -68,8 +74,18 @@ Only after you join. Each time the Toybox reads your save, it sends:
 - your board name and your hunter's name
 - your hunting log: for each harvest the species, sex, weapon, ammo, shot distance, weight, tracking distance, fitness, game time, weather, seen or not, dog, hunt rating, stars, map, coat, trophy score and whether it's mounted
 - your distance driven, your title and the Toybox version
+- which other mods, game patches or save edits were found, for the Vanilla and Modded sides
 
 The board works out every number from that. Nothing else from your save is sent.
+
+## Vanilla and Modded
+
+There are two sets of boards: **VANILLA** for normal games and **MODDED** for modded ones.
+
+- What puts you on Modded: other mods in the game, changed game files, game patches, trainers and edited saves. A hunting log that can't be real does it too: an animal on a map it doesn't live on, a load in a gun of another caliber, or a shot from more than 1,150 m.
+- The Toybox Stats mod doesn't. ReShade and frame generation or upscaling tools (OptiScaler, DLSS Enabler, FSR 3 frame gen) don't either.
+- Once you are on Modded you stay there, even if you take the mods out later.
+- Season trophies and holiday event trophies are given on each side.
 
 ## Leaving
 
