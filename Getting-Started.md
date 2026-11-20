@@ -25,7 +25,7 @@ It runs with Windows 11 Smart App Control turned on. The only programs in the zi
 
 ## First start
 
-**1. The notice.** A big notice says the Toybox is an unofficial fan-made tool. Press **I UNDERSTAND**. It shows every start until you tick **Don't show this again**. You can bring it back with **Settings > SHOW THE NOTICE AGAIN**. **JOIN THE DISCORD** on the notice opens the Toybox Discord in your browser. The notice stays up.
+**1. The notice.** A big notice says the Toybox is an unofficial fan-made tool. Press **I understand**. It shows every start until you tick **Don't show this again**. You can bring it back with **Settings > Show the notice again**. **JOIN THE DISCORD** on the notice opens the Toybox Discord in your browser. The notice stays up.
 
 ![Start notice](images/notice.png)
 
@@ -38,11 +38,11 @@ It runs with Windows 11 Smart App Control turned on. The only programs in the zi
 If more than one Steam account plays on the PC, it uses the save of the account logged in to Steam right now.
 
 If it can't find a save you get **No save file found** with three buttons:
-- **SELECT MY SAVE FILE…** pick a save from somewhere else (.nrgs or .bak).
-- **I PLAY ON CONSOLE** use it without a save: the full map, every herd and need zone, your notes and the encyclopedia.
-- **TRY AGAIN** look again.
+- **Select my save file…** pick a save from somewhere else (.nrgs or .bak).
+- **I play on console** use it without a save: the full map, every herd and need zone, your notes and the encyclopedia.
+- **Try again** look again.
 
-**3. Finding the game.** The Toybox reads the maps and the encyclopedia from the game's own files, so it looks for the game in your Steam libraries. If it can't find them you get **Where is the game?** Press **FIND THE GAME FOLDER** and pick the folder named "Way of the Hunter 2". To see where that is: in Steam, right-click the game > Manage > Browse local files.
+**3. Finding the game.** The Toybox reads the maps and the encyclopedia from the game's own files, so it looks for the game in your Steam libraries. If it can't find them you get **Where is the game?** Press **Find the game folder** and pick the folder named "Way of the Hunter 2". To see where that is: in Steam, right-click the game > Manage > Browse local files.
 
 **4. First time on each map.** The first time you open a map it says *First time on New Laurentia: reading the game files* with a loading bar. That only happens once. After a game update it may happen again.
 
@@ -54,19 +54,19 @@ The top bar is on every page:
 
 | Button | What it does |
 |---|---|
-| **MAP** | The hunting map. See [Map](Map). |
-| **STATS** | Your hunting log in numbers and charts. See [Stats](Stats). |
-| **ENCYCLOPEDIA** | The game's codex plus how trophies, herds and more work. See [Encyclopedia](Encyclopedia). |
-| **SAVES** | Backups and save copies. See [Saves](Saves). |
-| **CHALLENGES** | Daily and weekly challenges and your rewards. See [Challenges](Challenges). |
-| **LEADERBOARD** | Compare your hunting with other Toybox hunters. See [Leaderboard](Leaderboard). |
-| **SETTINGS** | Every option. See [Settings](Settings). |
-| **REFRESH** | Reads the save again (F5). Safe while the game runs. |
-| **WHAT'S NEW · v1.3.1** | What changed, version by version. The number is the version you have. |
-| **IN-GAME MOD** | Toybox Stats, the mod that puts your hunting ledger inside the game: download it and see how to put it in, for Windows and for Steam Deck / Linux. |
-| **WIKI** | Opens this wiki. |
-| **DISCORD** | Opens the Toybox Discord in your browser. |
-| **FEEDBACK** | Send a bug report, correction, request or opinion. |
+| **Map** | The hunting map. See [Map](Map). |
+| **Stats** | Your hunting log in numbers and charts. See [Stats](Stats). |
+| **Encyclopedia** | The game's codex plus how trophies, herds and more work. See [Encyclopedia](Encyclopedia). |
+| **Saves** | Backups and save copies. See [Saves](Saves). |
+| **Challenges** | Daily and weekly challenges and your rewards. See [Challenges](Challenges). |
+| **Leaderboard** | Compare your hunting with other Toybox hunters. See [Leaderboard](Leaderboard). |
+| **Settings** | Every option. See [Settings](Settings). |
+| **Refresh** | Reads the save again (F5). Safe while the game runs. |
+| **What's new · v1.3.1** | What changed, version by version. The number is the version you have. |
+| **In-game mod** | Toybox Stats, the mod that puts your hunting ledger inside the game: download it and see how to put it in, for Windows and for Steam Deck / Linux. |
+| **Wiki** | Opens this wiki. |
+| **Discord** | Opens the Toybox Discord in your browser. |
+| **Feedback** | Send a bug report, correction, request or opinion. |
 | **?** | Keys and mouse (F1). |
 | **☕** (small cup, far right) | Support the Toybox. It doesn't unlock or buy anything. |
 
@@ -86,11 +86,11 @@ When a new version is out, a card says **New version: X**:
 
 On Linux the card has **DOWNLOAD** instead: get the new file and unpack it over the old one. Your notes, settings and saves stay.
 
-Don't want to wait for the next start? **Settings > Updates > CHECK FOR UPDATES** looks right away.
+Don't want to wait for the next start? **Settings > Updates > Check for updates** looks right away.
 
 After the update a message says *Updated to X.* If something went wrong it says why, and you can download the new zip from [Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest) yourself.
 
-Press **WHAT'S NEW** in the top bar to see what changed.
+Press **What's new** in the top bar to see what changed.
 
 ## Where things are kept
 

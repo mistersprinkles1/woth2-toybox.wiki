@@ -15,7 +15,7 @@ Qué hay en cada sitio:
 
 ## Mapas
 
-**LAURENCIA**, **KILIMAYA** y **SEDE**, arriba del panel lateral, cambian de mapa (o las teclas **1**, **2**, **3**). El Toybox se abre en el último mapa que usaste. Puedes cambiarlo en **Configuración › Abrir en**.
+**Laurencia**, **Kilimaya** y **Sede**, arriba del panel lateral, cambian de mapa (o las teclas **1**, **2**, **3**). El Toybox se abre en el último mapa que usaste. Puedes cambiarlo en **Configuración › Abrir en**.
 
 Cada mapa tiene sus propias notas, chinchetas y año del juego.
 
@@ -26,11 +26,11 @@ Cada mapa tiene sus propias notas, chinchetas y año del juego.
 | **2D** | El mapa plano, con el norte arriba, en los colores del propio mapa del juego. |
 | **3D** | El terreno con colinas y valles. Arrastra con el botón derecho para girar e inclinar. |
 | **◀ / ▶** | Oculta o muestra el panel lateral (tecla **[**). |
-| **AJUSTAR** | Vuelve a mostrar el mapa entero, con el norte arriba (**F**). |
-| **YO** | Vuela a donde está tu cazador en la partida (**M**). |
-| **REGLA** | Mide distancias (**R**). Mira [Regla](#regla). |
+| **Ajustar** | Vuelve a mostrar el mapa entero, con el norte arriba (**F**). |
+| **Yo** | Vuela a donde está tu cazador en la partida (**M**). |
+| **Regla** | Mide distancias (**R**). Mira [Regla](#regla). |
 | **AÑO · DÍA** | El año y el día del juego en este mapa. Haz clic para abrir la página Notas. Un año del juego son 3 días. |
-| **+1 DÍA / +1 AÑO** | Solo cuando el mapa aún no tiene reloj en la partida, o sin partida. Avanza el año a mano para que los miembros de tus manadas cumplan años. |
+| **+1 Día / +1 Año** | Solo cuando el mapa aún no tiene reloj en la partida, o sin partida. Avanza el año a mano para que los miembros de tus manadas cumplan años. |
 
 **Tab** cambia entre 2D y 3D. **Configuración › Vista del mapa** elige con cuál arranca el Toybox.
 
@@ -55,8 +55,8 @@ La brújula gira con la vista 3D. Debajo, **MIRANDO AL N 000°** da la direcció
 
 ![Ayuda de la búsqueda](images/search-help.png)
 
-- **TODAS LAS ESPECIES** y una fila por cada animal de este mapa. Los números son **manadas**, no animales.
-- Haz clic en una especie para ver solo sus manadas. Haz clic en más especies para añadirlas. Vuelve a hacer clic en una para quitarla. **TODAS LAS ESPECIES** vuelve a mostrarlo todo.
+- **Todas las especies** y una fila por cada animal de este mapa. Los números son **manadas**, no animales.
+- Haz clic en una especie para ver solo sus manadas. Haz clic en más especies para añadirlas. Vuelve a hacer clic en una para quitarla. **Todas las especies** vuelve a mostrarlo todo.
 - **Todas las regiones** (no en la Sede) muestra solo las manadas que viven en una región.
 - **Buscar especies y tus notas…** encuentra especies por su nombre y además busca en todo lo que has escrito. Lo que coincide en tus notas sale en **EN TUS NOTAS** y puedes hacer clic en ello.
 
@@ -120,7 +120,7 @@ Cada interruptor se recuerda.
 | Solo manadas que he editado (notas, color o marcas) | Solo las manadas que tienen algo tuyo: un color, una etiqueta, notas, un comentario, un miembro o una marca de zona. |
 | Solo manadas sin notas escritas | Oculta las manadas en las que ya has escrito notas, comentarios o etiquetas. Viene bien para ver lo que aún no has explorado. |
 
-**IR A MI SIGUIENTE MARCADOR DEL JUEGO (N)** vuela a tus marcadores del juego uno por uno y dice a qué distancia está cada uno.
+**Ir a mi siguiente marcador del juego (n)** vuela a tus marcadores del juego uno por uno y dice a qué distancia está cada uno.
 
 ## Manadas en el mapa
 
@@ -181,7 +181,7 @@ Clic derecho en terreno vacío: **Añadir una chincheta del Toybox aquí**. En u
 
 ![Regla](images/ruler.png)
 
-1. Pulsa **REGLA** o **R**.
+1. Pulsa **Regla** o **R**.
 2. Haz clic en puntos del mapa. Tantos como quieras. El primero pone INICIO. Cada punto muestra la distancia hasta ahí.
 3. La lectura dice, por ejemplo: *1835 m por el suelo · 1513 m en línea recta · -34 m de altura*.
    - **por el suelo:** siguiendo las colinas, de punto a punto.

@@ -42,6 +42,6 @@ Il ne modifie jamais ton jeu. Il lit seulement ta sauvegarde.
 
 ## Tu as trouvé un bug ou tu veux un ajout ?
 
-Clique sur **AVIS** dans la barre du haut (ou **Paramètres › Donner mon avis**). Ça arrive sur la [page Issues](https://github.com/mistersprinkles1/woth2-toybox/issues).
+Clique sur **Avis** dans la barre du haut (ou **Paramètres › Donner mon avis**). Ça arrive sur la [page Issues](https://github.com/mistersprinkles1/woth2-toybox/issues).
 
-Pour parler chasse, poser des questions ou proposer des idées : le [Discord de Toybox](https://discord.gg/vCsrD4AVef) (bouton **DISCORD** dans la barre du haut, ou **Paramètres > Aide > REJOINDRE LE DISCORD**).
+Pour parler chasse, poser des questions ou proposer des idées : le [Discord de Toybox](https://discord.gg/vCsrD4AVef) (bouton **Discord** dans la barre du haut, ou **Paramètres > Aide > Rejoindre le discord**).

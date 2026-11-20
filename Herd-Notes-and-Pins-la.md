@@ -17,17 +17,17 @@ Haz clic dos veces en una manada, o clic derecho, y su ficha se abre a la derech
 - **encontrados:** cuántos de ellos encontraste en el juego.
 - **de distancia:** qué tan lejos está de tu cazador.
 - **región:** en qué región vive.
-- En el sitio web también está **COMPARTIR**: copia un enlace que abre el Toybox justo en esta manada.
+- En el sitio web también está **Compartir**: copia un enlace que abre el Toybox justo en esta manada.
 
 ### Tus notas
 
 **Colores.** Toca uno de los 16 colores y el ícono de la manada en el mapa se pone de ese color. **✕** quita el color. En **TUS COLORES**, el **+** crea tu propio color con una rueda de colores o un #código. Puedes tener 16 propios. Clic derecho en uno (o en su ✕) para quitarlo. Las manadas y los pines que ya lo usan lo conservan.
 
-**Cuadro de notas.** *Notas de esta manada: dónde se echan, cuándo toman agua, el grandote…* Se guarda mientras escribes. **GUARDAR NOTAS** también guarda cualquier comentario o nota de un miembro que escribiste pero todavía no agregaste.
+**Cuadro de notas.** *Notas de esta manada: dónde se echan, cuándo toman agua, el grandote…* Se guarda mientras escribes. **Guardar notas** también guarda cualquier comentario o nota de un miembro que escribiste pero todavía no agregaste.
 
 **Etiquetas.** Toca para encender o apagar: **Trofeo, Raro, No típico, Grandote, Ver, Cazar pronto, Dejar en paz, Agotado**. Las etiquetas salen en tu lista de notas y la búsqueda las encuentra.
 
-**Comentarios con fecha.** Escribe en *Agregar un comentario con fecha…* y presiona **AGREGAR** (o Enter). Cada comentario lleva el año, el día y la hora del juego, como *Año 17 · Día 2 · 08:43*. Se ven los 3 más nuevos. *▸ N comentarios anteriores* muestra el resto. **✎** edita uno, **✕** lo borra.
+**Comentarios con fecha.** Escribe en *Agregar un comentario con fecha…* y presiona **Agregar** (o Enter). Cada comentario lleva el año, el día y la hora del juego, como *Año 17 · Día 2 · 08:43*. Se ven los 3 más nuevos. *▸ N comentarios anteriores* muestra el resto. **✎** edita uno, **✕** lo borra.
 
 ### Miembros de la manada
 
@@ -39,20 +39,20 @@ Lleva la cuenta de los animales que viste en esta manada.
   - **Rojo:** está en su último año.
   - **Dorado:** pelaje raro o 4 estrellas o más.
 - Toca las 5 estrellas de al lado para darle estrellas. Toca la misma estrella otra vez para dejarlo en 0. Las hembras de las especies cuyas hembras nunca tienen estrellas de trofeo (ciervo de cola blanca, ciervo mulo, alce, wapití, bisonte, kudú, berrendo, impala) no tienen estrellas.
-- Debajo de cada miembro: un cuadro de nota con **AGREGAR**, y **RECORDAR**. RECORDAR te avisa cuando llega a su último año (mira [Página Presas](#página-presas)). Primero necesita una edad.
+- Debajo de cada miembro: un cuadro de nota con **Agregar**, y **Recordar**. RECORDAR te avisa cuando llega a su último año (mira [Página Presas](#página-presas)). Primero necesita una edad.
 - Cuando una manada tiene 4 miembros o más, te sale un cuadro de búsqueda: *Buscar en esta manada: estado físico, edad, una palabra…* Un número encuentra el estado físico con 2 de diferencia.
 
 Toca un miembro para abrir su editor:
 - **Sexo**, **Edad** (con − y +), **Estado físico** (de 0 a 100, como lo muestra el Sentido del cazador), estrellas de **Trofeo**, **Pelaje** (Normal, Albino, Leucístico, Melánico, Eritrístico, Picazo). Junto a la edad dice cuántos años le quedan al animal, como *años · le quedan 3 (Año 20)*, o *años · su último año*.
 - **Recordarme en su último año**.
 - *Una nota (opcional): cornamenta, si cojea, dónde lo viste…*
-- **GUARDAR** o **CANCELAR**.
+- **Guardar** o **Cancelar**.
 - Sus comentarios y los últimos cambios, como *estado físico 80% → 85%*.
-- **CAZADO**, **MURIÓ** o **AL ARCHIVO** lo pasan al archivo. **BORRAR** lo quita para siempre (primero pregunta).
+- **Cazado**, **Murió** o **Al archivo** lo pasan al archivo. **Borrar** lo quita para siempre (primero pregunta).
 
-**▸ ARCHIVO** guarda los miembros que cazaste, que murieron o que archivaste. Haz clic en uno para leerlo. Su menú **⋯** lo pone **De vuelta en la manada** o lo borra para siempre.
+**▸ Archivo** guarda los miembros que cazaste, que murieron o que archivaste. Haz clic en uno para leerlo. Su menú **⋯** lo pone **De vuelta en la manada** o lo borra para siempre.
 
-**BORRAR TODAS LAS NOTAS DE ESTA MANADA…** borra el color, las notas, los comentarios, los miembros, las estrellas y las marcas de puntos de esta manada. Primero pregunta.
+**Borrar todas las notas de esta manada…** borra el color, las notas, los comentarios, los miembros, las estrellas y las marcas de puntos de esta manada. Primero pregunta.
 
 ### Ahora mismo
 
@@ -95,8 +95,8 @@ Clic derecho en el suelo vacío del mapa › **Agregar un pin del Toybox aquí**
 - **Color**, los mismos que para las manadas.
 - **Notas**: *Lo que sea: qué viste, cuándo, el viento, hacia dónde se fueron…*
 - Qué tan lejos está de ti y cuándo lo pusiste.
-- **MOVER…** y luego haz clic en el lugar nuevo (Esc cancela).
-- **BORRAR** lo quita al instante.
+- **Mover…** y luego haz clic en el lugar nuevo (Esc cancela).
+- **Borrar** lo quita al instante.
 - **Guardar** o **Cancelar**.
 
 Haz clic en un pin del mapa para volver a abrirlo. Los pines solo existen en el Toybox. El juego nunca los ve.
@@ -105,15 +105,15 @@ Haz clic en un pin del mapa para volver a abrirlo. Los pines solo existen en el 
 
 La página NOTAS de la izquierda lista todo lo que escribiste en este mapa.
 
-- **AÑO · DÍA** arriba. **◀ DESHACER** deshace la última vez que tus miembros cumplieron un año más (hasta 5 veces).
-- Cuando no hay reloj del juego (sin partida, o un mapa en el que todavía no jugaste): **✎** pone el año y el día a mano, **DÍA SIGUIENTE ▶** y **AÑO SIGUIENTE ▶** avanzan el tiempo.
+- **AÑO · DÍA** arriba. **◀ Deshacer** deshace la última vez que tus miembros cumplieron un año más (hasta 5 veces).
+- Cuando no hay reloj del juego (sin partida, o un mapa en el que todavía no jugaste): **✎** pone el año y el día a mano, **Día siguiente ▶** y **Año siguiente ▶** avanzan el tiempo.
 - **Busca en tus notas: albino, 4 estrellas, estado físico > 80…** usa la misma búsqueda que la [página Especies](Map-la#qué-entiende-la-búsqueda).
 - Filtros: **Todo, Manadas, Animales, Pines, Recordatorios, ★ 4+, Raro, No típico, Último año, Sin edad / fís.**, y tus otras etiquetas.
 - **Ordenar:** Más cerca, Más estrellas, Mejor estado físico, Más viejos, Último año primero, Más nuevos, A–Z.
 - Haz clic en una manada para volar ahí y abrir su ficha. Haz clic en un animal para abrirlo en su manada. Haz clic en un pin para abrirlo. La **✕** junto a un pin lo borra en el momento.
-- **BORRAR N REGISTROS VIEJOS…** quita los miembros que fueron cazados, murieron o se archivaron hace 3 años o más.
-- **EXPORTAR…** guarda todas tus notas en un archivo. **IMPORTAR…** agrega notas desde un archivo. No se quita nada de lo que tienes.
-- **BORRAR…** borra las notas de este mapa. Elige **NOTAS DE MANADA Y PINES**, **SOLO NOTAS DE MANADA** o **SOLO PINES**. Te pregunta una vez más y no se puede deshacer, así que exporta antes si quieres una copia. Tu partida no se toca.
+- **Borrar N registros viejos…** quita los miembros que fueron cazados, murieron o se archivaron hace 3 años o más.
+- **Exportar…** guarda todas tus notas en un archivo. **Importar…** agrega notas desde un archivo. No se quita nada de lo que tienes.
+- **Borrar…** borra las notas de este mapa. Elige **Notas de manada y pines**, **Solo notas de manada** o **Solo pines**. Te pregunta una vez más y no se puede deshacer, así que exporta antes si quieres una copia. Tu partida no se toca.
 
 Para un respaldo completo que también incluya tus ajustes, usa **Ajustes › Tu información**. Para tener tus notas en más de una computadora o celular, usa el [Guardado en la nube](Settings-la#guardado-en-la-nube).
 
@@ -125,7 +125,7 @@ Para un respaldo completo que también incluya tus ajustes, usa **Ajustes › Tu
 - **PRÓXIMOS:** miembros en los que marcaste Recordar, por año, como *Año 18 (en 1 año) · A ♀ · 24 años · leucístico · físico 78.7%*.
 - Haz clic en uno para ir a su manada.
 
-Cuando un miembro con recordatorio llega a su último año, aparece una ventana **Año de caza** con un botón **IR** para cada uno.
+Cuando un miembro con recordatorio llega a su último año, aparece una ventana **Año de caza** con un botón **Ir** para cada uno.
 
 ## El año del juego
 
@@ -133,7 +133,7 @@ Un año del juego son **3 días**. El juego hace envejecer a todos los animales 
 
 **Con partida**, el año sigue el reloj de la partida en cada mapa. Cuando empieza un año nuevo en el juego, todos los miembros de la manada a los que les pusiste edad cumplen un año más solos: *Año 18 en el juego · 6 miembros de la manada un año mayores*. Cargar una partida más vieja nunca hace envejecer a nadie dos veces.
 
-**Sin reloj**, avanzas el tiempo tú mismo con **+1 DÍA / +1 AÑO** (barra de herramientas) o **DÍA SIGUIENTE / AÑO SIGUIENTE** (página Notas).
+**Sin reloj**, avanzas el tiempo tú mismo con **+1 Día / +1 Año** (barra de herramientas) o **Día siguiente / Año siguiente** (página Notas).
 
 - Solo envejecen los miembros que tienen edad.
 - Un miembro que pasa la edad máxima de su especie queda marcado *murió de viejo* y va al archivo.

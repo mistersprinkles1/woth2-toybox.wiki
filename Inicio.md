@@ -42,6 +42,6 @@ Ele nunca mexe no seu jogo. Só lê o seu save.
 
 ## Achou um bug ou quer algo novo?
 
-Clique em **FEEDBACK** na barra de cima (ou **Ajustes › Enviar feedback**). Aparece na [página de Issues](https://github.com/mistersprinkles1/woth2-toybox/issues).
+Clique em **Feedback** na barra de cima (ou **Ajustes › Enviar feedback**). Aparece na [página de Issues](https://github.com/mistersprinkles1/woth2-toybox/issues).
 
-Para falar de caça, tirar dúvidas ou dar ideias: o [Discord do Toybox](https://discord.gg/vCsrD4AVef) (botão **DISCORD** na barra de cima, ou **Ajustes > Ajuda > ENTRE NO DISCORD**).
+Para falar de caça, tirar dúvidas ou dar ideias: o [Discord do Toybox](https://discord.gg/vCsrD4AVef) (botão **Discord** na barra de cima, ou **Ajustes > Ajuda > Entre no discord**).

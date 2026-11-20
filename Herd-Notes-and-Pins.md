@@ -17,17 +17,17 @@ Click a herd twice, or right-click it, and its card opens on the right.
 - **found:** how many of them you've found in the game.
 - **away:** how far it is from your hunter.
 - **region:** which region it lives in.
-- On the website there's also **SHARE**: it copies a link that opens the Toybox right on this herd.
+- On the website there's also **Share**: it copies a link that opens the Toybox right on this herd.
 
 ### Your notes
 
 **Colors.** Tap one of the 16 colors and the herd's icon on the map turns that color. **✕** takes the color off. Under **YOUR COLORS**, the **+** makes your own color with a color wheel or a #code. You can keep 16 of your own. Right-click one (or its ✕) to take it away. Herds and pins that already use it keep it.
 
-**Notes box.** *Notes on this herd: where they bed, when they drink, the big one…* It saves as you type. **SAVE NOTES** also saves any comment or member note you typed but didn't add yet.
+**Notes box.** *Notes on this herd: where they bed, when they drink, the big one…* It saves as you type. **Save notes** also saves any comment or member note you typed but didn't add yet.
 
 **Tags.** Tap to turn on or off: **Trophy, Rare, Non-typical, Big one, Watch, Harvest soon, Leave alone, Hunted out**. Tags show up in your notes list and the search finds them.
 
-**Dated comments.** Type in *Add a dated comment…* and press **ADD** (or Enter). Each comment gets the game year, day and time, like *Year 17 · Day 2 · 08:43*. The newest 3 show. *▸ N older comments* shows the rest. **✎** edits one, **✕** deletes it.
+**Dated comments.** Type in *Add a dated comment…* and press **Add** (or Enter). Each comment gets the game year, day and time, like *Year 17 · Day 2 · 08:43*. The newest 3 show. *▸ N older comments* shows the rest. **✎** edits one, **✕** deletes it.
 
 ### Herd members
 
@@ -39,20 +39,20 @@ Keep track of the animals you've seen in this herd.
   - **Red:** it's in its last year.
   - **Gold:** rare coat or 4 stars or more.
 - Tap the 5 stars next to it to give it stars. Tap the same star again for 0. Females of species whose females never get trophy stars (whitetail, mule deer, moose, elk, bison, kudu, pronghorn, impala) have no stars.
-- Under each member: a note box with **ADD**, and **REMIND**. REMIND tells you when it reaches its last year (see [Harvest page](#harvest-page)). It needs an age first.
+- Under each member: a note box with **Add**, and **Remind**. REMIND tells you when it reaches its last year (see [Harvest page](#harvest-page)). It needs an age first.
 - Once a herd has 4 or more members you get a search box: *Find in this herd: fitness, age, a word…* A number finds fitness within 2.
 
 Tap a member to open its editor:
 - **Sex**, **Age** (with − and +), **Fitness** (0 to 100, like Hunter Sense shows it), **Trophy** stars, **Coat** (Normal, Albino, Leucistic, Melanistic, Erythristic, Piebald). Next to the age it says how many years the animal has left, like *yrs · 3 left (Year 20)*, or *yrs · its last year*.
 - **Remind me in its last year**.
 - *A note on it (optional): rack, limp, where you saw it…*
-- **SAVE** or **CANCEL**.
+- **Save** or **Cancel**.
 - Its comments and the last changes, like *fitness 80% → 85%*.
-- **HARVESTED**, **DIED** or **TO ARCHIVE** move it to the archive. **DELETE** removes it for good (it asks first).
+- **Harvested**, **Died** or **To archive** move it to the archive. **Delete** removes it for good (it asks first).
 
-**▸ ARCHIVE** holds members you harvested, that died or that you archived. Click one to read it. Its **⋯** menu puts it **Back in the herd** or deletes it for good.
+**▸ Archive** holds members you harvested, that died or that you archived. Click one to read it. Its **⋯** menu puts it **Back in the herd** or deletes it for good.
 
-**CLEAR ALL NOTES ON THIS HERD…** wipes this herd's color, notes, comments, members, stars and zone marks. It asks first.
+**Clear all notes on this herd…** wipes this herd's color, notes, comments, members, stars and zone marks. It asks first.
 
 ### Right now
 
@@ -95,8 +95,8 @@ Right-click empty ground on the map > **Add a Toybox pin here** (on a phone, pre
 - **Color**, the same as for herds.
 - **Notes**: *Anything: what you saw, when, wind, which way they went…*
 - How far it is from you and when you put it down.
-- **MOVE…** then click the new spot (Esc cancels).
-- **DELETE** removes it right away.
+- **Move…** then click the new spot (Esc cancels).
+- **Delete** removes it right away.
 - **Save** or **Cancel**.
 
 Click a pin on the map to open it again. Pins are only in the Toybox. The game never sees them.
@@ -105,15 +105,15 @@ Click a pin on the map to open it again. Pins are only in the Toybox. The game n
 
 The NOTES page on the left lists everything you wrote on this map.
 
-- **YEAR · DAY** at the top. **◀ UNDO** takes back the last time your members got a year older (up to 5 times).
-- When there's no game clock (no save, or a map you haven't played yet): **✎** sets the year and day by hand, **NEXT DAY ▶** and **NEXT YEAR ▶** move time on.
+- **YEAR · DAY** at the top. **◀ Undo** takes back the last time your members got a year older (up to 5 times).
+- When there's no game clock (no save, or a map you haven't played yet): **✎** sets the year and day by hand, **Next day ▶** and **Next year ▶** move time on.
 - **Search your notes: albino, 4 stars, fit > 80…** uses the same search as the [Species page](Map#what-the-search-understands).
 - Filter chips: **All, Herds, Animals, Pins, Reminders, ★ 4+, Rare, Non-typical, Last year, No age / fit**, plus your other tags.
 - **Sort:** Nearest, Best stars, Fittest, Oldest, Last year first, Newest, A–Z.
 - Click a herd to fly there and open its card. Click an animal to open it in its herd. Click a pin to open it. The **✕** next to a pin deletes it right away.
-- **CLEAR N OLD RECORDS…** removes members that were harvested, died or archived 3 or more years ago.
-- **EXPORT…** saves all your notes to a file. **IMPORT…** adds notes from a file. Nothing you have is removed.
-- **CLEAR…** wipes this map's notes. Pick **HERD NOTES AND PINS**, **JUST HERD NOTES** or **JUST PINS**. It asks once more, and it can't be undone, so export first if you want a copy. Your save isn't touched.
+- **Clear N old records…** removes members that were harvested, died or archived 3 or more years ago.
+- **Export…** saves all your notes to a file. **Import…** adds notes from a file. Nothing you have is removed.
+- **Clear…** wipes this map's notes. Pick **Herd notes and pins**, **Just herd notes** or **Just pins**. It asks once more, and it can't be undone, so export first if you want a copy. Your save isn't touched.
 
 For a full backup with your settings too, use **Settings > Your data**. To have your notes on more than one PC or phone, use [Cloud save](Settings#cloud-save).
 
@@ -125,7 +125,7 @@ For a full backup with your settings too, use **Settings > Your data**. To have 
 - **COMING UP:** members you ticked Remind on, by year, like *Year 18 (in 1 year) · A ♀ · 24 yrs · leucistic · fit 78.7%*.
 - Click one to go to its herd.
 
-When a reminded member reaches its last year, a **Harvest year** card pops up with a **GO** button for each one.
+When a reminded member reaches its last year, a **Harvest year** card pops up with a **Go** button for each one.
 
 ## The game year
 
@@ -133,7 +133,7 @@ A game year is **3 days**. The game ages every animal at midnight after Day 3.
 
 **With a save**, the year follows the save's clock for each map. When a new year starts in the game, every herd member you gave an age gets a year older by itself: *Year 18 in the game · 6 herd members a year older*. Loading an older save never ages anyone twice.
 
-**Without a clock**, you move time yourself with **+1 DAY / +1 YEAR** (tool rail) or **NEXT DAY / NEXT YEAR** (Notes page).
+**Without a clock**, you move time yourself with **+1 Day / +1 Year** (tool rail) or **Next day / Next year** (Notes page).
 
 - Only members with an age get older.
 - A member past the oldest age of its species is marked *died of old age* and goes to the archive.

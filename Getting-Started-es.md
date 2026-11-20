@@ -25,7 +25,7 @@ Funciona con el Control inteligente de aplicaciones de Windows 11 activado. Los 
 
 ## Primer arranque
 
-**1. El aviso.** Un aviso grande dice que el Toybox es una herramienta no oficial hecha por un fan. Pulsa **ENTENDIDO**. Sale en cada arranque hasta que marques **No volver a mostrar**. Puedes recuperarlo con **Configuración › VOLVER A MOSTRAR EL AVISO**. **ÚNETE AL DISCORD** en el aviso abre el Discord de Toybox en tu navegador. El aviso se queda abierto.
+**1. El aviso.** Un aviso grande dice que el Toybox es una herramienta no oficial hecha por un fan. Pulsa **Entendido**. Sale en cada arranque hasta que marques **No volver a mostrar**. Puedes recuperarlo con **Configuración › Volver a mostrar el aviso**. **ÚNETE AL DISCORD** en el aviso abre el Discord de Toybox en tu navegador. El aviso se queda abierto.
 
 ![Aviso de inicio](images/notice.png)
 
@@ -38,11 +38,11 @@ Funciona con el Control inteligente de aplicaciones de Windows 11 activado. Los 
 Si en el ordenador juega más de una cuenta de Steam, usa la partida de la cuenta que tenga la sesión iniciada en Steam en ese momento.
 
 Si no encuentra ninguna partida, te sale **No se ha encontrado ningún archivo de guardado** con tres botones:
-- **ELEGIR MI ARCHIVO DE GUARDADO…** elige una partida de otro sitio (.nrgs o .bak).
-- **JUEGO EN CONSOLA** úsalo sin partida: el mapa completo, cada manada y zona de necesidad, tus notas y la enciclopedia.
-- **REINTENTAR** vuelve a buscar.
+- **Elegir mi archivo de guardado…** elige una partida de otro sitio (.nrgs o .bak).
+- **Juego en consola** úsalo sin partida: el mapa completo, cada manada y zona de necesidad, tus notas y la enciclopedia.
+- **Reintentar** vuelve a buscar.
 
-**3. Encontrar el juego.** El Toybox lee los mapas y la enciclopedia de los propios archivos del juego, así que busca el juego en tus bibliotecas de Steam. Si no los encuentra, te sale **¿Dónde está el juego?** Pulsa **BUSCAR LA CARPETA DEL JUEGO** y elige la carpeta llamada «Way of the Hunter 2». Para ver dónde está: en Steam, clic derecho en el juego › Administrar › Ver archivos locales.
+**3. Encontrar el juego.** El Toybox lee los mapas y la enciclopedia de los propios archivos del juego, así que busca el juego en tus bibliotecas de Steam. Si no los encuentra, te sale **¿Dónde está el juego?** Pulsa **Buscar la carpeta del juego** y elige la carpeta llamada «Way of the Hunter 2». Para ver dónde está: en Steam, clic derecho en el juego › Administrar › Ver archivos locales.
 
 **4. La primera vez en cada mapa.** La primera vez que abres un mapa pone *Primera vez en Nueva Laurencia: leyendo los archivos del juego* con una barra de carga. Solo pasa una vez. Tras una actualización del juego puede volver a pasar.
 
@@ -54,19 +54,19 @@ La barra superior está en todas las páginas:
 
 | Botón | Qué hace |
 |---|---|
-| **MAPA** | El mapa de caza. Mira [Mapa](Map-es). |
-| **ESTADÍSTICAS** | Tu historial de caza en números y gráficos. Mira [Estadísticas](Stats-es). |
-| **ENCICLOPEDIA** | El códice del juego y además cómo funcionan los trofeos, las manadas y más. Mira [Enciclopedia](Encyclopedia-es). |
-| **PARTIDAS** | Copias de seguridad y copias de partidas. Mira [Partidas](Saves-es). |
-| **DESAFÍOS** | Desafíos diarios y semanales y tus recompensas. Mira [Desafíos](Challenges-es). |
-| **RANKING** | Compara tu caza con la de otros cazadores del Toybox. Mira [Ranking](Leaderboard-es). |
-| **CONFIGURACIÓN** | Todas las opciones. Mira [Configuración](Settings-es). |
-| **RECARGAR** | Vuelve a leer la partida (F5). Sin problema con el juego abierto. |
-| **NOVEDADES · v1.3.1** | Qué ha cambiado, versión a versión. El número es la versión que tienes. |
-| **MOD PARA EL JUEGO** | Toybox Stats, el mod que pone tu libro de caza dentro del juego: descárgalo y mira cómo instalarlo, en Windows y en Steam Deck / Linux. |
-| **WIKI** | Abre esta wiki. |
-| **DISCORD** | Abre el Discord de Toybox en tu navegador. |
-| **OPINIÓN** | Envía un fallo, una corrección, una petición o tu opinión. |
+| **Mapa** | El mapa de caza. Mira [Mapa](Map-es). |
+| **Estadísticas** | Tu historial de caza en números y gráficos. Mira [Estadísticas](Stats-es). |
+| **Enciclopedia** | El códice del juego y además cómo funcionan los trofeos, las manadas y más. Mira [Enciclopedia](Encyclopedia-es). |
+| **Partidas** | Copias de seguridad y copias de partidas. Mira [Partidas](Saves-es). |
+| **Desafíos** | Desafíos diarios y semanales y tus recompensas. Mira [Desafíos](Challenges-es). |
+| **Ranking** | Compara tu caza con la de otros cazadores del Toybox. Mira [Ranking](Leaderboard-es). |
+| **Configuración** | Todas las opciones. Mira [Configuración](Settings-es). |
+| **Recargar** | Vuelve a leer la partida (F5). Sin problema con el juego abierto. |
+| **Novedades · v1.3.1** | Qué ha cambiado, versión a versión. El número es la versión que tienes. |
+| **Mod para el juego** | Toybox Stats, el mod que pone tu libro de caza dentro del juego: descárgalo y mira cómo instalarlo, en Windows y en Steam Deck / Linux. |
+| **Wiki** | Abre esta wiki. |
+| **Discord** | Abre el Discord de Toybox en tu navegador. |
+| **Opinión** | Envía un fallo, una corrección, una petición o tu opinión. |
 | **?** | Teclas y ratón (F1). |
 | **☕** (taza pequeña, a la derecha del todo) | Apoya el Toybox. No desbloquea ni compra nada. |
 
@@ -86,11 +86,11 @@ Cuando sale una versión nueva, una ventana dice **Versión nueva: X**:
 
 En Linux la ventana tiene **DESCARGAR** en su lugar: descarga el archivo nuevo y descomprímelo encima del antiguo. Tus notas, tu configuración y tus partidas se quedan.
 
-¿No quieres esperar al próximo arranque? **Configuración › Actualizaciones › BUSCAR ACTUALIZACIONES** busca al momento.
+¿No quieres esperar al próximo arranque? **Configuración › Actualizaciones › Buscar actualizaciones** busca al momento.
 
 Tras la actualización sale el mensaje *Actualizado a la X.* Si algo ha fallado, te dice por qué, y puedes descargar tú el zip nuevo de [Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest).
 
-Pulsa **NOVEDADES** en la barra superior para ver qué ha cambiado.
+Pulsa **Novedades** en la barra superior para ver qué ha cambiado.
 
 ## Dónde se guarda todo
 

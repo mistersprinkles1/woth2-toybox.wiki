@@ -18,7 +18,7 @@
 | **Spoiler** | Verschwimmen lassen · Immer anzeigen | Seiten der Enzyklopädie darüber, wie das Spiel unter der Haube funktioniert, bleiben verschwommen, bis du draufklickst. |
 | **Kartenansicht** | Die Ansicht, die ich zuletzt benutzt habe · 3D · 2D | 2D oder 3D beim Start der App. |
 
-Auf der Website hat die Zeile **Spielstanddatei** stattdessen **MEINEN SPIELSTAND IMPORTIEREN…** (danach **NEUEREN SPIELSTAND IMPORTIEREN…** und **MEINEN SPIELSTAND VERGESSEN**). Siehe [Website und Konsolen](Website-and-Consoles-de#deinen-spielstand-importieren-pc-spieler).
+Auf der Website hat die Zeile **Spielstanddatei** stattdessen **Meinen Spielstand importieren…** (danach **Neueren Spielstand importieren…** und **Meinen Spielstand vergessen**). Siehe [Website und Konsolen](Website-and-Consoles-de#deinen-spielstand-importieren-pc-spieler).
 
 Die Schalter der Kartenebenen (EBENEN links) bleiben so, wie du sie gesetzt hast.
 
@@ -26,8 +26,8 @@ Die Schalter der Kartenebenen (EBENEN links) bleiben so, wie du sie gesetzt hast
 
 Deine Pins, Herdennotizen, Kommentare, Herdentiere mit ihren Sternen, markierten Zonen und diese Einstellungen.
 
-- **MEINE DATEN EXPORTIEREN** speichert alles in eine Datei (*woth2-toybox-data-<date>.json*).
-- **DATEN IMPORTIEREN…** holt es zurück. Nichts, was du schon hast, wird entfernt. Die Einstellungen kommen auch zurück.
+- **Meine Daten exportieren** speichert alles in eine Datei (*woth2-toybox-data-<date>.json*).
+- **Daten importieren…** holt es zurück. Nichts, was du schon hast, wird entfernt. Die Einstellungen kommen auch zurück.
 
 Nutze das, um eine Kopie zu behalten oder alles auf einen anderen PC zu bringen.
 
@@ -36,12 +36,12 @@ Nutze das, um eine Kopie zu behalten oder alles auf einen anderen PC zu bringen.
 Hab deine Pins und Herdennotizen in der Cloud und damit auf jedem Handy und PC. Kein Konto, keine E-Mail. Du bekommst einen Code.
 
 **Einschalten**
-1. Drück **CLOUD-SPEICHER EINSCHALTEN**.
-2. Du bekommst einen Code wie `7KQ2M-X9DRT-4HPVA-ZC3NE`. **CODE KOPIEREN** kopiert ihn. **Schreib ihn dir auf.**
+1. Drück **Cloud-Speicher einschalten**.
+2. Du bekommst einen Code wie `7KQ2M-X9DRT-4HPVA-ZC3NE`. **Code kopieren** kopiert ihn. **Schreib ihn dir auf.**
 
 **Auf einem anderen PC, Handy oder Browser**
 1. Öffne die Toybox und geh zu **Einstellungen › Cloud-Speicher**.
-2. Drück **ICH HABE EINEN CODE…**, tipp den Code ein und drück **DIESEN CODE BENUTZEN**.
+2. Drück **Ich habe einen Code…**, tipp den Code ein und drück **Diesen Code benutzen**.
 3. Deine Notizen kommen rüber. Notizen, die schon auf dem Gerät sind, bleiben und werden dazugelegt. Ab dann bleiben beide gleich.
 
 **So funktioniert es**
@@ -49,8 +49,8 @@ Hab deine Pins und Herdennotizen in der Cloud und damit auf jedem Handy und PC. 
 - Deine Notizen sind mit dem Code verschlüsselt, also kann sie niemand sonst lesen. Ohne den Code lässt sich die Cloud-Kopie nicht öffnen, nicht mal von uns.
 - Wenn zwei Geräte gleichzeitig etwas geändert haben, bleiben beide Änderungen erhalten.
 - Neues Handy, oder der Browser wurde geleert? Tipp den Code noch mal ein, und deine Notizen sind wieder da.
-- **CODE BENUTZEN…** stellt dieses Gerät auf den Code von deinem anderen Handy oder PC um.
-- **HIER AUSSCHALTEN** stoppt es auf diesem Gerät. Deine Notizen bleiben hier, und die Cloud-Kopie bleibt für deine anderen Geräte.
+- **Code benutzen…** stellt dieses Gerät auf den Code von deinem anderen Handy oder PC um.
+- **Hier ausschalten** stoppt es auf diesem Gerät. Deine Notizen bleiben hier, und die Cloud-Kopie bleibt für deine anderen Geräte.
 
 Die Zeile unter dem Feld sagt, was gerade passiert: *Wird gespeichert…*, *In der Cloud gespeichert*, *Offline - neuer Versuch folgt* und so weiter.
 
@@ -68,32 +68,32 @@ Kein Name, kein Konto und keine Steam-ID werden gesendet. Das hat nichts mit der
 
 Zeigt, welche Version du hast.
 
-- **NACH UPDATES SUCHEN** sucht sofort nach einer neuen Version. Nicht auf der Website, die ist immer die neueste.
-- **NEUIGKEITEN** zeigt, was sich geändert hat, Version für Version (wie in der oberen Leiste).
+- **Nach Updates suchen** sucht sofort nach einer neuen Version. Nicht auf der Website, die ist immer die neueste.
+- **Neuigkeiten** zeigt, was sich geändert hat, Version für Version (wie in der oberen Leiste).
 
 ## Feedback senden
 
-**FEEDBACK SENDEN** öffnet das Feedback-Formular (dasselbe wie FEEDBACK in der oberen Leiste).
+**Feedback senden** öffnet das Feedback-Formular (dasselbe wie FEEDBACK in der oberen Leiste).
 
 ![Feedback](images/feedback.png)
 
 1. **WORUM GEHT ES?** Bug, Korrektur, Wunsch oder Meinung.
 2. **SAG ES MIR:** was passiert ist, was du geklickt hast, was du erwartet hast, welche Karte, welches Tier oder welche Seite.
 3. **SO ERREICHE ICH DICH** (optional, bleibt privat): Discord, Reddit oder E-Mail, wenn du eine Antwort willst.
-4. **SENDEN**.
+4. **Senden**.
 
 Es wird auf der [Issues-Seite](https://github.com/mistersprinkles1/woth2-toybox/issues) für alle sichtbar gepostet, mit der Version der Toybox und deinem System. Schreib nichts Privates in den Text.
 
 ## Hilfe
 
-**TASTEN UND MAUS (F1)** zeigt jede Taste. Siehe [Tasten und Steuerung](Keys-and-Controls-de).
+**Tasten und Maus (f1)** zeigt jede Taste. Siehe [Tasten und Steuerung](Keys-and-Controls-de).
 
-**WIKI: WIE ALLES FUNKTIONIERT** öffnet dieses Wiki.
+**Wiki: wie alles funktioniert** öffnet dieses Wiki.
 
-**DEM DISCORD BEITRETEN** öffnet den Toybox-Discord im Browser.
+**Dem discord beitreten** öffnet den Toybox-Discord im Browser.
 
-**MOD IM SPIEL: HERUNTERLADEN** öffnet den Download für Toybox Stats, die Mod, die dein Jagdbuch ins Spiel bringt, mit den Schritten zum Einbauen.
+**Mod im Spiel: herunterladen** öffnet den Download für Toybox Stats, die Mod, die dein Jagdbuch ins Spiel bringt, mit den Schritten zum Einbauen.
 
 ## Unten auf der Seite
 
-Die Version der Toybox, der Hinweis, dass sie ein inoffizielles Fan-Tool ist, und **HINWEIS WIEDER ZEIGEN**.
+Die Version der Toybox, der Hinweis, dass sie ein inoffizielles Fan-Tool ist, und **Hinweis wieder zeigen**.

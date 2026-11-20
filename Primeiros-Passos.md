@@ -25,7 +25,7 @@ Ele roda com o Controle Inteligente de Aplicativos do Windows 11 ligado. Os úni
 
 ## Primeira vez
 
-**1. O aviso.** Um aviso grande diz que o Toybox é uma ferramenta não oficial feita por fã. Clique em **ENTENDI**. Ele aparece toda vez que abre, até você marcar **Não mostrar de novo**. Dá para trazer de volta em **Ajustes › MOSTRAR O AVISO DE NOVO**. **ENTRE NO DISCORD** no aviso abre o Discord do Toybox no seu navegador. O aviso continua aberto.
+**1. O aviso.** Um aviso grande diz que o Toybox é uma ferramenta não oficial feita por fã. Clique em **Entendi**. Ele aparece toda vez que abre, até você marcar **Não mostrar de novo**. Dá para trazer de volta em **Ajustes › Mostrar o aviso de novo**. **ENTRE NO DISCORD** no aviso abre o Discord do Toybox no seu navegador. O aviso continua aberto.
 
 ![Aviso inicial](images/notice.png)
 
@@ -38,11 +38,11 @@ Ele roda com o Controle Inteligente de Aplicativos do Windows 11 ligado. Os úni
 Se mais de uma conta da Steam joga no PC, ele usa o save da conta que está logada na Steam agora.
 
 Se não achar nenhum save, aparece **Nenhum save encontrado** com três botões:
-- **ESCOLHER MEU ARQUIVO DE SAVE…** escolha um save de outro lugar (.nrgs ou .bak).
-- **JOGO NO CONSOLE** use sem save: o mapa completo, todos os rebanhos e locais de necessidade, suas anotações e a enciclopédia.
-- **TENTAR DE NOVO** procura de novo.
+- **Escolher meu arquivo de save…** escolha um save de outro lugar (.nrgs ou .bak).
+- **Jogo no console** use sem save: o mapa completo, todos os rebanhos e locais de necessidade, suas anotações e a enciclopédia.
+- **Tentar de novo** procura de novo.
 
-**3. Achando o jogo.** O Toybox lê os mapas e a enciclopédia dos próprios arquivos do jogo, então ele procura o jogo nas suas bibliotecas da Steam. Se não achar, aparece **Onde está o jogo?** Clique em **ENCONTRAR A PASTA DO JOGO** e escolha a pasta chamada "Way of the Hunter 2". Para ver onde ela fica: na Steam, clique com o botão direito no jogo › Gerenciar › Ver arquivos locais.
+**3. Achando o jogo.** O Toybox lê os mapas e a enciclopédia dos próprios arquivos do jogo, então ele procura o jogo nas suas bibliotecas da Steam. Se não achar, aparece **Onde está o jogo?** Clique em **Encontrar a pasta do jogo** e escolha a pasta chamada "Way of the Hunter 2". Para ver onde ela fica: na Steam, clique com o botão direito no jogo › Gerenciar › Ver arquivos locais.
 
 **4. Primeira vez em cada mapa.** Na primeira vez que você abre um mapa, aparece *Primeira vez em Nova Laurentia: lendo os arquivos do jogo* com uma barra de carregamento. Isso só acontece uma vez. Depois de uma atualização do jogo pode acontecer de novo.
 
@@ -54,19 +54,19 @@ A barra de cima está em todas as páginas:
 
 | Botão | O que faz |
 |---|---|
-| **MAPA** | O mapa de caça. Veja [Mapa](Mapa). |
-| **ESTATÍSTICAS** | Seu registro de caça em números e gráficos. Veja [Estatísticas](Estatisticas). |
-| **ENCICLOPÉDIA** | O códex do jogo e mais como funcionam troféus, rebanhos e outras coisas. Veja [Enciclopédia](Enciclopedia). |
-| **SAVES** | Backups e cópias de save. Veja [Saves](Gerenciar-Saves). |
-| **DESAFIOS** | Desafios diários e semanais e suas recompensas. Veja [Desafios](Desafios). |
-| **RANKING** | Compare sua caça com outros caçadores do Toybox. Veja [Ranking](Ranking). |
-| **AJUSTES** | Todas as opções. Veja [Ajustes](Ajustes). |
-| **ATUALIZAR** | Lê o save de novo (F5). Pode usar com o jogo aberto. |
-| **NOVIDADES · v1.3.1** | O que mudou, versão por versão. O número é a versão que você tem. |
-| **MOD DO JOGO** | Toybox Stats, o mod que coloca seu caderno de caça dentro do jogo: baixe e veja como instalar, no Windows e no Steam Deck / Linux. |
-| **WIKI** | Abre esta wiki. |
-| **DISCORD** | Abre o Discord do Toybox no seu navegador. |
-| **FEEDBACK** | Mande um relato de bug, correção, pedido ou opinião. |
+| **Mapa** | O mapa de caça. Veja [Mapa](Mapa). |
+| **Estatísticas** | Seu registro de caça em números e gráficos. Veja [Estatísticas](Estatisticas). |
+| **Enciclopédia** | O códex do jogo e mais como funcionam troféus, rebanhos e outras coisas. Veja [Enciclopédia](Enciclopedia). |
+| **Saves** | Backups e cópias de save. Veja [Saves](Gerenciar-Saves). |
+| **Desafios** | Desafios diários e semanais e suas recompensas. Veja [Desafios](Desafios). |
+| **Ranking** | Compare sua caça com outros caçadores do Toybox. Veja [Ranking](Ranking). |
+| **Ajustes** | Todas as opções. Veja [Ajustes](Ajustes). |
+| **Atualizar** | Lê o save de novo (F5). Pode usar com o jogo aberto. |
+| **Novidades · v1.3.1** | O que mudou, versão por versão. O número é a versão que você tem. |
+| **Mod do jogo** | Toybox Stats, o mod que coloca seu caderno de caça dentro do jogo: baixe e veja como instalar, no Windows e no Steam Deck / Linux. |
+| **Wiki** | Abre esta wiki. |
+| **Discord** | Abre o Discord do Toybox no seu navegador. |
+| **Feedback** | Mande um relato de bug, correção, pedido ou opinião. |
 | **?** | Teclas e mouse (F1). |
 | **☕** (xícara pequena, bem na direita) | Apoie o Toybox. Não libera nem compra nada. |
 
@@ -86,11 +86,11 @@ Quando sai uma versão nova, uma janela diz **Nova versão: X**:
 
 No Linux a janela tem **BAIXAR** no lugar: baixe o arquivo novo e descompacte por cima do antigo. Suas anotações, ajustes e saves ficam.
 
-Não quer esperar a próxima vez que abrir? **Ajustes › Atualizações › PROCURAR ATUALIZAÇÃO** procura na hora.
+Não quer esperar a próxima vez que abrir? **Ajustes › Atualizações › Procurar atualização** procura na hora.
 
 Depois da atualização, uma mensagem diz *Atualizado para X.* Se algo der errado, ela diz o motivo, e você pode baixar o zip novo em [Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest) você mesmo.
 
-Clique em **NOVIDADES** na barra de cima para ver o que mudou.
+Clique em **Novidades** na barra de cima para ver o que mudou.
 
 ## Onde as coisas ficam
 

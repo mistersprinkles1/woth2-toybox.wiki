@@ -17,17 +17,17 @@ Clicca due volte un branco, o fai clic destro, e la sua scheda si apre a destra.
 - **trovati:** quante ne hai trovate nel gioco.
 - **di distanza:** quanto è lontano dal tuo cacciatore.
 - **Regione:** in quale regione vive.
-- Sul sito c'è anche **CONDIVIDI**: copia un link che apre il Toybox proprio su questo branco.
+- Sul sito c'è anche **Condividi**: copia un link che apre il Toybox proprio su questo branco.
 
 ### Le tue note
 
 **Colori.** Tocca uno dei 16 colori e l'icona del branco sulla mappa prende quel colore. **✕** toglie il colore. Sotto **I TUOI COLORI**, il **+** crea un colore tuo con una ruota dei colori o un #codice. Puoi tenerne 16 tuoi. Fai clic destro su uno (o sulla sua ✕) per toglierlo. I branchi e le puntine che lo usano già lo tengono.
 
-**Riquadro delle note.** *Note su questo branco: dove si coricano, quando bevono, quello grosso…* Salva mentre scrivi. **SALVA LE NOTE** salva anche i commenti o le note dei membri che hai scritto ma non hai ancora aggiunto.
+**Riquadro delle note.** *Note su questo branco: dove si coricano, quando bevono, quello grosso…* Salva mentre scrivi. **Salva le note** salva anche i commenti o le note dei membri che hai scritto ma non hai ancora aggiunto.
 
 **Etichette.** Tocca per accenderle o spegnerle: **Trofeo, Raro, Non tipico, Uno grosso, Da tenere d'occhio, Da cacciare presto, Lascia stare, Esaurito**. Le etichette compaiono nella lista delle note e la ricerca le trova.
 
-**Commenti con data.** Scrivi in *Aggiungi un commento con data…* e premi **AGGIUNGI** (o Invio). Ogni commento prende l'anno, il giorno e l'ora del gioco, per esempio *Anno 17 · Giorno 2 · 08:43*. Si vedono i 3 più recenti. *▸ N commenti più vecchi* mostra il resto. **✎** ne modifica uno, **✕** lo elimina.
+**Commenti con data.** Scrivi in *Aggiungi un commento con data…* e premi **Aggiungi** (o Invio). Ogni commento prende l'anno, il giorno e l'ora del gioco, per esempio *Anno 17 · Giorno 2 · 08:43*. Si vedono i 3 più recenti. *▸ N commenti più vecchi* mostra il resto. **✎** ne modifica uno, **✕** lo elimina.
 
 ### Membri del branco
 
@@ -39,20 +39,20 @@ Tieni traccia degli animali che hai visto in questo branco.
   - **Rosso:** è al suo ultimo anno.
   - **Oro:** manto raro o 4 stelle o più.
 - Tocca le 5 stelle accanto per dargli le stelle. Tocca di nuovo la stessa stella per 0. Le femmine delle specie le cui femmine non prendono mai stelle trofeo (cervo dalla coda bianca, cervo mulo, alce, wapiti, bisonte, cudù, antilocapra, impala) non hanno stelle.
-- Sotto ogni membro: un riquadro per la nota con **AGGIUNGI**, e **RICORDA**. RICORDA ti avvisa quando arriva al suo ultimo anno (vedi [Pagina Prede](#pagina-prede)). Prima serve l'età.
+- Sotto ogni membro: un riquadro per la nota con **Aggiungi**, e **Ricorda**. RICORDA ti avvisa quando arriva al suo ultimo anno (vedi [Pagina Prede](#pagina-prede)). Prima serve l'età.
 - Quando un branco ha 4 o più membri compare una casella di ricerca: *Cerca in questo branco: condizione, età, una parola…* Un numero trova la condizione entro 2 punti.
 
 Tocca un membro per aprire la sua modifica:
 - **Sesso**, **Età** (con − e +), **Condizione** (da 0 a 100, come la mostra l'Istinto da cacciatore), stelle **Trofeo**, **Manto** (Normale, Albino, Leucistico, Melanico, Eritristico, Pezzato). Accanto all'età c'è scritto quanti anni restano all'animale, per esempio *anni · ancora 3 (Anno 20)*, o *anni · il suo ultimo anno*.
 - **Ricordamelo al suo ultimo anno**.
 - *Una nota (facoltativa): palchi, zoppia, dove l'hai visto…*
-- **SALVA** o **ANNULLA**.
+- **Salva** o **Annulla**.
 - I suoi commenti e le ultime modifiche, per esempio *condizione 80% → 85%*.
-- **CACCIATO**, **MORTO** o **DA ARCHIVIARE** lo spostano nell'archivio. **ELIMINA** lo toglie per sempre (prima chiede).
+- **Cacciato**, **Morto** o **Da archiviare** lo spostano nell'archivio. **Elimina** lo toglie per sempre (prima chiede).
 
-**▸ ARCHIVIO** tiene i membri che hai cacciato, che sono morti o che hai archiviato. Clicca uno per leggerlo. Il suo menu **⋯** lo rimette **Di nuovo nel branco** o lo elimina per sempre.
+**▸ Archivio** tiene i membri che hai cacciato, che sono morti o che hai archiviato. Clicca uno per leggerlo. Il suo menu **⋯** lo rimette **Di nuovo nel branco** o lo elimina per sempre.
 
-**CANCELLA TUTTE LE NOTE DI QUESTO BRANCO…** cancella colore, note, commenti, membri, stelle e segni delle zone di questo branco. Prima chiede.
+**Cancella tutte le note di questo branco…** cancella colore, note, commenti, membri, stelle e segni delle zone di questo branco. Prima chiede.
 
 ### Adesso
 
@@ -95,8 +95,8 @@ Clic destro su un punto vuoto della mappa › **Aggiungi qui una puntina del Toy
 - **Colore**, gli stessi dei branchi.
 - **Note**: *Qualsiasi cosa: cosa hai visto, quando, il vento, dove sono andati…*
 - Quanto è lontana da te e quando l'hai messa.
-- **SPOSTA…** poi clicca il nuovo punto (Esc annulla).
-- **ELIMINA** la toglie subito.
+- **Sposta…** poi clicca il nuovo punto (Esc annulla).
+- **Elimina** la toglie subito.
 - **Salva** o **Annulla**.
 
 Clicca una puntina sulla mappa per riaprirla. Le puntine esistono solo nel Toybox. Il gioco non le vede mai.
@@ -105,15 +105,15 @@ Clicca una puntina sulla mappa per riaprirla. Le puntine esistono solo nel Toybo
 
 La pagina NOTE a sinistra elenca tutto quello che hai scritto su questa mappa.
 
-- **ANNO · GIORNO** in alto. **◀ ANNULLA MODIFICA** riporta indietro l'ultima volta che i tuoi membri hanno preso un anno (fino a 5 volte).
-- Quando non c'è un orologio del gioco (nessun salvataggio, o una mappa su cui non hai ancora giocato): **✎** imposta a mano anno e giorno, **GIORNO SUCCESSIVO ▶** e **ANNO SUCCESSIVO ▶** fanno andare avanti il tempo.
+- **ANNO · GIORNO** in alto. **◀ Annulla modifica** riporta indietro l'ultima volta che i tuoi membri hanno preso un anno (fino a 5 volte).
+- Quando non c'è un orologio del gioco (nessun salvataggio, o una mappa su cui non hai ancora giocato): **✎** imposta a mano anno e giorno, **Giorno successivo ▶** e **Anno successivo ▶** fanno andare avanti il tempo.
 - **Cerca nelle note: albino, 4 stelle, condizione > 80…** usa la stessa ricerca della [pagina Specie](Map-it#cosa-capisce-la-ricerca).
 - Filtri: **Tutti, Branchi, Animali, Puntine, Promemoria, ★ 4+, Raro, Non tipico, Ultimo anno, Senza età / cond.**, più le altre tue etichette.
 - **Ordine:** Il più vicino, Stelle migliori, Miglior condizione, Il più vecchio, Prima l'ultimo anno, Il più recente, A–Z.
 - Clicca un branco per volare lì e aprire la sua scheda. Clicca un animale per aprirlo nel suo branco. Clicca una puntina per aprirla. La **✕** accanto a una puntina la elimina subito.
-- **CANCELLA N VECCHI RECORD…** toglie i membri cacciati, morti o archiviati 3 o più anni fa.
-- **ESPORTA…** salva tutte le tue note in un file. **IMPORTA…** aggiunge note da un file. Non viene tolto niente di quello che hai.
-- **CANCELLA…** cancella le note di questa mappa. Scegli **NOTE DEI BRANCHI E PUNTINE**, **SOLO NOTE DEI BRANCHI** o **SOLO PUNTINE**. Te lo chiede un'altra volta, e non si può annullare, quindi prima esporta se vuoi una copia. Il tuo salvataggio non viene toccato.
+- **Cancella N vecchi record…** toglie i membri cacciati, morti o archiviati 3 o più anni fa.
+- **Esporta…** salva tutte le tue note in un file. **Importa…** aggiunge note da un file. Non viene tolto niente di quello che hai.
+- **Cancella…** cancella le note di questa mappa. Scegli **Note dei branchi e puntine**, **Solo note dei branchi** o **Solo puntine**. Te lo chiede un'altra volta, e non si può annullare, quindi prima esporta se vuoi una copia. Il tuo salvataggio non viene toccato.
 
 Per un backup completo anche delle impostazioni, usa **Impostazioni › I tuoi dati**. Per avere le tue note su più di un PC o telefono, usa il [Salvataggio cloud](Settings-it#salvataggio-cloud).
 
@@ -125,7 +125,7 @@ Per un backup completo anche delle impostazioni, usa **Impostazioni › I tuoi d
 - **IN ARRIVO:** i membri su cui hai acceso Ricorda, per anno, per esempio *Anno 18 (tra 1 anno) · A ♀ · 24 anni · leucistico · cond. 78,7%*.
 - Clicca uno per andare al suo branco.
 
-Quando un membro con promemoria arriva al suo ultimo anno, compare una finestra **Anno da cacciare** con un pulsante **VAI** per ognuno.
+Quando un membro con promemoria arriva al suo ultimo anno, compare una finestra **Anno da cacciare** con un pulsante **Vai** per ognuno.
 
 ## L'anno del gioco
 
@@ -133,7 +133,7 @@ Un anno del gioco dura **3 giorni**. Il gioco fa invecchiare ogni animale a mezz
 
 **Con un salvataggio**, l'anno segue l'orologio del salvataggio per ogni mappa. Quando nel gioco inizia un nuovo anno, ogni membro del branco a cui hai dato un'età prende un anno da solo: *Anno 18 nel gioco · 6 membri del branco hanno un anno in più*. Caricare un salvataggio più vecchio non fa mai invecchiare nessuno due volte.
 
-**Senza orologio**, fai andare avanti il tempo tu con **+1 GIORNO / +1 ANNO** (barra degli strumenti) o **GIORNO SUCCESSIVO / ANNO SUCCESSIVO** (pagina Note).
+**Senza orologio**, fai andare avanti il tempo tu con **+1 Giorno / +1 Anno** (barra degli strumenti) o **Giorno successivo / Anno successivo** (pagina Note).
 
 - Invecchiano solo i membri con un'età.
 - Un membro che supera l'età massima della sua specie viene segnato *morto di vecchiaia* e va nell'archivio.

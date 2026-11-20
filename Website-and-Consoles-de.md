@@ -15,17 +15,17 @@
 - Herausforderungen (kreuz **Geschafft** selbst an)
 - MEINE TROPHÄEN, SELTENE, HERAUSFORDERUNGEN, MISSIONEN und FÄHIGKEITEN unter Statistik (selbst ankreuzen)
 
-Ohne Spielstand gibt es keinen Nebel des Krieges, jede Herde zählt als gefunden, es gibt keine Spieluhr, und das Jahr stellst du mit **+1 TAG / +1 JAHR** weiter.
+Ohne Spielstand gibt es keinen Nebel des Krieges, jede Herde zählt als gefunden, es gibt keine Spieluhr, und das Jahr stellst du mit **+1 Tag / +1 Jahr** weiter.
 
 ### Deinen Spielstand importieren (PC-Spieler)
 
 Mit deinem Spielstand bekommt auch die Website die Statistik, den Nebel des Krieges, deine Erlegungen, was du gefunden hast, erledigte Arbeiten, deine aufgestellte Ausrüstung und Markierungen und Herausforderungen, die sich von selbst abhaken.
 
-1. **Einstellungen › Spielstanddatei › MEINEN SPIELSTAND IMPORTIEREN…**
+1. **Einstellungen › Spielstanddatei › Meinen Spielstand importieren…**
 2. Drück **ORDNER KOPIEREN** und füg ihn in die Adressleiste des Dateifensters ein. Dein Spielstand liegt in `%LOCALAPPDATA%\WOTH2\Saved\SaveGames\Account_<number>\SaveData.nrgs`.
 3. Wähl **SaveData.nrgs**.
 
-Beim ersten Mal lädt sie etwa 36 MB herunter, um ihn zu lesen. Dein Spielstand bleibt in diesem Browser. Er aktualisiert sich nicht von selbst: Wenn du weiter gejagt hast, importier ihn noch mal (**NEUEREN SPIELSTAND IMPORTIEREN…**). **MEINEN SPIELSTAND VERGESSEN** entfernt ihn.
+Beim ersten Mal lädt sie etwa 36 MB herunter, um ihn zu lesen. Dein Spielstand bleibt in diesem Browser. Er aktualisiert sich nicht von selbst: Wenn du weiter gejagt hast, importier ihn noch mal (**Neueren Spielstand importieren…**). **Meinen Spielstand vergessen** entfernt ihn.
 
 Beim Importieren deines Spielstands werden auch deine Erlegungen und eine Kopie deines Spielstands ohne deinen Jägernamen geteilt, damit die Trophäenpunkte besser werden. Kein Name, kein Konto und keine Steam-ID werden gesendet. Ausschalten kannst du das in den [Einstellungen](Settings-de#hilf-mit-die-trophäenpunkte-zu-verbessern).
 
@@ -37,16 +37,16 @@ Die Notizen liegen in deinem Browser. Wird der Browser geleert, sind sie weg, al
 
 ### Eine Herde teilen
 
-Öffne eine Herde und drück **TEILEN**. Das kopiert einen Link, der die Toybox direkt bei dieser Herde öffnet.
+Öffne eine Herde und drück **Teilen**. Das kopiert einen Link, der die Toybox direkt bei dieser Herde öffnet.
 
 ### Die App holen
 
-**APP HOLEN** in der oberen Leiste öffnet ein Fenster mit **HERUNTERLADEN** (Windows) und **FÜR LINUX HERUNTERLADEN**. Die App liest deinen Spielstand direkt aus dem Spiel, ganz ohne Import. Deine Notizen von der Website kommen nicht von allein mit: Nutze den Cloud-Speicher, oder EXPORTIEREN auf der Seite Notizen und IMPORTIEREN in der App.
+**App holen** in der oberen Leiste öffnet ein Fenster mit **HERUNTERLADEN** (Windows) und **FÜR LINUX HERUNTERLADEN**. Die App liest deinen Spielstand direkt aus dem Spiel, ganz ohne Import. Deine Notizen von der Website kommen nicht von allein mit: Nutze den Cloud-Speicher, oder EXPORTIEREN auf der Seite Notizen und IMPORTIEREN in der App.
 
 ## Auf Handy oder Tablet
 
 - Die Seitenleiste ist am Anfang eingeklappt. **◀ / ▶** klappt sie auf.
-- Tipp auf eine Herde, um ihre Herdenkarte zu öffnen. Sie deckt den unteren Teil der Karte ab. **▼ KARTE** macht sie kleiner, **▲ MEHR** macht sie größer.
+- Tipp auf eine Herde, um ihre Herdenkarte zu öffnen. Sie deckt den unteren Teil der Karte ab. **▼ Karte** macht sie kleiner, **▲ Mehr** macht sie größer.
 - Halte den Finger auf der Karte gedrückt, um einen Pin zu setzen.
 - Ein Finger verschiebt, zwei Finger zusammenziehen zoomt, zwei Finger drehen dreht die Ansicht (3D), zwei Finger hoch oder runter neigt sie (3D).
 - Tipp auf den Kompass, um nach Norden zu schauen.
@@ -54,7 +54,7 @@ Die Notizen liegen in deinem Browser. Wird der Browser geleert, sind sie weg, al
 
 ## PlayStation und Xbox
 
-Konsolen-Spielstände lassen sich nicht lesen, aber alles andere geht. Nimm die Website, oder wähl in der App **ICH SPIELE AUF KONSOLE** (oder **Einstellungen › Spielstanddatei › Kein Spielstand**). Schreib beim Auskundschaften deine Notizen, hak Herausforderungen und Trophäen selbst ab und schau dir beim Spielen Herden, Tagesabläufe und Bedürfniszonen an.
+Konsolen-Spielstände lassen sich nicht lesen, aber alles andere geht. Nimm die Website, oder wähl in der App **Ich spiele auf Konsole** (oder **Einstellungen › Spielstanddatei › Kein Spielstand**). Schreib beim Auskundschaften deine Notizen, hak Herausforderungen und Trophäen selbst ab und schau dir beim Spielen Herden, Tagesabläufe und Bedürfniszonen an.
 
 ## App oder Website?
 

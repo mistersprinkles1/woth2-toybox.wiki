@@ -8,7 +8,7 @@ Cacerías nuevas que perseguir cada día y cada semana. Todos los cazadores del 
 
 Arriba está tu rango (como **CAZADOR · PRINCIPIANTE**), tus puntos, cuántos puntos te faltan para el siguiente rango y tus días seguidos.
 
-Tres vistas: **HOY**, **SEMANAL** y **RECOMPENSAS**.
+Tres vistas: **Hoy**, **Semanal** y **Recompensas**.
 
 ## HOY
 
@@ -84,7 +84,7 @@ Cada tarjeta tiene una historia de alguien del juego y las reglas en dorado, com
 
 - El Fácil tiene 1 regla extra, el Medio 2 y el Difícil 3: sexo, distancia o peso.
 - Cuenta cualquier pieza de esa semana que cumpla las reglas.
-- **VER EN EL MAPA** muestra solo las manadas de ese animal. **IR A ESTE MAPA** cambia de mapa.
+- **Ver en el mapa** muestra solo las manadas de ese animal. **Ir a este mapa** cambia de mapa.
 - **LA SEMANA PASADA** muestra los tres de la semana pasada y si los conseguiste.
 
 ## RECOMPENSAS
@@ -175,7 +175,7 @@ Tu título sale después de tu rango en esta página y en los rankings.
 
 ## Con partida
 
-El juego escribe las cacerías nuevas en la partida cuando guarda. El Toybox las lee solo (o pulsa **VOLVER A LEER LA PARTIDA** abajo). Un desafío que has terminado se queda terminado.
+El juego escribe las cacerías nuevas en la partida cuando guarda. El Toybox las lee solo (o pulsa **Volver a leer la partida** abajo). Un desafío que has terminado se queda terminado.
 
 Los desafíos cuentan las piezas desde la primera vez que el Toybox leyó tu historial de caza en esta página.
 

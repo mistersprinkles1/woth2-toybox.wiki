@@ -17,17 +17,17 @@ Clique deux fois sur un troupeau, ou fais un clic droit dessus, et sa fiche s'ou
 - **trouvés :** combien tu en as trouvé dans le jeu.
 - **de distance :** à quelle distance il est de ton chasseur.
 - **région :** dans quelle région il vit.
-- Sur le site web, il y a aussi **PARTAGER** : ça copie un lien qui ouvre le Toybox directement sur ce troupeau.
+- Sur le site web, il y a aussi **Partager** : ça copie un lien qui ouvre le Toybox directement sur ce troupeau.
 
 ### Tes notes
 
 **Couleurs.** Touche une des 16 couleurs et l'icône du troupeau sur la carte prend cette couleur. **✕** retire la couleur. Sous **TES COULEURS**, le **+** crée ta propre couleur avec une roue chromatique ou un #code. Tu peux en garder 16 à toi. Clic droit sur une (ou sur son ✕) pour la retirer. Les troupeaux et les épingles qui l'utilisent déjà la gardent.
 
-**Case de notes.** *Notes sur ce troupeau : où ils se couchent, quand ils boivent, le gros…* Ça s'enregistre pendant que tu tapes. **ENREGISTRER LES NOTES** enregistre aussi un commentaire ou une note de membre que tu as tapé mais pas encore ajouté.
+**Case de notes.** *Notes sur ce troupeau : où ils se couchent, quand ils boivent, le gros…* Ça s'enregistre pendant que tu tapes. **Enregistrer les notes** enregistre aussi un commentaire ou une note de membre que tu as tapé mais pas encore ajouté.
 
 **Tags.** Touche pour activer ou désactiver : **Trophée, Rare, Atypique, Gros spécimen, À surveiller, À prélever bientôt, À laisser tranquille, Plus rien à chasser**. Les tags apparaissent dans ta liste de notes et la recherche les trouve.
 
-**Commentaires datés.** Tape dans *Ajouter un commentaire daté…* et clique sur **AJOUTER** (ou Entrée). Chaque commentaire reçoit l'année, le jour et l'heure du jeu, comme *Année 17 · Jour 2 · 08:43*. Les 3 plus récents s'affichent. *▸ N commentaires plus anciens* montre le reste. **✎** en modifie un, **✕** le supprime.
+**Commentaires datés.** Tape dans *Ajouter un commentaire daté…* et clique sur **Ajouter** (ou Entrée). Chaque commentaire reçoit l'année, le jour et l'heure du jeu, comme *Année 17 · Jour 2 · 08:43*. Les 3 plus récents s'affichent. *▸ N commentaires plus anciens* montre le reste. **✎** en modifie un, **✕** le supprime.
 
 ### Membres du troupeau
 
@@ -39,20 +39,20 @@ Garde la trace des animaux que tu as vus dans ce troupeau.
   - **Rouge :** il est dans sa dernière année.
   - **Doré :** pelage rare ou 4 étoiles ou plus.
 - Touche les 5 étoiles à côté pour lui donner des étoiles. Retouche la même étoile pour 0. Les femelles des espèces dont les femelles n'ont jamais d'étoiles de trophée (cerf à queue blanche, cerf mulet, élan, wapiti, bison, koudou, antilope d'Amérique, impala) n'ont pas d'étoiles.
-- Sous chaque membre : une case de note avec **AJOUTER**, et **RAPPEL**. RAPPEL te prévient quand il arrive dans sa dernière année (voir [Page PRÉLÈVEMENTS](#page-prélèvements)). Il lui faut d'abord un âge.
+- Sous chaque membre : une case de note avec **Ajouter**, et **Rappel**. RAPPEL te prévient quand il arrive dans sa dernière année (voir [Page PRÉLÈVEMENTS](#page-prélèvements)). Il lui faut d'abord un âge.
 - Dès qu'un troupeau a 4 membres ou plus, tu as une case de recherche : *Chercher dans ce troupeau : condition, âge, un mot…* Un nombre trouve la condition à 2 près.
 
 Touche un membre pour ouvrir sa fiche :
 - **Sexe**, **Âge** (avec − et +), **Condition physique** (de 0 à 100, comme l'affiche l'Instinct de chasseur), étoiles de **Trophée**, **Pelage** (Normal, Albinos, Leucistique, Mélanique, Érythrique, Pie). À côté de l'âge, il est écrit combien d'années il reste à l'animal, comme *ans · encore 3 (année 20)*, ou *ans · sa dernière année*.
 - **Me le rappeler dans sa dernière année**.
 - *Une note dessus (facultatif) : bois, boiterie, où tu l'as vu…*
-- **ENREGISTRER** ou **ANNULER**.
+- **Enregistrer** ou **Annuler**.
 - Ses commentaires et ses derniers changements, comme *condition 80 % → 85 %*.
-- **PRÉLEVÉ**, **MORT** ou **ARCHIVER** l'envoient dans l'archive. **SUPPRIMER** l'efface pour de bon (il demande d'abord).
+- **Prélevé**, **Mort** ou **Archiver** l'envoient dans l'archive. **Supprimer** l'efface pour de bon (il demande d'abord).
 
-**▸ ARCHIVE** garde les membres que tu as prélevés, qui sont morts ou que tu as archivés. Clique sur un pour le lire. Son menu **⋯** le remet **De retour dans le troupeau** ou le supprime pour de bon.
+**▸ Archive** garde les membres que tu as prélevés, qui sont morts ou que tu as archivés. Clique sur un pour le lire. Son menu **⋯** le remet **De retour dans le troupeau** ou le supprime pour de bon.
 
-**EFFACER TOUTES LES NOTES DE CE TROUPEAU…** efface la couleur, les notes, les commentaires, les membres, les étoiles et les marques de zone de ce troupeau. Il demande d'abord.
+**Effacer toutes les notes de ce troupeau…** efface la couleur, les notes, les commentaires, les membres, les étoiles et les marques de zone de ce troupeau. Il demande d'abord.
 
 ### En ce moment
 
@@ -95,8 +95,8 @@ Clic droit sur un endroit vide de la carte › **Ajouter une épingle Toybox ici
 - **Couleur**, les mêmes que pour les troupeaux.
 - **Notes** : *Ce que tu veux : ce que tu as vu, quand, le vent, la direction qu'ils ont prise…*
 - À quelle distance elle est de toi et quand tu l'as posée.
-- **DÉPLACER…** puis clique sur le nouvel endroit (Échap pour annuler).
-- **SUPPRIMER** la retire tout de suite.
+- **Déplacer…** puis clique sur le nouvel endroit (Échap pour annuler).
+- **Supprimer** la retire tout de suite.
 - **Enregistrer** ou **Annuler**.
 
 Clique sur une épingle de la carte pour la rouvrir. Les épingles n'existent que dans le Toybox. Le jeu ne les voit jamais.
@@ -105,15 +105,15 @@ Clique sur une épingle de la carte pour la rouvrir. Les épingles n'existent qu
 
 La page NOTES à gauche liste tout ce que tu as écrit sur cette carte.
 
-- **ANNÉE · JOUR** en haut. **◀ DÉFAIRE** annule la dernière fois que tes membres ont pris un an (jusqu'à 5 fois).
-- Quand il n'y a pas d'horloge du jeu (pas de sauvegarde, ou une carte où tu n'as pas encore joué) : **✎** règle l'année et le jour à la main, **JOUR SUIVANT ▶** et **ANNÉE SUIVANTE ▶** font avancer le temps.
+- **ANNÉE · JOUR** en haut. **◀ Défaire** annule la dernière fois que tes membres ont pris un an (jusqu'à 5 fois).
+- Quand il n'y a pas d'horloge du jeu (pas de sauvegarde, ou une carte où tu n'as pas encore joué) : **✎** règle l'année et le jour à la main, **Jour suivant ▶** et **Année suivante ▶** font avancer le temps.
 - **Rechercher dans tes notes : albinos, 4 étoiles, condition > 80…** utilise la même recherche que la [page ESPÈCES](Map-fr#ce-que-la-recherche-comprend).
 - Filtres : **Tout, Troupeaux, Animaux, Épingles, Rappels, ★ 4+, Rare, Atypique, Dernière année, Sans âge / cond.**, plus tes autres tags.
 - **Tri :** Le plus proche, Meilleures étoiles, Meilleure condition, Le plus vieux, Dernière année d'abord, Le plus récent, A–Z.
 - Clique sur un troupeau pour y aller et ouvrir sa fiche. Clique sur un animal pour l'ouvrir dans son troupeau. Clique sur une épingle pour l'ouvrir. Le **✕** à côté d'une épingle la supprime tout de suite.
-- **EFFACER N ANCIENS RECORDS…** retire les membres prélevés, morts ou archivés il y a 3 ans ou plus.
-- **EXPORTER…** enregistre toutes tes notes dans un fichier. **IMPORTER…** ajoute des notes depuis un fichier. Rien de ce que tu as n'est supprimé.
-- **EFFACER…** efface les notes de cette carte. Choisis **NOTES DE TROUPEAU ET ÉPINGLES**, **NOTES DE TROUPEAU SEULEMENT** ou **ÉPINGLES SEULEMENT**. Il redemande une fois, et c'est impossible de revenir en arrière, alors exporte d'abord si tu veux une copie. Ta sauvegarde n'est pas touchée.
+- **Effacer N anciens records…** retire les membres prélevés, morts ou archivés il y a 3 ans ou plus.
+- **Exporter…** enregistre toutes tes notes dans un fichier. **Importer…** ajoute des notes depuis un fichier. Rien de ce que tu as n'est supprimé.
+- **Effacer…** efface les notes de cette carte. Choisis **Notes de troupeau et épingles**, **Notes de troupeau seulement** ou **Épingles seulement**. Il redemande une fois, et c'est impossible de revenir en arrière, alors exporte d'abord si tu veux une copie. Ta sauvegarde n'est pas touchée.
 
 Pour une sauvegarde complète avec tes paramètres aussi, utilise **Paramètres › Tes infos**. Pour avoir tes notes sur plusieurs PC ou téléphones, utilise la [Sauvegarde cloud](Settings-fr#sauvegarde-cloud).
 
@@ -125,7 +125,7 @@ Pour une sauvegarde complète avec tes paramètres aussi, utilise **Paramètres 
 - **À VENIR :** les membres sur lesquels tu as coché le rappel, par année, comme *Année 18 (dans 1 an) · A ♀ · 24 ans · leucistique · cond. 78,7 %*.
 - Clique sur un pour aller à son troupeau.
 
-Quand un membre avec un rappel arrive dans sa dernière année, une fenêtre **Année de prélèvement** s'ouvre avec un bouton **Y ALLER** pour chacun.
+Quand un membre avec un rappel arrive dans sa dernière année, une fenêtre **Année de prélèvement** s'ouvre avec un bouton **Y aller** pour chacun.
 
 ## L'année de jeu
 
@@ -133,7 +133,7 @@ Une année de jeu dure **3 jours**. Le jeu fait vieillir chaque animal à minuit
 
 **Avec une sauvegarde**, l'année suit l'horloge de la sauvegarde pour chaque carte. Quand une nouvelle année commence dans le jeu, chaque membre du troupeau à qui tu as donné un âge prend un an tout seul : *Année 18 dans le jeu · 6 membres du troupeau ont pris un an*. Charger une sauvegarde plus ancienne ne fait jamais vieillir deux fois.
 
-**Sans horloge**, tu fais avancer le temps toi-même avec **+1 JOUR / +1 AN** (barre d'outils) ou **JOUR SUIVANT / ANNÉE SUIVANTE** (page Notes).
+**Sans horloge**, tu fais avancer le temps toi-même avec **+1 Jour / +1 An** (barre d'outils) ou **Jour suivant / Année suivante** (page Notes).
 
 - Seuls les membres qui ont un âge vieillissent.
 - Un membre qui dépasse l'âge maximal de son espèce est marqué *mort de vieillesse* et part dans l'archive.

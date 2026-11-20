@@ -25,7 +25,7 @@ Funziona anche con Smart App Control di Windows 11 attivo. Gli unici programmi n
 
 ## Primo avvio
 
-**1. L'avviso.** Un grande avviso dice che il Toybox è uno strumento non ufficiale fatto da fan. Premi **HO CAPITO**. Compare a ogni avvio finché non spunti **Non mostrarlo più**. Puoi farlo tornare con **Impostazioni › MOSTRA DI NUOVO L'AVVISO**. **UNISCITI AL DISCORD** sull'avviso apre il Discord del Toybox nel browser. L'avviso resta aperto.
+**1. L'avviso.** Un grande avviso dice che il Toybox è uno strumento non ufficiale fatto da fan. Premi **Ho capito**. Compare a ogni avvio finché non spunti **Non mostrarlo più**. Puoi farlo tornare con **Impostazioni › Mostra di nuovo l'avviso**. **UNISCITI AL DISCORD** sull'avviso apre il Discord del Toybox nel browser. L'avviso resta aperto.
 
 ![Avviso all'avvio](images/notice.png)
 
@@ -38,11 +38,11 @@ Funziona anche con Smart App Control di Windows 11 attivo. Gli unici programmi n
 Se sul PC giocano più account Steam, usa il salvataggio dell'account che in questo momento è collegato a Steam.
 
 Se non trova un salvataggio compare **Nessun file di salvataggio trovato** con tre pulsanti:
-- **SCEGLI IL MIO FILE DI SALVATAGGIO…** scegli un salvataggio da un'altra posizione (.nrgs o .bak).
-- **GIOCO SU CONSOLE** usalo senza salvataggio: la mappa completa, ogni branco e zona di necessità, le tue note e l'enciclopedia.
-- **RIPROVA** cerca di nuovo.
+- **Scegli il mio file di salvataggio…** scegli un salvataggio da un'altra posizione (.nrgs o .bak).
+- **Gioco su console** usalo senza salvataggio: la mappa completa, ogni branco e zona di necessità, le tue note e l'enciclopedia.
+- **Riprova** cerca di nuovo.
 
-**3. Trovare il gioco.** Il Toybox legge le mappe e l'enciclopedia dai file del gioco, quindi cerca il gioco nelle tue librerie di Steam. Se non li trova compare **Dov'è il gioco?** Premi **TROVA LA CARTELLA DEL GIOCO** e scegli la cartella chiamata "Way of the Hunter 2". Per vedere dov'è: in Steam, clic destro sul gioco › Gestisci › Sfoglia file locali.
+**3. Trovare il gioco.** Il Toybox legge le mappe e l'enciclopedia dai file del gioco, quindi cerca il gioco nelle tue librerie di Steam. Se non li trova compare **Dov'è il gioco?** Premi **Trova la cartella del gioco** e scegli la cartella chiamata "Way of the Hunter 2". Per vedere dov'è: in Steam, clic destro sul gioco › Gestisci › Sfoglia file locali.
 
 **4. La prima volta su ogni mappa.** La prima volta che apri una mappa compare *Prima volta su Nuova Laurentia: lettura dei file del gioco* con una barra di caricamento. Succede una volta sola. Dopo un aggiornamento del gioco può succedere di nuovo.
 
@@ -54,19 +54,19 @@ La barra in alto c'è su ogni pagina:
 
 | Pulsante | Cosa fa |
 |---|---|
-| **MAPPA** | La mappa di caccia. Vedi [Mappa](Map-it). |
-| **STATISTICHE** | Il tuo diario di caccia in numeri e grafici. Vedi [Statistiche](Stats-it). |
-| **ENCICLOPEDIA** | Il codex del gioco più come funzionano trofei, branchi e altro. Vedi [Enciclopedia](Encyclopedia-it). |
-| **SALVATAGGI** | Backup e copie dei salvataggi. Vedi [Salvataggi](Saves-it). |
-| **SFIDE** | Sfide giornaliere e settimanali e le tue ricompense. Vedi [Sfide](Challenges-it). |
-| **CLASSIFICA** | Confronta la tua caccia con quella degli altri cacciatori del Toybox. Vedi [Classifica](Leaderboard-it). |
-| **IMPOSTAZIONI** | Ogni opzione. Vedi [Impostazioni](Settings-it). |
-| **AGGIORNA** | Rilegge il salvataggio (F5). Si può fare anche col gioco aperto. |
-| **NOVITÀ · v1.3.1** | Cosa è cambiato, versione per versione. Il numero è la versione che hai. |
-| **MOD NEL GIOCO** | Toybox Stats, la mod che mette il tuo registro di caccia dentro il gioco: scaricala e guarda come installarla, per Windows e per Steam Deck / Linux. |
-| **WIKI** | Apre questa wiki. |
-| **DISCORD** | Apre il Discord del Toybox nel browser. |
-| **FEEDBACK** | Manda una segnalazione di bug, una correzione, una richiesta o un'opinione. |
+| **Mappa** | La mappa di caccia. Vedi [Mappa](Map-it). |
+| **Statistiche** | Il tuo diario di caccia in numeri e grafici. Vedi [Statistiche](Stats-it). |
+| **Enciclopedia** | Il codex del gioco più come funzionano trofei, branchi e altro. Vedi [Enciclopedia](Encyclopedia-it). |
+| **Salvataggi** | Backup e copie dei salvataggi. Vedi [Salvataggi](Saves-it). |
+| **Sfide** | Sfide giornaliere e settimanali e le tue ricompense. Vedi [Sfide](Challenges-it). |
+| **Classifica** | Confronta la tua caccia con quella degli altri cacciatori del Toybox. Vedi [Classifica](Leaderboard-it). |
+| **Impostazioni** | Ogni opzione. Vedi [Impostazioni](Settings-it). |
+| **Aggiorna** | Rilegge il salvataggio (F5). Si può fare anche col gioco aperto. |
+| **Novità · v1.3.1** | Cosa è cambiato, versione per versione. Il numero è la versione che hai. |
+| **Mod nel gioco** | Toybox Stats, la mod che mette il tuo registro di caccia dentro il gioco: scaricala e guarda come installarla, per Windows e per Steam Deck / Linux. |
+| **Wiki** | Apre questa wiki. |
+| **Discord** | Apre il Discord del Toybox nel browser. |
+| **Feedback** | Manda una segnalazione di bug, una correzione, una richiesta o un'opinione. |
 | **?** | Tasti e mouse (F1). |
 | **☕** (tazzina, tutto a destra) | Sostieni il Toybox. Non sblocca e non compra niente. |
 
@@ -86,11 +86,11 @@ Quando esce una nuova versione, una finestra dice **Nuova versione: X**:
 
 Su Linux la finestra ha **SCARICA** al suo posto: prendi il file nuovo ed estrailo sopra quello vecchio. Le tue note, impostazioni e salvataggi restano.
 
-Non vuoi aspettare il prossimo avvio? **Impostazioni › Aggiornamenti › CERCA AGGIORNAMENTI** controlla subito.
+Non vuoi aspettare il prossimo avvio? **Impostazioni › Aggiornamenti › Cerca aggiornamenti** controlla subito.
 
 Dopo l'aggiornamento un messaggio dice *Aggiornato alla X.* Se qualcosa è andato storto ti dice perché, e puoi scaricare tu lo zip nuovo da [Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest).
 
-Premi **NOVITÀ** nella barra in alto per vedere cosa è cambiato.
+Premi **Novità** nella barra in alto per vedere cosa è cambiato.
 
 ## Dove vengono tenute le cose
 

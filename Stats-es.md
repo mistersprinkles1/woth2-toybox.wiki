@@ -10,7 +10,7 @@ Arriba: tu nombre de cazador, las fechas del historial y cuántas piezas tiene.
 
 ## Filtros
 
-En RESUMEN, ANIMALES, ARMAS y REGISTRO DE PIEZAS hay cuatro filtros: **Todos los mapas**, **Todas las especies**, **Todas las armas** y **Ambos sexos**. Marca lo que quieras ver. Cada valor tiene su número al lado. **Seleccionar todo** y **Borrar todo** están arriba de cada lista. Si no marcas nada, sale todo. **BORRAR** quita todos los filtros.
+En RESUMEN, ANIMALES, ARMAS y REGISTRO DE PIEZAS hay cuatro filtros: **Todos los mapas**, **Todas las especies**, **Todas las armas** y **Ambos sexos**. Marca lo que quieras ver. Cada valor tiene su número al lado. **Seleccionar todo** y **Borrar todo** están arriba de cada lista. Si no marcas nada, sale todo. **Borrar** quita todos los filtros.
 
 Cada número, gráfico y tabla de la página sigue los filtros.
 
@@ -34,7 +34,7 @@ Estos dos solo salen cuando no hay ningún filtro puesto.
 
 Las clasificaciones de caza van **E, D, C, B, A, A+, A++, S, S+, S++** (de 0–9 hasta 90–100). Un animal atropellado sale como *Animal atropellado*.
 
-**PARED DE TROFEOS**: Disparo más largo, Más pesado, Mejor trofeo (más estrellas y luego puntuación) y tus 5 Pelaje inusual y únicos más recientes. Cada ficha muestra el arma, la munición, el peso, el estado físico, la clasificación de caza, la distancia, el mapa y la fecha. **GUARDAR IMAGEN** en Disparo más largo, Más pesado y Mejor trofeo hace una imagen de la ficha para compartir.
+**PARED DE TROFEOS**: Disparo más largo, Más pesado, Mejor trofeo (más estrellas y luego puntuación) y tus 5 Pelaje inusual y únicos más recientes. Cada ficha muestra el arma, la munición, el peso, el estado físico, la clasificación de caza, la distancia, el mapa y la fecha. **Guardar imagen** en Disparo más largo, Más pesado y Mejor trofeo hace una imagen de la ficha para compartir.
 
 > **Cornamentas vendidas.** Cuando vendes una cornamenta o unos cuernos, el juego solo guarda las estrellas, no la puntuación. El Toybox muestra la puntuación más probable con un **~** delante. Manda el animal al taxidermista para guardar la puntuación real.
 
@@ -58,7 +58,7 @@ Haz clic en una especie para ver su propia página:
 - **Armas usadas** (haz clic en una para abrir esa arma), **Munición usada**, **Mapas**, **Pelajes y estados**, **Tiempo**.
 - **Mejores clasificaciones de caza** y **Piezas más pesadas**, las 10 mejores.
 
-**TODAS LAS ESPECIES** vuelve atrás.
+**Todas las especies** vuelve atrás.
 
 ## MIS TROFEOS
 
@@ -100,7 +100,7 @@ La hora de la muerte es la del reloj del juego. La fecha es cuando lo vendiste o
 
 ## DESAFÍOS
 
-Los desafíos del propio juego con sus niveles: *nivel 2 de 4*, una barra de progreso y los objetivos de cada nivel (*3 · 10 · 25 · 60*). **TODOS / PENDIENTES / HECHO** los filtra.
+Los desafíos del propio juego con sus niveles: *nivel 2 de 4*, una barra de progreso y los objetivos de cada nivel (*3 · 10 · 25 · 60*). **Todos / Pendientes / Hecho** los filtra.
 
 ## MISIONES
 

@@ -15,7 +15,7 @@ What's where:
 
 ## Maps
 
-**LAURENTIA**, **KILIMAYA** and **HQ** at the top of the side panel switch maps (or keys **1**, **2**, **3**). The Toybox opens on the map you used last. You can change that in **Settings > Open on**.
+**Laurentia**, **Kilimaya** and **HQ** at the top of the side panel switch maps (or keys **1**, **2**, **3**). The Toybox opens on the map you used last. You can change that in **Settings > Open on**.
 
 Every map has its own notes, pins and game year.
 
@@ -26,11 +26,11 @@ Every map has its own notes, pins and game year.
 | **2D** | The flat map, north up, in the game's own map colors. |
 | **3D** | The terrain with hills and valleys. Right-drag to turn and tilt. |
 | **◀ / ▶** | Hide or show the side panel (**[** key). |
-| **FIT** | Show the whole map again, north up (**F**). |
-| **ME** | Fly to where your hunter is in the save (**M**). |
-| **RULER** | Measure distances (**R**). See [Ruler](#ruler). |
+| **Fit** | Show the whole map again, north up (**F**). |
+| **Me** | Fly to where your hunter is in the save (**M**). |
+| **Ruler** | Measure distances (**R**). See [Ruler](#ruler). |
 | **YEAR · DAY** | The game year and day on this map. Click it to open the Notes page. A game year is 3 days. |
-| **+1 DAY / +1 YEAR** | Only when the map has no clock in the save yet, or with no save. Moves the year by hand so your herd members age. |
+| **+1 Day / +1 Year** | Only when the map has no clock in the save yet, or with no save. Moves the year by hand so your herd members age. |
 
 **Tab** switches 2D and 3D. **Settings > Map view** picks which one the Toybox starts in.
 
@@ -55,8 +55,8 @@ The compass turns with the 3D view. Under it, **FACING N 000°** gives the direc
 
 ![Search help](images/search-help.png)
 
-- **ALL SPECIES** and one row per animal on this map. The numbers are **herd** counts, not animals.
-- Click a species to show only its herds. Click more species to add them. Click one again to drop it. **ALL SPECIES** shows everything again.
+- **All species** and one row per animal on this map. The numbers are **herd** counts, not animals.
+- Click a species to show only its herds. Click more species to add them. Click one again to drop it. **All species** shows everything again.
 - **All regions** (not on HQ) shows only the herds that live in one region.
 - **Search species and your notes…** finds species by name and also searches everything you wrote. Matches from your notes show under **IN YOUR NOTES** and you can click them.
 
@@ -120,7 +120,7 @@ Every switch is remembered.
 | Only herds I've edited (notes, color or marks) | Only herds with something of yours on them: a color, tag, notes, comment, member or zone mark. |
 | Only herds without written notes | Hides herds you've already written notes, comments or tags on. Handy to see what you haven't scouted. |
 
-**GO TO MY NEXT IN-GAME MARKER (N)** flies to your in-game markers one by one and says how far each one is.
+**Go to my next in-game marker (n)** flies to your in-game markers one by one and says how far each one is.
 
 ## Herds on the map
 
@@ -181,7 +181,7 @@ Right-click empty ground: **Add a Toybox pin here**. On a touch screen, press an
 
 ![Ruler](images/ruler.png)
 
-1. Press **RULER** or **R**.
+1. Press **Ruler** or **R**.
 2. Click points on the map. As many as you want. The first one says START. Each point shows the distance so far.
 3. The readout says, for example: *1,835 m along the ground · 1,513 m straight · -34 m height*.
    - **along the ground:** following the hills, point to point.

@@ -14,31 +14,31 @@ Il salvataggio che il gioco caricherà: il tuo rango, i soldi e quando è stato 
 
 | Pulsante | Cosa fa |
 |---|---|
-| **FAI IL BACKUP** | Copia il salvataggio in *SaveData.bak* nella stessa cartella. Non scrive mai sopra un .bak più vecchio. Per usarlo di nuovo, chiudi il gioco e rinominalo di nuovo in *SaveData.nrgs*. |
+| **Fai il backup** | Copia il salvataggio in *SaveData.bak* nella stessa cartella. Non scrive mai sopra un .bak più vecchio. Per usarlo di nuovo, chiudi il gioco e rinominalo di nuovo in *SaveData.nrgs*. |
 | **SALVA IN "nome"** | Compare al posto di FAI IL BACKUP quando stai giocando una copia con un nome. Riscrive il salvataggio del gioco in quella copia. |
-| **SALVA CON NOME…** | Tiene il salvataggio come copia con un nome, per esempio *Giro dei wapiti*. Da lì in poi SALVA IN scrive in quella. |
-| **ESPORTA…** | Salva una copia dove vuoi, col nome fatto da data, rango e soldi. |
-| **RICOMINCIA DA ZERO…** | Elimina il salvataggio del gioco così il gioco ne inizia uno tutto nuovo. Le tue altre copie restano. Chiede due volte, e serve Steam Cloud disattivato. |
+| **Salva con nome…** | Tiene il salvataggio come copia con un nome, per esempio *Giro dei wapiti*. Da lì in poi SALVA IN scrive in quella. |
+| **Esporta…** | Salva una copia dove vuoi, col nome fatto da data, rango e soldi. |
+| **Ricomincia da zero…** | Elimina il salvataggio del gioco così il gioco ne inizia uno tutto nuovo. Le tue altre copie restano. Chiede due volte, e serve Steam Cloud disattivato. |
 
 ## Come tenere due salvataggi
 
-1. Chiudi il gioco. Premi **SALVA CON NOME…** e dai un nome al tuo salvataggio.
-2. Premi **RICOMINCIA DA ZERO…** Il salvataggio del gioco viene eliminato (la tua copia con il nome resta).
+1. Chiudi il gioco. Premi **Salva con nome…** e dai un nome al tuo salvataggio.
+2. Premi **Ricomincia da zero…** Il salvataggio del gioco viene eliminato (la tua copia con il nome resta).
 3. Avvia il gioco. Senza salvataggio ne crea uno tutto nuovo. Gioca, poi chiudi il gioco.
-4. Premi di nuovo **SALVA CON NOME…** e dai un nome al nuovo salvataggio.
-5. Per cambiare: chiudi il gioco, premi **SALVA IN "nome"** così quello che hai giocato viene tenuto, poi **CARICA** l'altro.
+4. Premi di nuovo **Salva con nome…** e dai un nome al nuovo salvataggio.
+5. Per cambiare: chiudi il gioco, premi **SALVA IN "nome"** così quello che hai giocato viene tenuto, poi **Carica** l'altro.
 
 Tieni Steam Cloud disattivato per Way of the Hunter 2 per tutto il tempo.
 
-Questi passaggi ci sono anche nell'app, sotto **▸ COME TENERE DUE SALVATAGGI** nella pagina Salvataggi.
+Questi passaggi ci sono anche nell'app, sotto **▸ Come tenere due salvataggi** nella pagina Salvataggi.
 
 ## LE TUE COPIE SALVATE
 
-In alto: **IMPORTA UN SALVATAGGIO…**, **SELEZIONA** e **PULISCI…**
+In alto: **Importa un salvataggio…**, **Seleziona** e **Pulisci…**
 
 La lista ha tre parti:
 - **I TUOI SALVATAGGI:** le copie a cui hai dato un nome, che hai rinominato o importato.
-- **▸ BACKUP AUTOMATICI (N):** le copie che il Toybox ha fatto da solo, per esempio prima di caricare un altro salvataggio. Cliccalo per aprire la lista. Raggruppate per giorno. Si vedono le 10 più recenti, **MOSTRA I N PIÙ VECCHI** mostra il resto.
+- **▸ Backup automatici (N):** le copie che il Toybox ha fatto da solo, per esempio prima di caricare un altro salvataggio. Cliccalo per aprire la lista. Raggruppate per giorno. Si vedono le 10 più recenti, **Mostra i N più vecchi** mostra il resto.
 - **TENUTO PER SEMPRE:** il salvataggio originale, se c'è. Non si può eliminare.
 
 Ogni copia mostra il suo nome (o perché è stata fatta), l'ora, il rango e i soldi, e dei contrassegni:
@@ -48,16 +48,16 @@ Ogni copia mostra il suo nome (o perché è stata fatta), l'ora, il rango e i so
 
 | Pulsante | Cosa fa |
 |---|---|
-| **CARICA** | Mette questa copia nel gioco. Quello che c'è adesso nel gioco viene prima salvato come copia, così puoi sempre tornare indietro. Poi avvia il gioco e carica il tuo salvataggio. Sulla copia che è già nel gioco il pulsante dice **NEL GIOCO** e non si può premere. Lo stesso per una copia più vecchia uguale al salvataggio del gioco. |
-| **ELIMINA** | Elimina la copia per sempre (prima chiede). |
+| **Carica** | Mette questa copia nel gioco. Quello che c'è adesso nel gioco viene prima salvato come copia, così puoi sempre tornare indietro. Poi avvia il gioco e carica il tuo salvataggio. Sulla copia che è già nel gioco il pulsante dice **Nel gioco** e non si può premere. Lo stesso per una copia più vecchia uguale al salvataggio del gioco. |
+| **Elimina** | Elimina la copia per sempre (prima chiede). |
 | **⋯ › Esporta una copia…** | Salva la copia dove vuoi. |
 | **⋯ › Rinomina…** | Le dà un nuovo nome. Le sue note vanno con lei. |
 
-**SELEZIONA** mette una casella su ogni copia, così puoi usare **ESPORTA…** o **ELIMINA** su più copie insieme. **TUTTI** le spunta tutte.
+**Seleziona** mette una casella su ogni copia, così puoi usare **Esporta…** o **Elimina** su più copie insieme. **Tutti** le spunta tutte.
 
-**IMPORTA UN SALVATAGGIO…** sceglie un file di salvataggio (.nrgs o .bak) e lo mette nel gioco. **Questo scrive sopra il salvataggio del tuo gioco senza backup.** Usa prima FAI IL BACKUP o ESPORTA se vuoi tenerlo.
+**Importa un salvataggio…** sceglie un file di salvataggio (.nrgs o .bak) e lo mette nel gioco. **Questo scrive sopra il salvataggio del tuo gioco senza backup.** Usa prima FAI IL BACKUP o ESPORTA se vuoi tenerlo.
 
-**PULISCI…** elimina i backup automatici più vecchi e tiene i 20 più recenti. Non elimina mai una copia che hai fatto, rinominato o importato, l'originale o quella nel gioco.
+**Pulisci…** elimina i backup automatici più vecchi e tiene i 20 più recenti. Non elimina mai una copia che hai fatto, rinominato o importato, l'originale o quella nel gioco.
 
 Le copie vengono tenute in `%LOCALAPPDATA%\woth2-toybox\backups`.
 

@@ -8,7 +8,7 @@ De nouvelles chasses à faire chaque jour et chaque semaine. Chaque chasseur du 
 
 En haut, il y a ton rang (comme **CHASSEUR · DÉBUTANT**), tes points, combien de points il te faut pour le rang suivant, et tes jours d'affilée.
 
-Trois vues : **AUJOURD'HUI**, **DE LA SEMAINE** et **RÉCOMPENSES**.
+Trois vues : **Aujourd'hui**, **De la semaine** et **Récompenses**.
 
 ## AUJOURD'HUI
 
@@ -84,7 +84,7 @@ Chaque carte a une histoire racontée par un personnage du jeu et les règles en
 
 - Facile a 1 règle en plus, Moyen 2, Difficile 3 : sexe, distance ou poids.
 - Tout prélèvement qui correspond pendant la semaine compte.
-- **VOIR SUR LA CARTE** ne montre que les troupeaux de cet animal. **ALLER SUR CETTE CARTE** change de carte.
+- **Voir sur la carte** ne montre que les troupeaux de cet animal. **Aller sur cette carte** change de carte.
 - **LA SEMAINE DERNIÈRE** montre les trois de la semaine dernière et si tu les as eus.
 
 ## RÉCOMPENSES
@@ -175,7 +175,7 @@ Ton titre s'affiche après ton rang sur cette page et dans les classements.
 
 ## Avec une sauvegarde
 
-Le jeu écrit les nouvelles chasses dans la sauvegarde quand il sauvegarde. Le Toybox les lit tout seul (ou clique sur **RELIRE LA SAUVEGARDE** en bas). Un défi terminé reste terminé.
+Le jeu écrit les nouvelles chasses dans la sauvegarde quand il sauvegarde. Le Toybox les lit tout seul (ou clique sur **Relire la sauvegarde** en bas). Un défi terminé reste terminé.
 
 Les défis comptent les prélèvements à partir du moment où le Toybox a lu ton journal de chasse pour la première fois sur cette page.
 

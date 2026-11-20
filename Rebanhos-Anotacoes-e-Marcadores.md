@@ -17,17 +17,17 @@ Clique duas vezes num rebanho, ou clique com o botão direito nele, e a ficha ab
 - **encontrados:** quantos deles você já achou no jogo.
 - **de distância:** a que distância está do seu caçador.
 - **região:** em qual região ele vive.
-- No site também tem **COMPARTILHAR**: copia um link que abre o Toybox direto neste rebanho.
+- No site também tem **Compartilhar**: copia um link que abre o Toybox direto neste rebanho.
 
 ### Suas anotações
 
 **Cores.** Toque numa das 16 cores e o ícone do rebanho no mapa fica dessa cor. **✕** tira a cor. Em **SUAS CORES**, o **+** cria sua própria cor com uma roda de cores ou um #código. Você pode guardar 16 cores suas. Clique com o botão direito numa (ou no ✕ dela) para tirar. Rebanhos e marcadores que já usam ela continuam com ela.
 
-**Caixa de anotações.** *Anotações deste rebanho: onde deitam, quando bebem, o grandão…* Salva enquanto você digita. **SALVAR ANOTAÇÕES** também salva qualquer comentário ou anotação de membro que você digitou mas ainda não adicionou.
+**Caixa de anotações.** *Anotações deste rebanho: onde deitam, quando bebem, o grandão…* Salva enquanto você digita. **Salvar anotações** também salva qualquer comentário ou anotação de membro que você digitou mas ainda não adicionou.
 
 **Etiquetas.** Toque para ligar ou desligar: **Troféu, Raro, Atípico, Grandão, De olho, Coletar logo, Deixar em paz, Esgotado**. As etiquetas aparecem na sua lista de anotações e a busca acha elas.
 
-**Comentários com data.** Digite em *Adicionar um comentário com data…* e clique em **ADICIONAR** (ou Enter). Cada comentário ganha o ano, o dia e a hora do jogo, tipo *Ano 17 · Dia 2 · 08:43*. Os 3 mais novos aparecem. *▸ N comentários antigos* mostra o resto. **✎** edita um, **✕** apaga.
+**Comentários com data.** Digite em *Adicionar um comentário com data…* e clique em **Adicionar** (ou Enter). Cada comentário ganha o ano, o dia e a hora do jogo, tipo *Ano 17 · Dia 2 · 08:43*. Os 3 mais novos aparecem. *▸ N comentários antigos* mostra o resto. **✎** edita um, **✕** apaga.
 
 ### Membros do rebanho
 
@@ -39,20 +39,20 @@ Acompanhe os animais que você viu neste rebanho.
   - **Vermelho:** está no último ano.
   - **Dourado:** pelagem rara ou 4 estrelas ou mais.
 - Toque nas 5 estrelas do lado para dar estrelas. Toque na mesma estrela de novo para 0. Fêmeas das espécies em que a fêmea nunca ganha estrelas de troféu (veado-galheiro, veado-mula, alce, cervo-canadense, bisão, cudo, antilocapra, impala) não têm estrelas.
-- Embaixo de cada membro: uma caixa de anotação com **ADICIONAR**, e **LEMBRAR**. LEMBRAR avisa quando ele chega no último ano (veja [Página COLETAS](#página-coletas)). Precisa de uma idade antes.
+- Embaixo de cada membro: uma caixa de anotação com **Adicionar**, e **Lembrar**. LEMBRAR avisa quando ele chega no último ano (veja [Página COLETAS](#página-coletas)). Precisa de uma idade antes.
 - Quando um rebanho tem 4 membros ou mais, aparece uma caixa de busca: *Buscar neste rebanho: condicionamento, idade, uma palavra…* Um número acha condicionamento com diferença de até 2.
 
 Toque num membro para abrir o editor dele:
 - **Sexo**, **Idade** (com − e +), **Condicionamento** (0 a 100, como o Sentido de caçador mostra), estrelas de **Troféu**, **Pelagem** (Normal, Albino, Leucístico, Melanístico, Eritrístico, Malhado). Do lado da idade aparece quantos anos o animal ainda tem, tipo *anos · faltam 3 (Ano 20)*, ou *anos · último ano dele*.
 - **Me lembrar no último ano dele**.
 - *Uma anotação (opcional): galhada, mancando, onde você viu…*
-- **SALVAR** ou **CANCELAR**.
+- **Salvar** ou **Cancelar**.
 - Os comentários dele e as últimas mudanças, tipo *condicionamento 80% → 85%*.
-- **COLETADO**, **MORREU** ou **ARQUIVAR** mandam ele para o arquivo. **EXCLUIR** apaga de vez (pergunta antes).
+- **Coletado**, **Morreu** ou **Arquivar** mandam ele para o arquivo. **Excluir** apaga de vez (pergunta antes).
 
-**▸ ARQUIVO** guarda os membros que você coletou, que morreram ou que você arquivou. Clique num para ler. O menu **⋯** dele coloca ele **De volta ao rebanho** ou apaga de vez.
+**▸ Arquivo** guarda os membros que você coletou, que morreram ou que você arquivou. Clique num para ler. O menu **⋯** dele coloca ele **De volta ao rebanho** ou apaga de vez.
 
-**LIMPAR TODAS AS ANOTAÇÕES DESTE REBANHO…** apaga a cor, as anotações, os comentários, os membros, as estrelas e as marcas de local deste rebanho. Pergunta antes.
+**Limpar todas as anotações deste rebanho…** apaga a cor, as anotações, os comentários, os membros, as estrelas e as marcas de local deste rebanho. Pergunta antes.
 
 ### Agora
 
@@ -95,8 +95,8 @@ Clique direito no chão vazio do mapa › **Adicionar um marcador do Toybox aqui
 - **Cor**, as mesmas dos rebanhos.
 - **Anotações**: *Qualquer coisa: o que você viu, quando, vento, para onde foram…*
 - A que distância está de você e quando você colocou.
-- **MOVER…** e depois clique no lugar novo (Esc cancela).
-- **EXCLUIR** apaga na hora.
+- **Mover…** e depois clique no lugar novo (Esc cancela).
+- **Excluir** apaga na hora.
 - **Salvar** ou **Cancelar**.
 
 Clique num marcador no mapa para abrir de novo. Os marcadores ficam só no Toybox. O jogo nunca vê eles.
@@ -105,15 +105,15 @@ Clique num marcador no mapa para abrir de novo. Os marcadores ficam só no Toybo
 
 A página ANOTAÇÕES à esquerda lista tudo que você escreveu neste mapa.
 
-- **ANO · DIA** no topo. **◀ DESFAZER** volta a última vez que seus membros ficaram um ano mais velhos (até 5 vezes).
-- Quando não tem relógio do jogo (sem save, ou num mapa em que você ainda não jogou): **✎** acerta o ano e o dia na mão, **PRÓXIMO DIA ▶** e **PRÓXIMO ANO ▶** passam o tempo.
+- **ANO · DIA** no topo. **◀ Desfazer** volta a última vez que seus membros ficaram um ano mais velhos (até 5 vezes).
+- Quando não tem relógio do jogo (sem save, ou num mapa em que você ainda não jogou): **✎** acerta o ano e o dia na mão, **Próximo dia ▶** e **Próximo ano ▶** passam o tempo.
 - **Buscar nas anotações: albino, 4 estrelas, cond acima de 80…** usa a mesma busca da [página ESPÉCIE](Mapa#o-que-a-busca-entende).
 - Filtros: **Tudo, Rebanhos, Animais, Marcadores, Lembretes, ★ 4+, Raro, Atípico, Último ano, Sem idade / cond.**, e mais suas outras etiquetas.
 - **Ordem:** Mais perto, Mais estrelas, Melhor condicionamento, Mais velhos, Último ano primeiro, Mais recentes, A–Z.
 - Clique num rebanho para ir até ele e abrir a ficha. Clique num animal para abrir ele no rebanho. Clique num marcador para abrir. O **✕** do lado de um marcador apaga ele na hora.
-- **LIMPAR N REGISTROS ANTIGOS…** tira os membros que foram coletados, morreram ou foram arquivados há 3 anos ou mais.
-- **EXPORTAR…** salva todas as suas anotações num arquivo. **IMPORTAR…** adiciona anotações de um arquivo. Nada do que você tem é apagado.
-- **LIMPAR…** apaga as anotações deste mapa. Escolha **ANOTAÇÕES DE REBANHO E MARCADORES**, **SÓ ANOTAÇÕES DE REBANHO** ou **SÓ MARCADORES**. Ele pergunta mais uma vez e não dá para desfazer, então exporte antes se quiser uma cópia. Seu save não é mexido.
+- **Limpar N registros antigos…** tira os membros que foram coletados, morreram ou foram arquivados há 3 anos ou mais.
+- **Exportar…** salva todas as suas anotações num arquivo. **Importar…** adiciona anotações de um arquivo. Nada do que você tem é apagado.
+- **Limpar…** apaga as anotações deste mapa. Escolha **Anotações de rebanho e marcadores**, **Só anotações de rebanho** ou **Só marcadores**. Ele pergunta mais uma vez e não dá para desfazer, então exporte antes se quiser uma cópia. Seu save não é mexido.
 
 Para um backup completo com seus ajustes também, use **Ajustes › Seus dados**. Para ter suas anotações em mais de um PC ou celular, use o [Save na nuvem](Ajustes#save-na-nuvem).
 
@@ -125,7 +125,7 @@ Para um backup completo com seus ajustes também, use **Ajustes › Seus dados**
 - **PRÓXIMOS:** membros em que você marcou Lembrar, por ano, tipo *Ano 18 (daqui a 1 ano) · A ♀ · 24 anos · leucístico · cond. 78.7%*.
 - Clique num para ir até o rebanho dele.
 
-Quando um membro com lembrete chega no último ano, aparece uma janela **Ano de coleta** com um botão **IR** para cada um.
+Quando um membro com lembrete chega no último ano, aparece uma janela **Ano de coleta** com um botão **Ir** para cada um.
 
 ## O ano do jogo
 
@@ -133,7 +133,7 @@ Um ano do jogo tem **3 dias**. O jogo envelhece todos os animais à meia-noite d
 
 **Com save**, o ano segue o relógio do save em cada mapa. Quando começa um ano novo no jogo, todo membro do rebanho a que você deu uma idade fica um ano mais velho sozinho: *Ano 18 no jogo · 6 membros do rebanho ficaram um ano mais velhos*. Carregar um save mais antigo nunca envelhece ninguém duas vezes.
 
-**Sem relógio**, você passa o tempo na mão com **+1 DIA / +1 ANO** (barra de ferramentas) ou **PRÓXIMO DIA / PRÓXIMO ANO** (página ANOTAÇÕES).
+**Sem relógio**, você passa o tempo na mão com **+1 Dia / +1 Ano** (barra de ferramentas) ou **Próximo dia / Próximo ano** (página ANOTAÇÕES).
 
 - Só membros com idade envelhecem.
 - Um membro que passa da idade máxima da espécie fica marcado como *morreu de velhice* e vai para o arquivo.

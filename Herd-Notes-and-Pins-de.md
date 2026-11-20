@@ -17,17 +17,17 @@ Klick zweimal auf eine Herde oder mach einen Rechtsklick darauf, dann öffnet si
 - **gefunden:** wie viele davon du im Spiel gefunden hast.
 - **entfernt:** wie weit sie von deinem Jäger weg ist.
 - **Region:** in welcher Region sie lebt.
-- Auf der Website gibt es auch **TEILEN**: Das kopiert einen Link, der die Toybox direkt bei dieser Herde öffnet.
+- Auf der Website gibt es auch **Teilen**: Das kopiert einen Link, der die Toybox direkt bei dieser Herde öffnet.
 
 ### Deine Notizen
 
 **Farben.** Tipp auf eine der 16 Farben, und das Symbol der Herde auf der Karte nimmt diese Farbe an. **✕** nimmt die Farbe wieder weg. Unter **DEINE FARBEN** macht das **+** eine eigene Farbe mit einem Farbrad oder einem #Code. Du kannst 16 eigene behalten. Rechtsklick auf eine (oder auf ihr ✕) entfernt sie. Herden und Pins, die sie schon nutzen, behalten sie.
 
-**Notizfeld.** *Notizen zu dieser Herde: wo sie ruhen, wann sie trinken, der Große …* Es speichert beim Tippen. **NOTIZEN SPEICHERN** speichert auch jeden Kommentar und jede Tier-Notiz, die du getippt, aber noch nicht hinzugefügt hast.
+**Notizfeld.** *Notizen zu dieser Herde: wo sie ruhen, wann sie trinken, der Große …* Es speichert beim Tippen. **Notizen speichern** speichert auch jeden Kommentar und jede Tier-Notiz, die du getippt, aber noch nicht hinzugefügt hast.
 
 **Tags.** Tippen zum Ein- oder Ausschalten: **Trophäe, Selten, Untypisch, Großer Brocken, Im Blick, Bald erlegen, In Ruhe lassen, Leergejagt**. Tags tauchen in deiner Notizliste auf, und die Suche findet sie.
 
-**Kommentare mit Datum.** Tipp in *Einen Kommentar mit Datum hinzufügen …* und drück **HINZUFÜGEN** (oder Enter). Jeder Kommentar bekommt Spieljahr, Tag und Uhrzeit, z. B. *Jahr 17 · Tag 2 · 08:43*. Die neuesten 3 werden gezeigt. *▸ N ältere Kommentare* zeigt den Rest. **✎** bearbeitet einen, **✕** löscht ihn.
+**Kommentare mit Datum.** Tipp in *Einen Kommentar mit Datum hinzufügen …* und drück **Hinzufügen** (oder Enter). Jeder Kommentar bekommt Spieljahr, Tag und Uhrzeit, z. B. *Jahr 17 · Tag 2 · 08:43*. Die neuesten 3 werden gezeigt. *▸ N ältere Kommentare* zeigt den Rest. **✎** bearbeitet einen, **✕** löscht ihn.
 
 ### Herdentiere
 
@@ -39,20 +39,20 @@ Behalte die Tiere im Blick, die du in dieser Herde gesehen hast.
   - **Rot:** Es ist in seinem letzten Jahr.
   - **Gold:** seltenes Fell oder 4 Sterne oder mehr.
 - Tipp auf die 5 Sterne daneben, um ihm Sterne zu geben. Tipp noch mal auf denselben Stern für 0. Weibchen von Arten, deren Weibchen nie Trophäensterne bekommen (Weißwedelhirsch, Maultierhirsch, Elch, Wapiti, Bison, Kudu, Gabelbock, Impala), haben keine Sterne.
-- Unter jedem Tier: ein Notizfeld mit **HINZUFÜGEN**, und **ERINNERN**. ERINNERN sagt dir Bescheid, wenn es sein letztes Jahr erreicht (siehe [Seite ERLEGUNGEN](#seite-erlegungen)). Dafür braucht es erst ein Alter.
+- Unter jedem Tier: ein Notizfeld mit **Hinzufügen**, und **Erinnern**. ERINNERN sagt dir Bescheid, wenn es sein letztes Jahr erreicht (siehe [Seite ERLEGUNGEN](#seite-erlegungen)). Dafür braucht es erst ein Alter.
 - Sobald eine Herde 4 oder mehr Tiere hat, bekommst du ein Suchfeld: *In dieser Herde suchen: Fitness, Alter, ein Wort …* Eine Zahl findet Fitness auf 2 genau.
 
 Tipp auf ein Tier, um es zu bearbeiten:
 - **Geschlecht**, **Alter** (mit − und +), **Fitness** (0 bis 100, so wie das Jagdgespür sie zeigt), **Trophäe**-Sterne, **Fell** (Normal, Albinistisch, Leuzistisch, Melanistisch, Erythristisch, Scheckig). Neben dem Alter steht, wie viele Jahre das Tier noch hat, z. B. *Jahre · noch 3 (Jahr 20)* oder *Jahre · sein letztes Jahr*.
 - **Im letzten Jahr erinnern**.
 - *Eine Notiz dazu (optional): Geweih, Hinken, wo du es gesehen hast …*
-- **SPEICHERN** oder **ABBRECHEN**.
+- **Speichern** oder **Abbrechen**.
 - Seine Kommentare und die letzten Änderungen, z. B. *Fitness 80 % → 85 %*.
-- **ERLEGT**, **VERENDET** oder **ARCHIVIEREN** schieben es ins Archiv. **LÖSCHEN** entfernt es für immer (es fragt vorher).
+- **Erlegt**, **Verendet** oder **Archivieren** schieben es ins Archiv. **Löschen** entfernt es für immer (es fragt vorher).
 
-**▸ ARCHIV** enthält Tiere, die du erlegt hast, die verendet sind oder die du archiviert hast. Klick eins an, um es zu lesen. Sein Menü **⋯** holt es **Zurück in die Herde** oder löscht es für immer.
+**▸ Archiv** enthält Tiere, die du erlegt hast, die verendet sind oder die du archiviert hast. Klick eins an, um es zu lesen. Sein Menü **⋯** holt es **Zurück in die Herde** oder löscht es für immer.
 
-**ALLE NOTIZEN ZU DIESER HERDE LÖSCHEN …** löscht Farbe, Notizen, Kommentare, Tiere, Sterne und Zonenmarkierungen dieser Herde. Es fragt vorher.
+**Alle Notizen zu dieser Herde löschen…** löscht Farbe, Notizen, Kommentare, Tiere, Sterne und Zonenmarkierungen dieser Herde. Es fragt vorher.
 
 ### Gerade jetzt
 
@@ -95,8 +95,8 @@ Rechtsklick auf leeren Boden auf der Karte › **Toybox-Pin hier setzen** (am Ha
 - **Farbe**, dieselben wie bei Herden.
 - **Notizen**: *Alles Mögliche: was du gesehen hast, wann, Wind, wohin sie gezogen sind …*
 - Wie weit er von dir weg ist und wann du ihn gesetzt hast.
-- **VERSCHIEBEN…**, dann klick auf die neue Stelle (Esc bricht ab).
-- **LÖSCHEN** entfernt ihn sofort.
+- **Verschieben…**, dann klick auf die neue Stelle (Esc bricht ab).
+- **Löschen** entfernt ihn sofort.
 - **Speichern** oder **Abbrechen**.
 
 Klick auf einen Pin auf der Karte, um ihn wieder zu öffnen. Pins gibt es nur in der Toybox. Das Spiel sieht sie nie.
@@ -105,15 +105,15 @@ Klick auf einen Pin auf der Karte, um ihn wieder zu öffnen. Pins gibt es nur in
 
 Die Seite NOTIZEN links listet alles auf, was du auf dieser Karte geschrieben hast.
 
-- Oben **JAHR · TAG**. **◀ RÜCKGÄNGIG** nimmt das letzte Mal zurück, als deine Tiere ein Jahr älter wurden (bis zu 5 Mal).
-- Wenn es keine Spieluhr gibt (kein Spielstand oder eine Karte, auf der du noch nicht gespielt hast): **✎** stellt Jahr und Tag von Hand ein, **NÄCHSTER TAG ▶** und **NÄCHSTES JAHR ▶** lassen die Zeit weiterlaufen.
+- Oben **JAHR · TAG**. **◀ Rückgängig** nimmt das letzte Mal zurück, als deine Tiere ein Jahr älter wurden (bis zu 5 Mal).
+- Wenn es keine Spieluhr gibt (kein Spielstand oder eine Karte, auf der du noch nicht gespielt hast): **✎** stellt Jahr und Tag von Hand ein, **Nächster Tag ▶** und **Nächstes Jahr ▶** lassen die Zeit weiterlaufen.
 - **Notizen durchsuchen: albinistisch, 4 Sterne, fit > 80…** nutzt dieselbe Suche wie die [Seite ARTEN](Map-de#was-die-suche-versteht).
 - Filter-Chips: **Alle, Herden, Tiere, Pins, Erinnerungen, ★ 4+, Selten, Untypisch, Letztes Jahr, Kein Alter / Fitness**, dazu deine anderen Tags.
 - **Sortieren:** Am nächsten, Beste Sterne, Fittester, Älteste, Letztes Jahr zuerst, Neueste, A–Z.
 - Klick auf eine Herde, um dorthin zu fliegen und ihre Karte zu öffnen. Klick auf ein Tier, um es in seiner Herde zu öffnen. Klick auf einen Pin, um ihn zu öffnen. Das **✕** neben einem Pin löscht ihn sofort.
-- **N ALTE EINTRÄGE LÖSCHEN…** entfernt Tiere, die vor 3 oder mehr Jahren erlegt wurden, verendet sind oder archiviert wurden.
-- **EXPORTIEREN…** speichert alle deine Notizen in eine Datei. **IMPORTIEREN…** fügt Notizen aus einer Datei hinzu. Nichts, was du schon hast, wird entfernt.
-- **LEEREN…** löscht die Notizen dieser Karte. Wähl **HERDENNOTIZEN UND PINS**, **NUR HERDENNOTIZEN** oder **NUR PINS**. Es fragt noch einmal nach, und es lässt sich nicht rückgängig machen, also exportier vorher, wenn du eine Kopie willst. Dein Spielstand wird nicht angefasst.
+- **N Alte einträge löschen…** entfernt Tiere, die vor 3 oder mehr Jahren erlegt wurden, verendet sind oder archiviert wurden.
+- **Exportieren…** speichert alle deine Notizen in eine Datei. **Importieren…** fügt Notizen aus einer Datei hinzu. Nichts, was du schon hast, wird entfernt.
+- **Leeren…** löscht die Notizen dieser Karte. Wähl **Herdennotizen und Pins**, **Nur Herdennotizen** oder **Nur Pins**. Es fragt noch einmal nach, und es lässt sich nicht rückgängig machen, also exportier vorher, wenn du eine Kopie willst. Dein Spielstand wird nicht angefasst.
 
 Für ein komplettes Backup mit deinen Einstellungen nimm **Einstellungen › Deine Daten**. Um deine Notizen auf mehr als einem PC oder Handy zu haben, nimm den [Cloud-Speicher](Settings-de#cloud-speicher).
 
@@ -125,7 +125,7 @@ Für ein komplettes Backup mit deinen Einstellungen nimm **Einstellungen › Dei
 - **DEMNÄCHST:** Tiere, bei denen du Erinnern angetippt hast, nach Jahr, z. B. *Jahr 18 (in 1 Jahr) · A ♀ · 24 J. · leuzistisch · fit 78,7 %*.
 - Klick eins an, um zu seiner Herde zu gehen.
 
-Wenn ein Tier mit Erinnerung sein letztes Jahr erreicht, springt ein Fenster **Erlegungsjahr** auf, mit einem Button **LOS** für jedes.
+Wenn ein Tier mit Erinnerung sein letztes Jahr erreicht, springt ein Fenster **Erlegungsjahr** auf, mit einem Button **Los** für jedes.
 
 ## Das Spieljahr
 
@@ -133,7 +133,7 @@ Ein Spieljahr hat **3 Tage**. Das Spiel lässt jedes Tier um Mitternacht nach Ta
 
 **Mit Spielstand** folgt das Jahr auf jeder Karte der Uhr im Spielstand. Wenn im Spiel ein neues Jahr anfängt, wird jedes Herdentier, dem du ein Alter gegeben hast, von selbst ein Jahr älter: *Jahr 18 im Spiel · 6 Herdentiere ein Jahr älter*. Lädst du einen älteren Spielstand, altert nie jemand doppelt.
 
-**Ohne Uhr** stellst du die Zeit selbst weiter, mit **+1 TAG / +1 JAHR** (Werkzeugleiste) oder **NÄCHSTER TAG / NÄCHSTES JAHR** (Seite Notizen).
+**Ohne Uhr** stellst du die Zeit selbst weiter, mit **+1 Tag / +1 Jahr** (Werkzeugleiste) oder **Nächster Tag / Nächstes Jahr** (Seite Notizen).
 
 - Nur Tiere mit Alter werden älter.
 - Ein Tier, das über das höchste Alter seiner Art hinaus ist, wird als *an Altersschwäche gestorben* markiert und kommt ins Archiv.

@@ -18,7 +18,7 @@ Il codex del gioco più come funzionano trofei, stelle, invecchiamento e branchi
 
 ![Copertura degli spoiler](images/enc-spoiler.png)
 
-Le pagine su come funziona il gioco dietro le quinte sono sfocate: **SPOILER · MECCANICHE DI GIOCO · Clicca per mostrare**. Un clic la mostra finché non chiudi l'app. Sulle pagine degli animali sono coperte solo alcune parti (Sensi, Posto migliore, Trofeo, Manti rari, Gestione dei branchi).
+Le pagine su come funziona il gioco dietro le quinte sono sfocate: **Spoiler · meccaniche di gioco · Clicca per mostrare**. Un clic la mostra finché non chiudi l'app. Sulle pagine degli animali sono coperte solo alcune parti (Sensi, Posto migliore, Trofeo, Manti rari, Gestione dei branchi).
 
 Non vuoi la sfocatura? **Impostazioni › Spoiler › Mostra sempre**.
 

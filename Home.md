@@ -42,6 +42,6 @@ It never changes your game. It only reads your save.
 
 ## Found a bug or want something added?
 
-Press **FEEDBACK** in the top bar (or **Settings > Send feedback**). It shows up on the [Issues page](https://github.com/mistersprinkles1/woth2-toybox/issues).
+Press **Feedback** in the top bar (or **Settings > Send feedback**). It shows up on the [Issues page](https://github.com/mistersprinkles1/woth2-toybox/issues).
 
-Come talk hunting, ask questions or share ideas on the [Toybox Discord](https://discord.gg/vCsrD4AVef) (the **DISCORD** button in the top bar, or **Settings > Help > JOIN THE DISCORD**).
+Come talk hunting, ask questions or share ideas on the [Toybox Discord](https://discord.gg/vCsrD4AVef) (the **Discord** button in the top bar, or **Settings > Help > Join the discord**).

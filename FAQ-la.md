@@ -9,13 +9,13 @@ No. El mapa, las notas, las estadísticas, los desafíos y el ranking solo leen 
 Sí. Déjalo abierto en una segunda pantalla. Lee la partida nueva cada vez que el juego guarda. CARGAR, IMPORTAR UNA PARTIDA y EMPEZAR DE CERO esperan a que cierres el juego.
 
 ### Mi presa nueva no aparece.
-El juego solo escribe las cacerías en la partida cuando guarda. Guarda en el juego (o espera a que guarde) y después presiona **RECARGAR** (F5). En el sitio web, vuelve a importar tu partida.
+El juego solo escribe las cacerías en la partida cuando guarda. Guarda en el juego (o espera a que guarde) y después presiona **Recargar** (F5). En el sitio web, vuelve a importar tu partida.
 
 ### "No se encontró ningún archivo de guardado"
-Elige tu partida con **ELEGIR MI ARCHIVO DE GUARDADO…** Está en `%LOCALAPPDATA%\WOTH2\Saved\SaveGames\Account_<number>\SaveData.nrgs`. ¿Juegas en consola? Presiona **JUEGO EN CONSOLA**.
+Elige tu partida con **Elegir mi archivo de guardado…** Está en `%LOCALAPPDATA%\WOTH2\Saved\SaveGames\Account_<number>\SaveData.nrgs`. ¿Juegas en consola? Presiona **Juego en consola**.
 
 ### "¿Dónde está el juego?"
-Presiona **BUSCAR LA CARPETA DEL JUEGO** y elige la carpeta que se llama "Way of the Hunter 2". En Steam: clic derecho en el juego › Administrar › Explorar archivos locales para ver dónde está.
+Presiona **Buscar la carpeta del juego** y elige la carpeta que se llama "Way of the Hunter 2". En Steam: clic derecho en el juego › Administrar › Explorar archivos locales para ver dónde está.
 
 ### La primera carga de un mapa es lenta.
 La primera vez en cada mapa lee los archivos del juego. Después es rápido. Después de una actualización del juego los vuelve a leer una vez.
@@ -37,7 +37,7 @@ No encontraste ese punto en el juego. Para verlo en el mapa, enciende **CAPAS �
 
 ### Faltan manadas en el mapa.
 - **CAPAS › Manadas sin descubrir** está apagado, así que las manadas que no encontraste están ocultas.
-- Hay un filtro de especies puesto. Presiona **TODAS LAS ESPECIES**.
+- Hay un filtro de especies puesto. Presiona **Todas las especies**.
 - Está encendido **Solo manadas que edité (notas, color o marcas)** o **Solo manadas sin notas escritas**.
 - Hay una región elegida. Vuelve a ponerla en **Todas las regiones**.
 
@@ -51,16 +51,16 @@ El punto es real. El juego pone sus señales (echaderos, lugares de comida y de 
 Todas las manadas del mapa están en el juego. Una manada solo aparece en el mapa del juego cuando encuentras uno de sus puntos de necesidad. Cada manada tiene sus propios puntos de alimentación, hidratación y descanso, y pueden estar lejos del ícono de la manada. Una manada tiene 3 de cada tipo pero solo usa 1 de cada uno. Se pasa a los otros 2 solo cuando la cazan mucho ahí. Haz clic en la manada para ver los 9. Los que no encontraste salen cuando enciendes **CAPAS › Puntos de necesidad que no encontré**, en un color más oscuro. Con tu partida cargada, los puntos que la manada usa de verdad se dibujan más grandes. Revisa los tres tipos, no solo el agua.
 
 ### Se borraron mis notas en el sitio web.
-Se borraron los datos del navegador. Si tenías el guardado en la nube activado, escribe tu código en **Ajustes › Guardado en la nube › TENGO UN CÓDIGO…** para recuperarlas. Activa el guardado en la nube para que no vuelva a pasar.
+Se borraron los datos del navegador. Si tenías el guardado en la nube activado, escribe tu código en **Ajustes › Guardado en la nube › Tengo un código…** para recuperarlas. Activa el guardado en la nube para que no vuelva a pasar.
 
 ### ¿Cómo paso mis notas a otra computadora o al celular?
-**Ajustes › Guardado en la nube**, o **Ajustes › Tu información › EXPORTAR MIS DATOS** y lo importas en el otro.
+**Ajustes › Guardado en la nube**, o **Ajustes › Tu información › Exportar mis datos** y lo importas en el otro.
 
 ### ¿Por qué no se marcan mis desafíos?
 Para los diarios solo cuentan las presas de ese mapa y de ese día (UTC). Primero el juego tiene que guardar. Los desafíos cuentan las presas desde que el Toybox leyó tu bitácora de caza por primera vez en la página Desafíos.
 
 ### ¿La información es oficial?
-No. El Toybox es una herramienta no oficial hecha por fans, no está hecha por THQ Nordic ni por Nine Rocks Games ni tiene relación con ellos. Todo lo que trae puede estar mal o quedar viejo después de una actualización del juego. ¿Ves algo mal? Envía una **Corrección** con **COMENTARIOS**.
+No. El Toybox es una herramienta no oficial hecha por fans, no está hecha por THQ Nordic ni por Nine Rocks Games ni tiene relación con ellos. Todo lo que trae puede estar mal o quedar viejo después de una actualización del juego. ¿Ves algo mal? Envía una **Corrección** con **Comentarios**.
 
 ### ¿Cuesta algo?
 No. Es gratis. Si quieres apoyar el proyecto, me puedes [invitar un café](https://buymeacoffee.com/thebaadgoaty).
@@ -69,4 +69,4 @@ No. Es gratis. Si quieres apoyar el proyecto, me puedes [invitar un café](https
 Sí. La app tiene una descarga para Linux en la [página de Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest). Te avisa cuando sale una versión nueva. El sitio web funciona en cualquier cosa con navegador.
 
 ### ¿Cómo reporto un error?
-**COMENTARIOS** en la barra de arriba, o **Ajustes › Enviar comentarios**. Di qué pasó, en qué hiciste clic y qué esperabas. Aparece en la [página de Issues](https://github.com/mistersprinkles1/woth2-toybox/issues).
+**Comentarios** en la barra de arriba, o **Ajustes › Enviar comentarios**. Di qué pasó, en qué hiciste clic y qué esperabas. Aparece en la [página de Issues](https://github.com/mistersprinkles1/woth2-toybox/issues).

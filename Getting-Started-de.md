@@ -25,7 +25,7 @@ Sie läuft auch mit eingeschalteter intelligenter App-Steuerung (Smart App Contr
 
 ## Erster Start
 
-**1. Der Hinweis.** Ein großer Hinweis sagt dir, dass die Toybox ein inoffizielles Fan-Tool ist. Drück **VERSTANDEN**. Er kommt bei jedem Start, bis du **Nicht mehr anzeigen** ankreuzt. Zurückholen kannst du ihn mit **Einstellungen › HINWEIS WIEDER ZEIGEN**. **DEM DISCORD BEITRETEN** im Hinweis öffnet den Toybox-Discord im Browser. Der Hinweis bleibt offen.
+**1. Der Hinweis.** Ein großer Hinweis sagt dir, dass die Toybox ein inoffizielles Fan-Tool ist. Drück **Verstanden**. Er kommt bei jedem Start, bis du **Nicht mehr anzeigen** ankreuzt. Zurückholen kannst du ihn mit **Einstellungen › Hinweis wieder zeigen**. **DEM DISCORD BEITRETEN** im Hinweis öffnet den Toybox-Discord im Browser. Der Hinweis bleibt offen.
 
 ![Hinweis beim Start](images/notice.png)
 
@@ -38,11 +38,11 @@ Sie läuft auch mit eingeschalteter intelligenter App-Steuerung (Smart App Contr
 Spielen mehrere Steam-Konten auf dem PC, nimmt sie den Spielstand des Kontos, das gerade bei Steam angemeldet ist.
 
 Findet sie keinen Spielstand, kommt **Keine Spielstanddatei gefunden** mit drei Buttons:
-- **MEINE SPIELSTANDDATEI WÄHLEN…** such dir einen Spielstand von woanders aus (.nrgs oder .bak).
-- **ICH SPIELE AUF KONSOLE** nutze sie ohne Spielstand: die ganze Karte, jede Herde und Bedürfniszone, deine Notizen und die Enzyklopädie.
-- **NOCH MAL VERSUCHEN** noch mal suchen.
+- **Meine Spielstanddatei wählen…** such dir einen Spielstand von woanders aus (.nrgs oder .bak).
+- **Ich spiele auf Konsole** nutze sie ohne Spielstand: die ganze Karte, jede Herde und Bedürfniszone, deine Notizen und die Enzyklopädie.
+- **Noch mal versuchen** noch mal suchen.
 
-**3. Das Spiel finden.** Die Toybox liest die Karten und die Enzyklopädie aus den Dateien des Spiels, deshalb sucht sie das Spiel in deinen Steam-Bibliotheken. Findet sie es nicht, kommt **Wo ist das Spiel?** Drück **SPIELORDNER FINDEN** und wähl den Ordner „Way of the Hunter 2“. Wo der liegt, siehst du so: in Steam Rechtsklick auf das Spiel › Verwalten › Lokale Dateien durchsuchen.
+**3. Das Spiel finden.** Die Toybox liest die Karten und die Enzyklopädie aus den Dateien des Spiels, deshalb sucht sie das Spiel in deinen Steam-Bibliotheken. Findet sie es nicht, kommt **Wo ist das Spiel?** Drück **Spielordner finden** und wähl den Ordner „Way of the Hunter 2“. Wo der liegt, siehst du so: in Steam Rechtsklick auf das Spiel › Verwalten › Lokale Dateien durchsuchen.
 
 **4. Zum ersten Mal auf jeder Karte.** Wenn du eine Karte zum ersten Mal öffnest, steht da *Zum ersten Mal auf New Laurentia: Spieldateien werden gelesen* mit einem Ladebalken. Das passiert nur einmal. Nach einem Spiel-Update kann es noch mal kommen.
 
@@ -54,19 +54,19 @@ Die obere Leiste ist auf jeder Seite:
 
 | Button | Was er macht |
 |---|---|
-| **KARTE** | Die Jagdkarte. Siehe [Karte](Map-de). |
-| **STATISTIK** | Dein Jagdprotokoll in Zahlen und Diagrammen. Siehe [Statistik](Stats-de). |
-| **ENZYKLOPÄDIE** | Das Lexikon des Spiels, dazu wie Trophäen, Herden und mehr funktionieren. Siehe [Enzyklopädie](Encyclopedia-de). |
-| **SPIELSTÄNDE** | Backups und Kopien deiner Spielstände. Siehe [Spielstände](Saves-de). |
-| **HERAUSFORDERUNGEN** | Tages- und Wochenherausforderungen und deine Belohnungen. Siehe [Herausforderungen](Challenges-de). |
-| **BESTENLISTE** | Vergleich deine Jagd mit anderen Toybox-Jägern. Siehe [Bestenliste](Leaderboard-de). |
-| **EINSTELLUNGEN** | Jede Option. Siehe [Einstellungen](Settings-de). |
-| **AKTUALISIEREN** | Liest den Spielstand neu ein (F5). Geht auch, während das Spiel läuft. |
-| **NEUIGKEITEN · v1.3.1** | Was sich geändert hat, Version für Version. Die Nummer ist die Version, die du hast. |
-| **MOD IM SPIEL** | Toybox Stats, die Mod, die dein Jagdbuch ins Spiel bringt: Lade sie herunter und sieh nach, wie du sie einbaust, für Windows und für Steam Deck / Linux. |
-| **WIKI** | Öffnet dieses Wiki. |
-| **DISCORD** | Öffnet den Toybox-Discord im Browser. |
-| **FEEDBACK** | Schick einen Bug, eine Korrektur, einen Wunsch oder deine Meinung. |
+| **Karte** | Die Jagdkarte. Siehe [Karte](Map-de). |
+| **Statistik** | Dein Jagdprotokoll in Zahlen und Diagrammen. Siehe [Statistik](Stats-de). |
+| **Enzyklopädie** | Das Lexikon des Spiels, dazu wie Trophäen, Herden und mehr funktionieren. Siehe [Enzyklopädie](Encyclopedia-de). |
+| **Spielstände** | Backups und Kopien deiner Spielstände. Siehe [Spielstände](Saves-de). |
+| **Herausforderungen** | Tages- und Wochenherausforderungen und deine Belohnungen. Siehe [Herausforderungen](Challenges-de). |
+| **Bestenliste** | Vergleich deine Jagd mit anderen Toybox-Jägern. Siehe [Bestenliste](Leaderboard-de). |
+| **Einstellungen** | Jede Option. Siehe [Einstellungen](Settings-de). |
+| **Aktualisieren** | Liest den Spielstand neu ein (F5). Geht auch, während das Spiel läuft. |
+| **Neuigkeiten · v1.3.1** | Was sich geändert hat, Version für Version. Die Nummer ist die Version, die du hast. |
+| **Mod im Spiel** | Toybox Stats, die Mod, die dein Jagdbuch ins Spiel bringt: Lade sie herunter und sieh nach, wie du sie einbaust, für Windows und für Steam Deck / Linux. |
+| **Wiki** | Öffnet dieses Wiki. |
+| **Discord** | Öffnet den Toybox-Discord im Browser. |
+| **Feedback** | Schick einen Bug, eine Korrektur, einen Wunsch oder deine Meinung. |
 | **?** | Tasten und Maus (F1). |
 | **☕** (kleine Tasse, ganz rechts) | Unterstütz die Toybox. Das schaltet nichts frei und kauft nichts. |
 
@@ -86,11 +86,11 @@ Wenn eine neue Version raus ist, sagt ein Fenster **Neue Version: X**:
 
 Unter Linux hat das Fenster stattdessen **HERUNTERLADEN**: Hol dir die neue Datei und entpack sie über die alte. Deine Notizen, Einstellungen und Spielstände bleiben.
 
-Du willst nicht bis zum nächsten Start warten? **Einstellungen › Updates › NACH UPDATES SUCHEN** schaut sofort nach.
+Du willst nicht bis zum nächsten Start warten? **Einstellungen › Updates › Nach Updates suchen** schaut sofort nach.
 
 Nach dem Update kommt die Meldung *Auf X aktualisiert.* Ist etwas schiefgegangen, steht da warum, und du kannst die neue ZIP selbst von [Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest) holen.
 
-Drück **NEUIGKEITEN** in der oberen Leiste, um zu sehen, was sich geändert hat.
+Drück **Neuigkeiten** in der oberen Leiste, um zu sehen, was sich geändert hat.
 
 ## Wo alles liegt
 

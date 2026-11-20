@@ -14,31 +14,31 @@ The save the game will load: your rank, money and when it was last saved.
 
 | Button | What it does |
 |---|---|
-| **BACK UP NOW** | Copies the save to *SaveData.bak* in the same folder. It never writes over an older .bak. To use it again, close the game and rename it back to *SaveData.nrgs*. |
+| **Back up now** | Copies the save to *SaveData.bak* in the same folder. It never writes over an older .bak. To use it again, close the game and rename it back to *SaveData.nrgs*. |
 | **SAVE TO "name"** | Shows instead of BACK UP NOW once you're playing a named copy. Writes the game's save back into that copy. |
-| **SAVE AS…** | Keeps the save as a copy with a name, like *Elk run*. From then on SAVE TO writes into it. |
-| **EXPORT…** | Saves a copy anywhere you want, named with the date, rank and money. |
-| **START FRESH…** | Deletes your game save so the game starts a brand-new one. Your other copies stay. It asks twice, and you need Steam Cloud off. |
+| **Save as…** | Keeps the save as a copy with a name, like *Elk run*. From then on SAVE TO writes into it. |
+| **Export…** | Saves a copy anywhere you want, named with the date, rank and money. |
+| **Start fresh…** | Deletes your game save so the game starts a brand-new one. Your other copies stay. It asks twice, and you need Steam Cloud off. |
 
 ## How to keep two saves
 
-1. Close the game. Press **SAVE AS…** and give your save a name.
-2. Press **START FRESH…** The game's save is deleted (your named copy stays).
+1. Close the game. Press **Save as…** and give your save a name.
+2. Press **Start fresh…** The game's save is deleted (your named copy stays).
 3. Start the game. With no save it makes a brand-new one. Play, then close the game.
-4. Press **SAVE AS…** again and name the new save.
-5. To switch: close the game, press **SAVE TO "name"** so the one you played is kept, then **LOAD** the other one.
+4. Press **Save as…** again and name the new save.
+5. To switch: close the game, press **SAVE TO "name"** so the one you played is kept, then **Load** the other one.
 
 Keep Steam Cloud off for Way of the Hunter 2 the whole time.
 
-These steps are in the app too, under **▸ HOW TO KEEP TWO SAVES** on the Saves page.
+These steps are in the app too, under **▸ How to keep two saves** on the Saves page.
 
 ## YOUR SAVED COPIES
 
-At the top: **IMPORT A SAVE…**, **SELECT** and **CLEAN UP…**
+At the top: **Import a save…**, **Select** and **Clean up…**
 
 The list has three parts:
 - **YOUR SAVES:** copies you named, renamed or imported.
-- **▸ AUTOMATIC BACKUPS (N):** copies the Toybox made by itself, like before loading another save. Click it to open the list. Grouped by day. The newest 10 show, **SHOW N OLDER** shows the rest.
+- **▸ Automatic backups (N):** copies the Toybox made by itself, like before loading another save. Click it to open the list. Grouped by day. The newest 10 show, **Show N older** shows the rest.
 - **KEPT FOR GOOD:** the original save, if there is one. It can't be deleted.
 
 Each copy shows its name (or why it was made), the time, rank and money, and badges:
@@ -48,16 +48,16 @@ Each copy shows its name (or why it was made), the time, rank and money, and bad
 
 | Button | What it does |
 |---|---|
-| **LOAD** | Puts this copy into the game. What's in the game now is saved as a copy first, so you can always go back. Then start the game and load your save. On the copy that's already in the game the button says **IN GAME** and can't be pressed. Same for an older copy that is the same as the game's save. |
-| **DELETE** | Deletes the copy for good (it asks first). |
+| **Load** | Puts this copy into the game. What's in the game now is saved as a copy first, so you can always go back. Then start the game and load your save. On the copy that's already in the game the button says **In game** and can't be pressed. Same for an older copy that is the same as the game's save. |
+| **Delete** | Deletes the copy for good (it asks first). |
 | **⋯ > Export a copy…** | Saves the copy anywhere you want. |
 | **⋯ > Rename…** | Gives it a new name. Its notes go with it. |
 
-**SELECT** puts a tick box on each copy, so you can **EXPORT…** or **DELETE** several at once. **ALL** ticks them all.
+**Select** puts a tick box on each copy, so you can **Export…** or **Delete** several at once. **All** ticks them all.
 
-**IMPORT A SAVE…** picks a save file (.nrgs or .bak) and puts it in the game. **This writes over the save in your game with no backup.** Use BACK UP NOW or EXPORT first if you want to keep it.
+**Import a save…** picks a save file (.nrgs or .bak) and puts it in the game. **This writes over the save in your game with no backup.** Use BACK UP NOW or EXPORT first if you want to keep it.
 
-**CLEAN UP…** deletes the oldest automatic backups and keeps the newest 20. It never deletes a copy you made, renamed or imported, the original, or the one in the game.
+**Clean up…** deletes the oldest automatic backups and keeps the newest 20. It never deletes a copy you made, renamed or imported, the original, or the one in the game.
 
 Copies are kept in `%LOCALAPPDATA%\woth2-toybox\backups`.
 

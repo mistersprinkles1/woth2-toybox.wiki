@@ -18,7 +18,7 @@ Kodeks gry oraz to, jak działają trofea, gwiazdki, starzenie się i stada. Nie
 
 ![Zasłona spoilera](images/enc-spoiler.png)
 
-Strony o tym, jak gra działa od środka, są rozmyte: **SPOILER · MECHANIKA GRY · Kliknij, żeby pokazać**. Jedno kliknięcie pokazuje stronę do zamknięcia aplikacji. Na stronach zwierząt zakryte są tylko niektóre części (Zmysły, Najlepsze miejsce, Trofeum, Rzadkie umaszczenia, Zarządzanie stadem).
+Strony o tym, jak gra działa od środka, są rozmyte: **Spoiler · mechanika gry · Kliknij, żeby pokazać**. Jedno kliknięcie pokazuje stronę do zamknięcia aplikacji. Na stronach zwierząt zakryte są tylko niektóre części (Zmysły, Najlepsze miejsce, Trofeum, Rzadkie umaszczenia, Zarządzanie stadem).
 
 Nie chcesz rozmycia? **Ustawienia › Spoilery › Zawsze pokazuj**.
 

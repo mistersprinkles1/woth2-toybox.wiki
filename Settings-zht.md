@@ -88,9 +88,9 @@
 
 **鍵盤和滑鼠（F1）** 會顯示所有按鍵。見 [按鍵和操作](Keys-and-Controls-zht)。
 
-**WIKI：所有功能說明** 會開啟這個 wiki。
+**Wiki：所有功能說明** 會開啟這個 wiki。
 
-**加入 DISCORD** 會在瀏覽器中開啟 Toybox 的 Discord。
+**加入 Discord** 會在瀏覽器中開啟 Toybox 的 Discord。
 
 **遊戲內模組：下載** 會開啟 Toybox Stats 的下載和安裝步驟。它是把你的狩獵手札放進遊戲裡的模組。
 

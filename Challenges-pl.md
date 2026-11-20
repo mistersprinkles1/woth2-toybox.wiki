@@ -8,7 +8,7 @@ Nowe łowy do zaliczenia każdego dnia i każdego tygodnia. Każdy myśliwy z To
 
 Na górze jest twoja ranga (np. **MYŚLIWY · NOWICJUSZ**), twoje punkty, ile punktów brakuje do następnej rangi i twoja seria dni.
 
-Trzy widoki: **DZIŚ**, **TYDZIEŃ** i **NAGRODY**.
+Trzy widoki: **Dziś**, **Tydzień** i **Nagrody**.
 
 ## DZIŚ
 
@@ -84,7 +84,7 @@ Każda karta ma historię od kogoś z gry i zasady na złoto, np.: *To musi być
 
 - Łatwe ma 1 dodatkową zasadę, Średnie 2, Trudne 3: płeć, odległość albo waga.
 - Liczy się każde pasujące pozyskanie z tego tygodnia.
-- **POKAŻ NA MAPIE** pokazuje tylko stada tego zwierzęcia. **IDŹ DO TEJ MAPY** przełącza mapę.
+- **Pokaż na mapie** pokazuje tylko stada tego zwierzęcia. **Idź do tej mapy** przełącza mapę.
 - **ZESZŁY TYDZIEŃ** pokazuje trzy wyzwania z zeszłego tygodnia i czy się udały.
 
 ## NAGRODY
@@ -175,7 +175,7 @@ Twój tytuł widać po randze na tej stronie i w rankingach.
 
 ## Z zapisem
 
-Gra wpisuje nowe łowy do zapisu, gdy zapisuje stan. Toybox sam je czyta (albo kliknij **ODCZYTAJ ZAPIS PONOWNIE** na dole). Ukończone wyzwanie zostaje ukończone.
+Gra wpisuje nowe łowy do zapisu, gdy zapisuje stan. Toybox sam je czyta (albo kliknij **Odczytaj zapis ponownie** na dole). Ukończone wyzwanie zostaje ukończone.
 
 Wyzwania liczą pozyskania od chwili, gdy Toybox po raz pierwszy przeczytał twój dziennik polowań na tej stronie.
 

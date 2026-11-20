@@ -10,13 +10,13 @@ Los rankings se arman con la bitácora de caza de tu partida, así que necesitan
 
 ![Unirse](images/leaderboard-join.png)
 
-1. Abre **RANKING**.
+1. Abre **Ranking**.
 2. Escribe el nombre que quieres en los rankings. Empieza con el nombre de tu cazador.
-3. Presiona **INICIA SESIÓN CON STEAM Y ÚNETE**. Se abre la página de Steam en tu navegador. Inicia sesión ahí y el Toybox sigue solo.
+3. Presiona **Inicia sesión con steam y únete**. Se abre la página de Steam en tu navegador. Inicia sesión ahí y el Toybox sigue solo.
 
 ¿Por qué Steam? Para que tu nombre siga siendo tuyo. Nadie más lo puede usar, y vuelve en cualquier computadora donde inicies sesión. El Toybox nunca ve tu contraseña, y el ranking no guarda tu Steam ID.
 
-**Reglas del nombre:** de 3 a 20 letras, números, espacios, - _ o . Un nombre por persona. Los nombres que se leen igual (otras mayúsculas, espacios, 0 en vez de o) cuentan como ocupados. Lo puedes cambiar una vez cada 30 días con **CAMBIAR NOMBRE**.
+**Reglas del nombre:** de 3 a 20 letras, números, espacios, - _ o . Un nombre por persona. Los nombres que se leen igual (otras mayúsculas, espacios, 0 en vez de o) cuentan como ocupados. Lo puedes cambiar una vez cada 30 días con **Cambiar nombre**.
 
 Cada cuenta de Steam tiene un solo lugar. Si otro de tus cazadores ya lo tiene, el Toybox te pregunta si quieres poner a este cazador en su lugar.
 
@@ -24,7 +24,7 @@ Cada cuenta de Steam tiene un solo lugar. Si otro de tus cazadores ya lo tiene, 
 
 Arriba: **EN LOS RANKINGS COMO** con tu nombre, tu rango y tu título, y tu lugar en los puntos de desafío de esta temporada (*#3 de 11 · 70 puntos de temporada*).
 
-Grupos: **RÉCORDS, CAZANDO, ESPECIES, ARMAS, DESAFÍOS, TROFEOS**. La mayoría de los rankings tienen **GENERAL** y **ESTA TEMPORADA**, y cada ranking tiene un lado **VANILLA** y un lado **CON MODS** (mira [Vanilla y Con mods](#vanilla-y-con-mods)). Los rankings se abren en tu lado.
+Grupos: **Récords, Cazando, Especies, Armas, Desafíos, Trofeos**. La mayoría de los rankings tienen **General** y **Esta temporada**, y cada ranking tiene un lado **Vanilla** y un lado **Con mods** (mira [Vanilla y Con mods](#vanilla-y-con-mods)). Los rankings se abren en tu lado.
 
 Un punto verde junto a un nombre quiere decir que ese cazador está en el juego en este momento. Haz clic en un nombre para ver la tarjeta de ese cazador.
 
@@ -32,37 +32,37 @@ Cada ranking muestra tu valor y tu lugar (*Tú #2 de 18*) y quién va primero. H
 
 ## Todos los rankings
 
-**RÉCORDS**
+**Récords**
 - **Tiro más largo:** tu tiro más largo en una presa.
 - **Racha de un tiro más larga:** la mayor cantidad de presas seguidas, cada una derribada de un solo tiro. Si le das a un animal y lo pierdes, la racha se rompe. Necesita el mod Toybox Stats funcionando en el juego.
 - **Cacerías perfectas (S++):** presas con clasificación de caza S++.
 - **Puntos de temporada:** los puntos de los desafíos que terminaste esta temporada.
 
-**CAZANDO**
+**Cazando**
 - **Presas:** todas.
 - **Puntos de trofeo:** todos los animales que mandaste a disecar con el taxidermista, con sus puntuaciones de trofeo sumadas. Los animales vendidos no cuentan. No tiene que estar en exhibición en tu albergue.
 - **Trofeos de 5 estrellas.**
 - **Pelajes raros.** Los animales de la historia no cuentan.
 
-**ESPECIES** (elige cualquier animal)
+**Especies** (elige cualquier animal)
 - **Mejor trofeo**, **Más pesado**, **Tiro más largo** de ese animal.
 - El ciervo mulo de las Montañas Rocosas tiene dos rankings de Mejor trofeo, **Típico** y **No típico**, porque las cornamentas no típicas puntúan mucho más alto.
 
-**ARMAS** (Rifle, Arco, Ballesta, Escopeta, y después *Todos los rifles* o un arma exacta)
+**Armas** (Rifle, Arco, Ballesta, Escopeta, y después *Todos los rifles* o un arma exacta)
 - **Presas** y **Tiro más largo** con ella.
 
-**DESAFÍOS**
+**Desafíos**
 - **Puntos de desafío** (general) o **Puntos de temporada** (esta temporada).
 - **Esta semana:** puntos desde el lunes a las 00:00 UTC.
 - **Desafíos de élite** y **Desafíos de súper élite:** cuántos terminaste.
 
-**TROFEOS**
+**Trofeos**
 - Trofeos de temporada, ordenados por oros, después platas, después bronces.
 
 ## Temporadas
 
 - Una temporada nueva empieza el **1.º de cada mes** a las 00:00 UTC. La temporada 1 fue del 20 de octubre al 1.º de noviembre de 2026.
-- Los rankings de **ESTA TEMPORADA** empiezan de nuevo cada temporada. **GENERAL** nunca.
+- Los rankings de **Esta temporada** empiezan de nuevo cada temporada. **General** nunca.
 - Cuando se termina una temporada, se guardan los 100 primeros de cada ranking, y **el 1.º, el 2.º y el 3.º de cada ranking ganan un trofeo de temporada**, en el lado Vanilla y en el lado Con mods. Salen en tu **VITRINA DE TROFEOS** (Desafíos › Recompensas) y en el ranking TROFEOS.
 - Los trofeos se deciden 3 días después de que termina la temporada, así que tus últimas cacerías cuentan aunque lleguen tarde. Solo los pueden ganar los cazadores que ya estaban en los rankings antes de que terminara la temporada.
 - Los puntos de temporada no incluyen lo que suben los diarios por la racha ni los bonos de racha. Los puntos de desafío generales sí.
@@ -80,7 +80,7 @@ El ranking calcula todos los números con eso. No se envía nada más de tu part
 
 ## Vanilla y Con mods
 
-Hay dos juegos de rankings: **VANILLA** para las partidas normales y **CON MODS** para las que tienen mods.
+Hay dos juegos de rankings: **Vanilla** para las partidas normales y **Con mods** para las que tienen mods.
 
 - Lo que te pone en Con mods: otros mods en el juego, archivos del juego cambiados, parches del juego, trainers y partidas editadas. También una bitácora de caza que no puede ser real: un animal en un mapa donde no vive, una munición en un arma de otro calibre o un tiro desde más de 1,150 m.
 - El mod Toybox Stats no. ReShade y las herramientas de generación de cuadros o de escalado (OptiScaler, DLSS Enabler, FSR 3 frame gen) tampoco.
@@ -89,8 +89,8 @@ Hay dos juegos de rankings: **VANILLA** para las partidas normales y **CON MODS*
 
 ## Salir
 
-**DEJAR DE COMPARTIR** abajo. Tu nombre y tus números se quitan de todos los rankings y el Toybox deja de enviar tu bitácora de caza. Te puedes volver a unir cuando quieras. Tus puntos vuelven desde tu partida.
+**Dejar de compartir** abajo. Tu nombre y tus números se quitan de todos los rankings y el Toybox deja de enviar tu bitácora de caza. Te puedes volver a unir cuando quieras. Tus puntos vuelven desde tu partida.
 
-**RECARGAR** abajo vuelve a cargar los rankings.
+**Recargar** abajo vuelve a cargar los rankings.
 
 Esto es aparte de **Compartir mis abatidos y mi partida** en [Ajustes](Settings-la#ayuda-a-mejorar-las-puntuaciones-de-trofeo).

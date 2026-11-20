@@ -18,7 +18,7 @@
 | **Spoilers** | Les flouter · Toujours afficher | Les pages de l'encyclopédie qui expliquent comment le jeu marche en coulisses restent floutées jusqu'à ce que tu cliques dessus. |
 | **Vue de la carte** | La dernière vue utilisée · 3D · 2D | 2D ou 3D au lancement de l'appli. |
 
-Sur le site web, la ligne **Fichier de sauvegarde** a **IMPORTER MA SAUVEGARDE…** à la place (puis **IMPORTER UNE SAUVEGARDE PLUS RÉCENTE…** et **OUBLIER MA SAUVEGARDE**). Voir [Site web et consoles](Website-and-Consoles-fr#importer-ta-sauvegarde-joueurs-pc).
+Sur le site web, la ligne **Fichier de sauvegarde** a **Importer ma sauvegarde…** à la place (puis **Importer une sauvegarde plus récente…** et **Oublier ma sauvegarde**). Voir [Site web et consoles](Website-and-Consoles-fr#importer-ta-sauvegarde-joueurs-pc).
 
 Les interrupteurs des calques de la carte (CALQUES à gauche) restent comme tu les as réglés.
 
@@ -26,8 +26,8 @@ Les interrupteurs des calques de la carte (CALQUES à gauche) restent comme tu l
 
 Tes épingles, tes notes de troupeau, tes commentaires, les membres de troupeau avec leurs étoiles, les zones marquées et ces paramètres.
 
-- **EXPORTER MES FICHIERS** enregistre tout dans un seul fichier (*woth2-toybox-data-<date>.json*).
-- **IMPORTER DES FICHIERS…** les remet. Rien de ce que tu as n'est supprimé. Les paramètres reviennent aussi.
+- **Exporter mes fichiers** enregistre tout dans un seul fichier (*woth2-toybox-data-<date>.json*).
+- **Importer des fichiers…** les remet. Rien de ce que tu as n'est supprimé. Les paramètres reviennent aussi.
 
 Sers-t'en pour garder une copie, ou pour tout passer sur un autre PC.
 
@@ -36,12 +36,12 @@ Sers-t'en pour garder une copie, ou pour tout passer sur un autre PC.
 Garde tes épingles et tes notes de troupeau dans le cloud et retrouve-les sur chaque téléphone et PC. Pas de compte, pas d'e-mail. Tu reçois un code.
 
 **L'activer**
-1. Clique sur **ACTIVER LA SAUVEGARDE CLOUD**.
-2. Tu reçois un code comme `7KQ2M-X9DRT-4HPVA-ZC3NE`. **COPIER LE CODE** le copie. **Note-le quelque part.**
+1. Clique sur **Activer la sauvegarde cloud**.
+2. Tu reçois un code comme `7KQ2M-X9DRT-4HPVA-ZC3NE`. **Copier le code** le copie. **Note-le quelque part.**
 
 **Sur un autre PC, téléphone ou navigateur**
 1. Ouvre le Toybox, va dans **Paramètres › Sauvegarde cloud**.
-2. Clique sur **J'AI UN CODE…**, tape le code et clique sur **UTILISER CE CODE**.
+2. Clique sur **J'ai un code…**, tape le code et clique sur **Utiliser ce code**.
 3. Tes notes arrivent. Les notes déjà présentes sur cet appareil sont gardées et ajoutées. Ensuite, les deux restent pareils.
 
 **Comment ça marche**
@@ -49,8 +49,8 @@ Garde tes épingles et tes notes de troupeau dans le cloud et retrouve-les sur c
 - Tes notes sont verrouillées avec le code, donc personne d'autre ne peut les lire. Sans le code, la copie dans le cloud ne peut pas être ouverte, même pas par nous.
 - Si deux appareils ont changé des choses en même temps, les deux changements sont gardés.
 - Nouveau téléphone, ou le navigateur a été vidé ? Retape le code et tes notes reviennent.
-- **UTILISER UN CODE…** fait passer cet appareil au code de ton autre téléphone ou PC.
-- **DÉSACTIVER ICI** l'arrête sur cet appareil. Tes notes restent ici, et la copie dans le cloud reste pour tes autres appareils.
+- **Utiliser un code…** fait passer cet appareil au code de ton autre téléphone ou PC.
+- **Désactiver ici** l'arrête sur cet appareil. Tes notes restent ici, et la copie dans le cloud reste pour tes autres appareils.
 
 La ligne sous la fenêtre dit ce qu'il fait : *Enregistrement…*, *Enregistré dans le cloud*, *Hors ligne - nouvel essai bientôt*, etc.
 
@@ -68,32 +68,32 @@ Aucun nom, compte ni Steam ID n'est envoyé. Ça n'a rien à voir avec le [Class
 
 Indique la version que tu as.
 
-- **CHERCHER UNE MISE À JOUR** cherche une nouvelle version tout de suite. Pas sur le site web, qui est toujours la dernière version.
-- **NOUVEAUTÉS** montre ce qui a changé, version par version (comme dans la barre du haut).
+- **Chercher une mise à jour** cherche une nouvelle version tout de suite. Pas sur le site web, qui est toujours la dernière version.
+- **Nouveautés** montre ce qui a changé, version par version (comme dans la barre du haut).
 
 ## Donner mon avis
 
-**DONNER MON AVIS** ouvre le formulaire (comme AVIS dans la barre du haut).
+**Donner mon avis** ouvre le formulaire (comme AVIS dans la barre du haut).
 
 ![Avis](images/feedback.png)
 
 1. **DE QUOI S'AGIT-IL ?** Bug, Correction, Demande ou Avis.
 2. **DIS-MOI :** ce qui s'est passé, sur quoi tu as cliqué, ce que tu attendais, quelle carte, quel animal ou quelle page.
 3. **COMMENT TE JOINDRE** (facultatif, reste privé) : Discord, Reddit ou e-mail, si tu veux une réponse.
-4. **ENVOYER**.
+4. **Envoyer**.
 
 C'est publié sur la [page Issues](https://github.com/mistersprinkles1/woth2-toybox/issues), visible par tout le monde, avec la version du Toybox et ton système. Ne mets rien de privé dans le texte.
 
 ## Aide
 
-**Clavier et souris (F1)** montre toutes les touches. Voir [Touches et commandes](Keys-and-Controls-fr).
+**Clavier et souris (f1)** montre toutes les touches. Voir [Touches et commandes](Keys-and-Controls-fr).
 
-**WIKI : COMMENT TOUT MARCHE** ouvre ce wiki.
+**Wiki : comment tout marche** ouvre ce wiki.
 
-**REJOINDRE LE DISCORD** ouvre le Discord de Toybox dans votre navigateur.
+**Rejoindre le discord** ouvre le Discord de Toybox dans votre navigateur.
 
-**MOD POUR LE JEU : TÉLÉCHARGER** ouvre le téléchargement de Toybox Stats, le mod qui met ton carnet de chasse dans le jeu, avec les étapes pour l'installer.
+**Mod pour le jeu : télécharger** ouvre le téléchargement de Toybox Stats, le mod qui met ton carnet de chasse dans le jeu, avec les étapes pour l'installer.
 
 ## Bas de la page
 
-La version du Toybox, le message qui dit que c'est un outil non officiel fait par un fan, et **REVOIR LE MESSAGE**.
+La version du Toybox, le message qui dit que c'est un outil non officiel fait par un fan, et **Revoir le message**.

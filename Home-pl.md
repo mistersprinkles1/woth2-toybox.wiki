@@ -42,6 +42,6 @@ Nigdy nie zmienia twojej gry. Tylko czyta twój zapis.
 
 ## Masz błąd do zgłoszenia albo pomysł?
 
-Kliknij **OPINIA** na górnym pasku (albo **Ustawienia › Wyślij opinię**). Trafi to na [stronę Issues](https://github.com/mistersprinkles1/woth2-toybox/issues).
+Kliknij **Opinia** na górnym pasku (albo **Ustawienia › Wyślij opinię**). Trafi to na [stronę Issues](https://github.com/mistersprinkles1/woth2-toybox/issues).
 
-Pogadaj o polowaniu, zadaj pytanie albo podrzuć pomysł na [Discordzie Toybox](https://discord.gg/vCsrD4AVef) (przycisk **DISCORD** na górnym pasku albo **Ustawienia > Pomoc > DOŁĄCZ DO DISCORDA**).
+Pogadaj o polowaniu, zadaj pytanie albo podrzuć pomysł na [Discordzie Toybox](https://discord.gg/vCsrD4AVef) (przycisk **Discord** na górnym pasku albo **Ustawienia > Pomoc > Dołącz do discorda**).

@@ -10,7 +10,7 @@ At the top: your hunter name, the dates of the log, and how many harvests are in
 
 ## Filters
 
-On OVERVIEW, ANIMALS, WEAPONS and HARVEST LOG there are four filters: **All maps**, **All species**, **All weapons** and **Both sexes**. Tick what you want to see. Every value has its count next to it. **Select all** and **Clear all** are at the top of each list. Nothing ticked means everything. **CLEAR** turns every filter off.
+On OVERVIEW, ANIMALS, WEAPONS and HARVEST LOG there are four filters: **All maps**, **All species**, **All weapons** and **Both sexes**. Tick what you want to see. Every value has its count next to it. **Select all** and **Clear all** are at the top of each list. Nothing ticked means everything. **Clear** turns every filter off.
 
 Every number, chart and table on the page follows the filters.
 
@@ -34,7 +34,7 @@ These two only show when no filter is on.
 
 Hunt ratings go **E, D, C, B, A, A+, A++, S, S+, S++** (0–9 up to 90–100). Roadkill shows *Roadkill*.
 
-**TROPHY WALL**: Longest shot, Heaviest, Best trophy (most stars, then score) and your 5 newest Rare fur & unique. Each card shows the weapon, ammo, weight, fitness, hunt rating, distance, map and date. **SAVE PICTURE** on Longest shot, Heaviest and Best trophy makes a picture of the card to share.
+**TROPHY WALL**: Longest shot, Heaviest, Best trophy (most stars, then score) and your 5 newest Rare fur & unique. Each card shows the weapon, ammo, weight, fitness, hunt rating, distance, map and date. **Save picture** on Longest shot, Heaviest and Best trophy makes a picture of the card to share.
 
 > **Sold racks.** When you sell antlers or horns, the game keeps only the stars, not the score. The Toybox shows the most likely score with a **~** in front. Send the animal to taxidermy to keep the real score.
 
@@ -58,7 +58,7 @@ Click a species for its own page:
 - **Weapons used** (click one to open that weapon), **Ammo used**, **Maps**, **Coats & conditions**, **Weather**.
 - **Best hunt ratings** and **Heaviest harvests**, top 10.
 
-**ALL SPECIES** goes back.
+**All species** goes back.
 
 ## MY TROPHIES
 
@@ -100,7 +100,7 @@ Time of death is the game clock. Date is when you sold or mounted it. 50 rows sh
 
 ## CHALLENGES
 
-The game's own challenges with their tiers: *tier 2 of 4*, a progress bar, and the tier targets (*3 · 10 · 25 · 60*). **ALL / TO DO / DONE** filters them.
+The game's own challenges with their tiers: *tier 2 of 4*, a progress bar, and the tier targets (*3 · 10 · 25 · 60*). **All / To do / Done** filters them.
 
 ## MISSIONS
 

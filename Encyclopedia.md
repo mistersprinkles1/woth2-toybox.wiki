@@ -18,7 +18,7 @@ The game's codex plus how trophies, stars, aging and herds work. It needs no sav
 
 ![Spoiler cover](images/enc-spoiler.png)
 
-Pages about how the game works under the hood are blurred: **SPOILER · GAME MECHANICS · Click to show**. One click shows it until you close the app. On animal pages only some parts are covered (Senses, Best place, Trophy, Rare coats, Herd management).
+Pages about how the game works under the hood are blurred: **Spoiler · game mechanics · Click to show**. One click shows it until you close the app. On animal pages only some parts are covered (Senses, Best place, Trophy, Rare coats, Herd management).
 
 Don't want the blur? **Settings > Spoilers > Always show**.
 

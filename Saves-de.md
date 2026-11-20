@@ -14,31 +14,31 @@ Der Spielstand, den das Spiel laden wird: dein Rang, dein Geld und wann zuletzt 
 
 | Button | Was er macht |
 |---|---|
-| **JETZT SICHERN** | Kopiert den Spielstand als *SaveData.bak* in denselben Ordner. Eine ältere .bak wird nie überschrieben. Um sie wieder zu nutzen, schließ das Spiel und benenn sie zurück in *SaveData.nrgs* um. |
+| **Jetzt sichern** | Kopiert den Spielstand als *SaveData.bak* in denselben Ordner. Eine ältere .bak wird nie überschrieben. Um sie wieder zu nutzen, schließ das Spiel und benenn sie zurück in *SaveData.nrgs* um. |
 | **SPEICHERN IN „Name“** | Steht statt JETZT SICHERN da, sobald du eine benannte Kopie spielst. Schreibt den Spielstand des Spiels zurück in diese Kopie. |
-| **SPEICHERN UNTER…** | Behält den Spielstand als Kopie mit Namen, z. B. *Wapiti-Tour*. Ab dann schreibt SPEICHERN IN hinein. |
-| **EXPORTIEREN…** | Speichert eine Kopie, wo du willst, benannt mit Datum, Rang und Geld. |
-| **NEU ANFANGEN…** | Löscht deinen Spielstand, damit das Spiel einen ganz neuen anfängt. Deine anderen Kopien bleiben. Es fragt zweimal, und die Steam Cloud muss aus sein. |
+| **Speichern unter…** | Behält den Spielstand als Kopie mit Namen, z. B. *Wapiti-Tour*. Ab dann schreibt SPEICHERN IN hinein. |
+| **Exportieren…** | Speichert eine Kopie, wo du willst, benannt mit Datum, Rang und Geld. |
+| **Neu anfangen…** | Löscht deinen Spielstand, damit das Spiel einen ganz neuen anfängt. Deine anderen Kopien bleiben. Es fragt zweimal, und die Steam Cloud muss aus sein. |
 
 ## So behältst du zwei Spielstände
 
-1. Schließ das Spiel. Drück **SPEICHERN UNTER…** und gib deinem Spielstand einen Namen.
-2. Drück **NEU ANFANGEN…** Der Spielstand im Spiel wird gelöscht (deine benannte Kopie bleibt).
+1. Schließ das Spiel. Drück **Speichern unter…** und gib deinem Spielstand einen Namen.
+2. Drück **Neu anfangen…** Der Spielstand im Spiel wird gelöscht (deine benannte Kopie bleibt).
 3. Starte das Spiel. Ohne Spielstand legt es einen ganz neuen an. Spiel, dann schließ das Spiel.
-4. Drück noch mal **SPEICHERN UNTER…** und gib dem neuen Spielstand einen Namen.
-5. Zum Wechseln: Schließ das Spiel, drück **SPEICHERN IN „Name“**, damit der gespielte erhalten bleibt, und nutze dann **LADEN** beim anderen.
+4. Drück noch mal **Speichern unter…** und gib dem neuen Spielstand einen Namen.
+5. Zum Wechseln: Schließ das Spiel, drück **SPEICHERN IN „Name“**, damit der gespielte erhalten bleibt, und nutze dann **Laden** beim anderen.
 
 Lass die Steam Cloud für Way of the Hunter 2 die ganze Zeit aus.
 
-Diese Schritte stehen auch in der App, unter **▸ SO BEHÄLTST DU ZWEI SPIELSTÄNDE** auf der Seite Spielstände.
+Diese Schritte stehen auch in der App, unter **▸ So behältst du zwei Spielstände** auf der Seite Spielstände.
 
 ## DEINE GESICHERTEN KOPIEN
 
-Oben: **SPIELSTAND IMPORTIEREN…**, **AUSWÄHLEN** und **AUFRÄUMEN…**
+Oben: **Spielstand importieren…**, **Auswählen** und **Aufräumen…**
 
 Die Liste hat drei Teile:
 - **DEINE SPIELSTÄNDE:** Kopien, die du benannt, umbenannt oder importiert hast.
-- **▸ AUTOMATISCHE BACKUPS (N):** Kopien, die die Toybox selbst gemacht hat, z. B. bevor ein anderer Spielstand geladen wurde. Klick darauf, um die Liste zu öffnen. Nach Tag gruppiert. Die neuesten 10 siehst du gleich, **N ÄLTERE ANZEIGEN** zeigt den Rest.
+- **▸ Automatische Backups (N):** Kopien, die die Toybox selbst gemacht hat, z. B. bevor ein anderer Spielstand geladen wurde. Klick darauf, um die Liste zu öffnen. Nach Tag gruppiert. Die neuesten 10 siehst du gleich, **N Ältere anzeigen** zeigt den Rest.
 - **FÜR IMMER BEHALTEN:** der Original-Spielstand, falls es einen gibt. Er lässt sich nicht löschen.
 
 Jede Kopie zeigt ihren Namen (oder warum sie gemacht wurde), die Zeit, Rang und Geld und Abzeichen:
@@ -48,16 +48,16 @@ Jede Kopie zeigt ihren Namen (oder warum sie gemacht wurde), die Zeit, Rang und 
 
 | Button | Was er macht |
 |---|---|
-| **LADEN** | Legt diese Kopie ins Spiel. Was gerade im Spiel ist, wird vorher als Kopie gesichert, du kannst also immer zurück. Dann starte das Spiel und lade deinen Spielstand. Bei der Kopie, die schon im Spiel ist, steht auf dem Button **IM SPIEL**, und er lässt sich nicht drücken. Genauso bei einer älteren Kopie, die gleich ist wie der Spielstand im Spiel. |
-| **LÖSCHEN** | Löscht die Kopie für immer (es fragt vorher). |
+| **Laden** | Legt diese Kopie ins Spiel. Was gerade im Spiel ist, wird vorher als Kopie gesichert, du kannst also immer zurück. Dann starte das Spiel und lade deinen Spielstand. Bei der Kopie, die schon im Spiel ist, steht auf dem Button **Im Spiel**, und er lässt sich nicht drücken. Genauso bei einer älteren Kopie, die gleich ist wie der Spielstand im Spiel. |
+| **Löschen** | Löscht die Kopie für immer (es fragt vorher). |
 | **⋯ › Eine Kopie exportieren …** | Speichert die Kopie, wo du willst. |
 | **⋯ › Umbenennen …** | Gibt ihr einen neuen Namen. Ihre Notizen gehen mit. |
 
-**AUSWÄHLEN** setzt ein Kästchen an jede Kopie, damit du mehrere auf einmal mit **EXPORTIEREN…** oder **LÖSCHEN** bearbeiten kannst. **ALLE** kreuzt alle an.
+**Auswählen** setzt ein Kästchen an jede Kopie, damit du mehrere auf einmal mit **Exportieren…** oder **Löschen** bearbeiten kannst. **Alle** kreuzt alle an.
 
-**SPIELSTAND IMPORTIEREN…** wählt eine Spielstanddatei (.nrgs oder .bak) und legt sie ins Spiel. **Das überschreibt den Spielstand in deinem Spiel ohne Backup.** Nutze vorher JETZT SICHERN oder EXPORTIEREN, wenn du ihn behalten willst.
+**Spielstand importieren…** wählt eine Spielstanddatei (.nrgs oder .bak) und legt sie ins Spiel. **Das überschreibt den Spielstand in deinem Spiel ohne Backup.** Nutze vorher JETZT SICHERN oder EXPORTIEREN, wenn du ihn behalten willst.
 
-**AUFRÄUMEN…** löscht die ältesten automatischen Backups und behält die neuesten 20. Es löscht nie eine Kopie, die du gemacht, umbenannt oder importiert hast, das Original oder die, die gerade im Spiel ist.
+**Aufräumen…** löscht die ältesten automatischen Backups und behält die neuesten 20. Es löscht nie eine Kopie, die du gemacht, umbenannt oder importiert hast, das Original oder die, die gerade im Spiel ist.
 
 Die Kopien liegen in `%LOCALAPPDATA%\woth2-toybox\backups`.
 

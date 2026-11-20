@@ -15,7 +15,7 @@ Co gdzie jest:
 
 ## Mapy
 
-**LAURENCJA**, **KILIMAYA** i **SIEDZIBA** na górze panelu bocznego przełączają mapy (albo klawisze **1**, **2**, **3**). Toybox otwiera się na mapie, której używasz ostatnio. Możesz to zmienić w **Ustawienia › Otwórz na**.
+**Laurencja**, **Kilimaya** i **Siedziba** na górze panelu bocznego przełączają mapy (albo klawisze **1**, **2**, **3**). Toybox otwiera się na mapie, której używasz ostatnio. Możesz to zmienić w **Ustawienia › Otwórz na**.
 
 Każda mapa ma własne notatki, pinezki i rok w grze.
 
@@ -26,11 +26,11 @@ Każda mapa ma własne notatki, pinezki i rok w grze.
 | **2D** | Płaska mapa, północ u góry, w kolorach mapy z gry. |
 | **3D** | Teren ze wzgórzami i dolinami. Przeciągnij prawym przyciskiem, żeby obrócić i pochylić. |
 | **◀ / ▶** | Chowa lub pokazuje panel boczny (klawisz **[**). |
-| **DOPASUJ** | Znowu pokazuje całą mapę, północ u góry (**F**). |
-| **JA** | Leci do miejsca, w którym jest twój myśliwy w zapisie (**M**). |
-| **LINIJKA** | Mierzy odległości (**R**). Zobacz [Linijka](#linijka). |
+| **Dopasuj** | Znowu pokazuje całą mapę, północ u góry (**F**). |
+| **Ja** | Leci do miejsca, w którym jest twój myśliwy w zapisie (**M**). |
+| **Linijka** | Mierzy odległości (**R**). Zobacz [Linijka](#linijka). |
 | **ROK · DZIEŃ** | Rok i dzień w grze na tej mapie. Kliknij, żeby otworzyć stronę Notatki. Rok w grze trwa 3 dni. |
-| **+1 DZIEŃ / +1 ROK** | Tylko gdy mapa nie ma jeszcze zegara w zapisie albo bez zapisu. Przesuwa rok ręcznie, żeby członkowie stad się starzeli. |
+| **+1 Dzień / +1 Rok** | Tylko gdy mapa nie ma jeszcze zegara w zapisie albo bez zapisu. Przesuwa rok ręcznie, żeby członkowie stad się starzeli. |
 
 **Tab** przełącza 2D i 3D. **Ustawienia › Widok mapy** wybiera, od którego Toybox zaczyna.
 
@@ -55,8 +55,8 @@ Kompas obraca się razem z widokiem 3D. Pod nim **KIERUNEK N 000°** podaje kier
 
 ![Pomoc wyszukiwania](images/search-help.png)
 
-- **WSZYSTKIE GATUNKI** i po jednym wierszu na każde zwierzę z tej mapy. Liczby to liczba **stad**, nie zwierząt.
-- Kliknij gatunek, żeby pokazać tylko jego stada. Klikaj kolejne gatunki, żeby je dodać. Kliknij jeden jeszcze raz, żeby go usunąć. **WSZYSTKIE GATUNKI** znowu pokazuje wszystko.
+- **Wszystkie gatunki** i po jednym wierszu na każde zwierzę z tej mapy. Liczby to liczba **stad**, nie zwierząt.
+- Kliknij gatunek, żeby pokazać tylko jego stada. Klikaj kolejne gatunki, żeby je dodać. Kliknij jeden jeszcze raz, żeby go usunąć. **Wszystkie gatunki** znowu pokazuje wszystko.
 - **Wszystkie regiony** (nie w Siedzibie) pokazuje tylko stada, które żyją w jednym regionie.
 - **Szukaj gatunków i swoich notatek…** znajduje gatunki po nazwie i przeszukuje też wszystko, co zapisujesz. Wyniki z twoich notatek pokazują się pod **W TWOICH NOTATKACH** i można je kliknąć.
 
@@ -120,7 +120,7 @@ Każdy przełącznik jest zapamiętywany.
 | Tylko stada, które edytowano (notatki, kolor lub oznaczenia) | Tylko stada, na których jest coś twojego: kolor, tag, notatki, komentarz, członek stada albo oznaczenie strefy. |
 | Tylko stada bez wpisanych notatek | Chowa stada, przy których są już twoje notatki, komentarze albo tagi. Przydaje się, żeby zobaczyć, czego jeszcze nie sprawdzono. |
 
-**IDŹ DO MOJEGO NASTĘPNEGO ZNACZNIKA W GRZE (N)** leci po kolei do twoich znaczników z gry i mówi, jak daleko jest każdy z nich.
+**Idź do mojego następnego znacznika w grze (n)** leci po kolei do twoich znaczników z gry i mówi, jak daleko jest każdy z nich.
 
 ## Stada na mapie
 
@@ -181,7 +181,7 @@ Kliknij prawym przyciskiem puste miejsce: **Dodaj tu pinezkę Toyboxa**. Na ekra
 
 ![Linijka](images/ruler.png)
 
-1. Kliknij **LINIJKA** albo **R**.
+1. Kliknij **Linijka** albo **R**.
 2. Klikaj punkty na mapie. Ile chcesz. Przy pierwszym jest START. Każdy punkt pokazuje dotychczasową odległość.
 3. Odczyt mówi na przykład: *1835 m po ziemi · 1513 m w linii prostej · -34 m wysokości*.
    - **po ziemi:** po wzgórzach, od punktu do punktu.

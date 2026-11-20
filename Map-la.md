@@ -15,7 +15,7 @@ Qué hay en cada lado:
 
 ## Mapas
 
-**LAURENCIA**, **KILIMAYA** y **OFICINAS** arriba del panel lateral cambian de mapa (o las teclas **1**, **2**, **3**). El Toybox abre en el último mapa que usaste. Lo puedes cambiar en **Ajustes › Abrir en**.
+**Laurencia**, **Kilimaya** y **Oficinas** arriba del panel lateral cambian de mapa (o las teclas **1**, **2**, **3**). El Toybox abre en el último mapa que usaste. Lo puedes cambiar en **Ajustes › Abrir en**.
 
 Cada mapa tiene sus propias notas, pines y año del juego.
 
@@ -26,11 +26,11 @@ Cada mapa tiene sus propias notas, pines y año del juego.
 | **2D** | El mapa plano, con el norte arriba, con los colores del mapa del juego. |
 | **3D** | El terreno con cerros y valles. Arrastra con clic derecho para girar e inclinar. |
 | **◀ / ▶** | Oculta o muestra el panel lateral (tecla **[**). |
-| **AJUSTAR** | Muestra otra vez el mapa entero, con el norte arriba (**F**). |
-| **YO** | Vuela a donde está tu cazador en la partida (**M**). |
-| **REGLA** | Mide distancias (**R**). Mira [Regla](#regla). |
+| **Ajustar** | Muestra otra vez el mapa entero, con el norte arriba (**F**). |
+| **Yo** | Vuela a donde está tu cazador en la partida (**M**). |
+| **Regla** | Mide distancias (**R**). Mira [Regla](#regla). |
 | **AÑO · DÍA** | El año y el día del juego en este mapa. Haz clic para abrir la página Notas. Un año del juego son 3 días. |
-| **+1 DÍA / +1 AÑO** | Solo cuando el mapa todavía no tiene reloj en la partida, o sin partida. Avanza el año a mano para que tus miembros de la manada envejezcan. |
+| **+1 Día / +1 Año** | Solo cuando el mapa todavía no tiene reloj en la partida, o sin partida. Avanza el año a mano para que tus miembros de la manada envejezcan. |
 
 **Tab** cambia entre 2D y 3D. **Ajustes › Vista del mapa** elige con cuál abre el Toybox.
 
@@ -55,8 +55,8 @@ La brújula gira con la vista 3D. Debajo, **DIRECCIÓN N 000°** te da la direcc
 
 ![Ayuda de la búsqueda](images/search-help.png)
 
-- **TODAS LAS ESPECIES** y una fila por cada animal de este mapa. Los números son cuántas **manadas** hay, no animales.
-- Haz clic en una especie para ver solo sus manadas. Haz clic en más especies para sumarlas. Haz clic otra vez en una para quitarla. **TODAS LAS ESPECIES** vuelve a mostrar todo.
+- **Todas las especies** y una fila por cada animal de este mapa. Los números son cuántas **manadas** hay, no animales.
+- Haz clic en una especie para ver solo sus manadas. Haz clic en más especies para sumarlas. Haz clic otra vez en una para quitarla. **Todas las especies** vuelve a mostrar todo.
 - **Todas las regiones** (no en Oficinas) muestra solo las manadas que viven en una región.
 - **Buscar especies y tus notas…** encuentra especies por nombre y también busca en todo lo que escribiste. Lo que coincide con tus notas sale en **EN TUS NOTAS** y le puedes hacer clic.
 
@@ -120,7 +120,7 @@ Cada interruptor se queda como lo dejaste.
 | Solo manadas que edité (notas, color o marcas) | Solo las manadas que tienen algo tuyo: un color, etiqueta, notas, comentario, miembro o marca de punto. |
 | Solo manadas sin notas escritas | Oculta las manadas en las que ya escribiste notas, comentarios o etiquetas. Sirve para ver lo que todavía no exploraste. |
 
-**IR A MI SIGUIENTE MARCADOR DEL JUEGO (N)** vuela a tus marcadores del juego uno por uno y dice a qué distancia está cada uno.
+**Ir a mi siguiente marcador del juego (n)** vuela a tus marcadores del juego uno por uno y dice a qué distancia está cada uno.
 
 ## Manadas en el mapa
 
@@ -181,7 +181,7 @@ Clic derecho en el suelo vacío: **Agregar un pin del Toybox aquí**. En una pan
 
 ![Regla](images/ruler.png)
 
-1. Presiona **REGLA** o **R**.
+1. Presiona **Regla** o **R**.
 2. Haz clic en puntos del mapa. Todos los que quieras. El primero dice EMPEZAR. Cada punto muestra la distancia que llevas.
 3. La lectura dice, por ejemplo: *1,835 m por el terreno · 1,513 m en línea recta · -34 m de altura*.
    - **por el terreno:** siguiendo los cerros, de punto a punto.

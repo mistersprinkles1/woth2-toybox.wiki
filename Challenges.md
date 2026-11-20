@@ -8,7 +8,7 @@ New hunts to go after every day and every week. Every Toybox hunter gets the sam
 
 At the top is your rank (like **HUNTER · ROOKIE**), your points, how many points to the next rank, and your day streak.
 
-Three views: **TODAY**, **WEEKLY** and **REWARDS**.
+Three views: **Today**, **Weekly** and **Rewards**.
 
 ## TODAY
 
@@ -84,7 +84,7 @@ Each card has a story from someone in the game and the rules in gold, like: *It 
 
 - Easy has 1 extra rule, Medium 2, Hard 3: sex, distance or weight.
 - Any matching harvest that week counts.
-- **SHOW ON THE MAP** shows only that animal's herds. **GO TO THIS MAP** switches maps.
+- **Show on the map** shows only that animal's herds. **Go to this map** switches maps.
 - **LAST WEEK** shows last week's three and whether you got them.
 
 ## REWARDS
@@ -175,7 +175,7 @@ Your title shows after your rank on this page and on the leaderboards.
 
 ## With a save
 
-The game writes new hunts to the save when it saves. The Toybox reads them by itself (or press **READ THE SAVE AGAIN** at the bottom). A challenge you finished stays finished.
+The game writes new hunts to the save when it saves. The Toybox reads them by itself (or press **Read the save again** at the bottom). A challenge you finished stays finished.
 
 Challenges count harvests from when the Toybox first read your hunting log on this page.
 

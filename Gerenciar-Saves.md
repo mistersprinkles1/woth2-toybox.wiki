@@ -14,31 +14,31 @@ O save que o jogo vai carregar: seu ranque, seu dinheiro e quando foi salvo pela
 
 | Botão | O que faz |
 |---|---|
-| **FAZER BACKUP** | Copia o save para *SaveData.bak* na mesma pasta. Nunca grava por cima de um .bak mais antigo. Para usar de novo, feche o jogo e renomeie de volta para *SaveData.nrgs*. |
+| **Fazer backup** | Copia o save para *SaveData.bak* na mesma pasta. Nunca grava por cima de um .bak mais antigo. Para usar de novo, feche o jogo e renomeie de volta para *SaveData.nrgs*. |
 | **SALVAR EM “nome”** | Aparece no lugar de FAZER BACKUP quando você está jogando uma cópia com nome. Grava o save do jogo de volta nessa cópia. |
-| **SALVAR COMO…** | Guarda o save como uma cópia com nome, tipo *Caçada de cervo*. Daí em diante, SALVAR EM grava nela. |
-| **EXPORTAR…** | Salva uma cópia onde você quiser, com a data, o ranque e o dinheiro no nome. |
-| **COMEÇAR DO ZERO…** | Apaga o save do jogo para o jogo começar um save novinho. Suas outras cópias ficam. Ele pergunta duas vezes, e o Steam Cloud tem que estar desligado. |
+| **Salvar como…** | Guarda o save como uma cópia com nome, tipo *Caçada de cervo*. Daí em diante, SALVAR EM grava nela. |
+| **Exportar…** | Salva uma cópia onde você quiser, com a data, o ranque e o dinheiro no nome. |
+| **Começar do zero…** | Apaga o save do jogo para o jogo começar um save novinho. Suas outras cópias ficam. Ele pergunta duas vezes, e o Steam Cloud tem que estar desligado. |
 
 ## Como ter dois saves
 
-1. Feche o jogo. Clique em **SALVAR COMO…** e dê um nome ao seu save.
-2. Clique em **COMEÇAR DO ZERO…** O save do jogo é apagado (sua cópia com nome fica).
+1. Feche o jogo. Clique em **Salvar como…** e dê um nome ao seu save.
+2. Clique em **Começar do zero…** O save do jogo é apagado (sua cópia com nome fica).
 3. Abra o jogo. Sem save, ele cria um novinho. Jogue e depois feche o jogo.
-4. Clique em **SALVAR COMO…** de novo e dê um nome ao save novo.
-5. Para trocar: feche o jogo, clique em **SALVAR EM “nome”** para guardar o que você jogou, depois use **CARREGAR** no outro.
+4. Clique em **Salvar como…** de novo e dê um nome ao save novo.
+5. Para trocar: feche o jogo, clique em **SALVAR EM “nome”** para guardar o que você jogou, depois use **Carregar** no outro.
 
 Deixe o Steam Cloud do Way of the Hunter 2 desligado o tempo todo.
 
-Esses passos também estão no app, em **▸ COMO MANTER DOIS SAVES** na página Saves.
+Esses passos também estão no app, em **▸ Como manter dois saves** na página Saves.
 
 ## SUAS CÓPIAS SALVAS
 
-No topo: **IMPORTAR SAVE…**, **SELECIONAR** e **LIMPAR…**
+No topo: **Importar save…**, **Selecionar** e **Limpar…**
 
 A lista tem três partes:
 - **SEUS SAVES:** cópias que você deu nome, renomeou ou importou.
-- **▸ BACKUPS AUTOMÁTICOS (N):** cópias que o Toybox fez sozinho, por exemplo antes de carregar outro save. Clique para abrir a lista. Agrupadas por dia. Aparecem as 10 mais novas, e **MOSTRAR OS N MAIS ANTIGOS** mostra o resto.
+- **▸ Backups automáticos (N):** cópias que o Toybox fez sozinho, por exemplo antes de carregar outro save. Clique para abrir a lista. Agrupadas por dia. Aparecem as 10 mais novas, e **Mostrar os N mais antigos** mostra o resto.
 - **GUARDADOS PARA SEMPRE:** o save original, se tiver. Não dá para excluir.
 
 Cada cópia mostra o nome (ou por que foi feita), a hora, o ranque e o dinheiro, e selos:
@@ -48,16 +48,16 @@ Cada cópia mostra o nome (ou por que foi feita), a hora, o ranque e o dinheiro,
 
 | Botão | O que faz |
 |---|---|
-| **CARREGAR** | Coloca essa cópia no jogo. O que está no jogo agora é guardado como cópia antes, então você sempre pode voltar. Depois abra o jogo e carregue seu save. Na cópia que já está no jogo o botão mostra **NO JOGO** e não dá para clicar. O mesmo vale para uma cópia mais antiga que é igual ao save do jogo. |
-| **EXCLUIR** | Exclui a cópia de vez (ele pergunta antes). |
+| **Carregar** | Coloca essa cópia no jogo. O que está no jogo agora é guardado como cópia antes, então você sempre pode voltar. Depois abra o jogo e carregue seu save. Na cópia que já está no jogo o botão mostra **No jogo** e não dá para clicar. O mesmo vale para uma cópia mais antiga que é igual ao save do jogo. |
+| **Excluir** | Exclui a cópia de vez (ele pergunta antes). |
 | **⋯ › Exportar uma cópia…** | Salva a cópia onde você quiser. |
 | **⋯ › Renomear…** | Dá um nome novo. As anotações vão junto. |
 
-**SELECIONAR** coloca uma caixinha em cada cópia, para você usar **EXPORTAR…** ou **EXCLUIR** em várias de uma vez. **TODOS** marca todas.
+**Selecionar** coloca uma caixinha em cada cópia, para você usar **Exportar…** ou **Excluir** em várias de uma vez. **Todos** marca todas.
 
-**IMPORTAR SAVE…** escolhe um arquivo de save (.nrgs ou .bak) e coloca no jogo. **Isso grava por cima do save do seu jogo sem backup.** Use FAZER BACKUP ou EXPORTAR… antes se quiser guardar ele.
+**Importar save…** escolhe um arquivo de save (.nrgs ou .bak) e coloca no jogo. **Isso grava por cima do save do seu jogo sem backup.** Use FAZER BACKUP ou EXPORTAR… antes se quiser guardar ele.
 
-**LIMPAR…** exclui os backups automáticos mais antigos e fica com os 20 mais novos. Nunca exclui uma cópia que você fez, renomeou ou importou, nem o original, nem o que está no jogo.
+**Limpar…** exclui os backups automáticos mais antigos e fica com os 20 mais novos. Nunca exclui uma cópia que você fez, renomeou ou importou, nem o original, nem o que está no jogo.
 
 As cópias ficam em `%LOCALAPPDATA%\woth2-toybox\backups`.
 

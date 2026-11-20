@@ -18,7 +18,7 @@ El códice del juego y cómo funcionan los trofeos, las estrellas, el envejecimi
 
 ![Spoiler tapado](images/enc-spoiler.png)
 
-Las páginas sobre cómo funciona el juego por dentro están borrosas: **SPOILER · MECÁNICAS DEL JUEGO · Haz clic para mostrar**. Con un clic se ve hasta que cierres la app. En las páginas de animales solo están tapadas algunas partes (Sentidos, Mejor lugar, Trofeo, Pelajes raros, Manejo de manadas).
+Las páginas sobre cómo funciona el juego por dentro están borrosas: **Spoiler · mecánicas del juego · Haz clic para mostrar**. Con un clic se ve hasta que cierres la app. En las páginas de animales solo están tapadas algunas partes (Sentidos, Mejor lugar, Trofeo, Pelajes raros, Manejo de manadas).
 
 ¿No quieres lo borroso? **Ajustes › Spoilers › Mostrar siempre**.
 

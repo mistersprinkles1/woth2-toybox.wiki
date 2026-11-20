@@ -42,6 +42,6 @@ Nunca cambia tu juego. Solo lee tu partida.
 
 ## ¿Encontraste un error o quieres que se agregue algo?
 
-Presiona **COMENTARIOS** en la barra de arriba (o **Ajustes › Enviar comentarios**). Aparece en la [página de Issues](https://github.com/mistersprinkles1/woth2-toybox/issues).
+Presiona **Comentarios** en la barra de arriba (o **Ajustes › Enviar comentarios**). Aparece en la [página de Issues](https://github.com/mistersprinkles1/woth2-toybox/issues).
 
-Para hablar de caza, preguntar o proponer ideas: el [Discord de Toybox](https://discord.gg/vCsrD4AVef) (botón **DISCORD** en la barra superior, o **Ajustes > Ayuda > ÚNETE AL DISCORD**).
+Para hablar de caza, preguntar o proponer ideas: el [Discord de Toybox](https://discord.gg/vCsrD4AVef) (botón **Discord** en la barra superior, o **Ajustes > Ayuda > Únete al discord**).

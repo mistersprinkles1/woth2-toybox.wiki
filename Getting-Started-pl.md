@@ -25,7 +25,7 @@ Działa przy włączonej funkcji Smart App Control w Windows 11. Jedyne programy
 
 ## Pierwsze uruchomienie
 
-**1. Komunikat.** Duży komunikat mówi, że Toybox to nieoficjalne narzędzie fanowskie. Kliknij **ROZUMIEM**. Pokazuje się przy każdym uruchomieniu, dopóki nie zaznaczysz **Nie pokazuj więcej**. Możesz go przywrócić przez **Ustawienia › POKAŻ KOMUNIKAT PONOWNIE**. **DOŁĄCZ DO DISCORDA** na komunikacie otwiera Discorda Toybox w przeglądarce. Komunikat zostaje na ekranie.
+**1. Komunikat.** Duży komunikat mówi, że Toybox to nieoficjalne narzędzie fanowskie. Kliknij **Rozumiem**. Pokazuje się przy każdym uruchomieniu, dopóki nie zaznaczysz **Nie pokazuj więcej**. Możesz go przywrócić przez **Ustawienia › Pokaż komunikat ponownie**. **DOŁĄCZ DO DISCORDA** na komunikacie otwiera Discorda Toybox w przeglądarce. Komunikat zostaje na ekranie.
 
 ![Komunikat na starcie](images/notice.png)
 
@@ -38,11 +38,11 @@ Działa przy włączonej funkcji Smart App Control w Windows 11. Jedyne programy
 Jeśli na komputerze gra więcej niż jedno konto Steam, używa zapisu konta, które jest teraz zalogowane w Steamie.
 
 Jeśli nie znajdzie zapisu, zobaczysz **Nie znaleziono pliku zapisu** z trzema przyciskami:
-- **WYBIERZ MÓJ PLIK ZAPISU…** wybierz zapis z innego miejsca (.nrgs albo .bak).
-- **GRAM NA KONSOLI** korzystaj bez zapisu: pełna mapa, każde stado i strefa potrzeb, twoje notatki i encyklopedia.
-- **SPRÓBUJ PONOWNIE** szuka jeszcze raz.
+- **Wybierz mój plik zapisu…** wybierz zapis z innego miejsca (.nrgs albo .bak).
+- **Gram na konsoli** korzystaj bez zapisu: pełna mapa, każde stado i strefa potrzeb, twoje notatki i encyklopedia.
+- **Spróbuj ponownie** szuka jeszcze raz.
 
-**3. Szukanie gry.** Toybox czyta mapy i encyklopedię z plików samej gry, więc szuka gry w twoich bibliotekach Steam. Jeśli ich nie znajdzie, zobaczysz **Gdzie jest gra?** Kliknij **ZNAJDŹ FOLDER GRY** i wybierz folder o nazwie „Way of the Hunter 2”. Żeby sprawdzić, gdzie on jest: w Steamie kliknij grę prawym przyciskiem › Zarządzaj › Przeglądaj pliki lokalne.
+**3. Szukanie gry.** Toybox czyta mapy i encyklopedię z plików samej gry, więc szuka gry w twoich bibliotekach Steam. Jeśli ich nie znajdzie, zobaczysz **Gdzie jest gra?** Kliknij **Znajdź folder gry** i wybierz folder o nazwie „Way of the Hunter 2”. Żeby sprawdzić, gdzie on jest: w Steamie kliknij grę prawym przyciskiem › Zarządzaj › Przeglądaj pliki lokalne.
 
 **4. Pierwszy raz na każdej mapie.** Gdy pierwszy raz otworzysz mapę, zobaczysz *Pierwszy raz na mapie Nowa Laurencja: odczytywanie plików gry* z paskiem ładowania. To dzieje się tylko raz. Po aktualizacji gry może się powtórzyć.
 
@@ -54,19 +54,19 @@ Górny pasek jest na każdej stronie:
 
 | Przycisk | Co robi |
 |---|---|
-| **MAPA** | Mapa łowiska. Zobacz [Mapa](Map-pl). |
-| **STATYSTYKI** | Twój dziennik polowań w liczbach i na wykresach. Zobacz [Statystyki](Stats-pl). |
-| **ENCYKLOPEDIA** | Kodeks gry oraz to, jak działają trofea, stada i nie tylko. Zobacz [Encyklopedia](Encyclopedia-pl). |
-| **ZAPISY** | Kopie zapasowe i kopie zapisów. Zobacz [Zapisy](Saves-pl). |
-| **WYZWANIA** | Wyzwania dzienne i tygodniowe oraz twoje nagrody. Zobacz [Wyzwania](Challenges-pl). |
-| **RANKING** | Porównaj swoje polowania z innymi myśliwymi z Toyboxa. Zobacz [Ranking](Leaderboard-pl). |
-| **USTAWIENIA** | Wszystkie opcje. Zobacz [Ustawienia](Settings-pl). |
-| **ODŚWIEŻ** | Czyta zapis jeszcze raz (F5). Bezpieczne, gdy gra działa. |
-| **NOWOŚCI · v1.3.1** | Co się zmieniło, wersja po wersji. Numer to wersja, którą masz. |
-| **MOD DO GRY** | Toybox Stats, mod, który wkłada twoją księgę łowiecką do gry: pobierz go i zobacz, jak go wgrać, na Windows i na Steam Deck / Linux. |
-| **WIKI** | Otwiera tę wiki. |
-| **DISCORD** | Otwiera Discorda Toybox w przeglądarce. |
-| **OPINIA** | Wyślij zgłoszenie błędu, poprawkę, prośbę albo opinię. |
+| **Mapa** | Mapa łowiska. Zobacz [Mapa](Map-pl). |
+| **Statystyki** | Twój dziennik polowań w liczbach i na wykresach. Zobacz [Statystyki](Stats-pl). |
+| **Encyklopedia** | Kodeks gry oraz to, jak działają trofea, stada i nie tylko. Zobacz [Encyklopedia](Encyclopedia-pl). |
+| **Zapisy** | Kopie zapasowe i kopie zapisów. Zobacz [Zapisy](Saves-pl). |
+| **Wyzwania** | Wyzwania dzienne i tygodniowe oraz twoje nagrody. Zobacz [Wyzwania](Challenges-pl). |
+| **Ranking** | Porównaj swoje polowania z innymi myśliwymi z Toyboxa. Zobacz [Ranking](Leaderboard-pl). |
+| **Ustawienia** | Wszystkie opcje. Zobacz [Ustawienia](Settings-pl). |
+| **Odśwież** | Czyta zapis jeszcze raz (F5). Bezpieczne, gdy gra działa. |
+| **Nowości · v1.3.1** | Co się zmieniło, wersja po wersji. Numer to wersja, którą masz. |
+| **Mod do gry** | Toybox Stats, mod, który wkłada twoją księgę łowiecką do gry: pobierz go i zobacz, jak go wgrać, na Windows i na Steam Deck / Linux. |
+| **Wiki** | Otwiera tę wiki. |
+| **Discord** | Otwiera Discorda Toybox w przeglądarce. |
+| **Opinia** | Wyślij zgłoszenie błędu, poprawkę, prośbę albo opinię. |
 | **?** | Klawisze i mysz (F1). |
 | **☕** (mały kubek, całkiem po prawej) | Wesprzyj Toybox. Niczego to nie odblokowuje ani nie kupuje. |
 
@@ -86,11 +86,11 @@ Gdy wyjdzie nowa wersja, karta mówi **Nowa wersja: X**:
 
 Na Linuksie karta ma zamiast tego **POBIERZ**: pobierz nowy plik i rozpakuj go na stary. Twoje notatki, ustawienia i zapisy zostają.
 
-Nie chcesz czekać do następnego uruchomienia? **Ustawienia › Aktualizacje › SPRAWDŹ AKTUALIZACJE** sprawdza od razu.
+Nie chcesz czekać do następnego uruchomienia? **Ustawienia › Aktualizacje › Sprawdź aktualizacje** sprawdza od razu.
 
 Po aktualizacji zobaczysz komunikat *Zaktualizowano do X.* Jeśli coś poszło nie tak, napisze dlaczego, a nowy plik zip możesz pobrać ręcznie ze [strony Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest).
 
-Kliknij **NOWOŚCI** na górnym pasku, żeby zobaczyć, co się zmieniło.
+Kliknij **Nowości** na górnym pasku, żeby zobaczyć, co się zmieniło.
 
 ## Gdzie co jest trzymane
 

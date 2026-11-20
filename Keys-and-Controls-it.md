@@ -2,7 +2,7 @@
 
 # Tasti e comandi
 
-Premi **?** nella barra in alto o **F1** per vederli nell'app. Su telefono è **Impostazioni › Aiuto › COMANDI TOUCH**.
+Premi **?** nella barra in alto o **F1** per vederli nell'app. Su telefono è **Impostazioni › Aiuto › Comandi touch**.
 
 ![Tasti](images/keys.png)
 

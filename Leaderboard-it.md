@@ -10,13 +10,13 @@ Le classifiche vengono calcolate dal diario di caccia nel tuo salvataggio, quind
 
 ![Partecipa](images/leaderboard-join.png)
 
-1. Apri **CLASSIFICA**.
+1. Apri **Classifica**.
 2. Scrivi il nome che vuoi nelle classifiche. All'inizio c'è il nome del tuo cacciatore.
-3. Premi **ACCEDI CON STEAM E PARTECIPA**. Si apre la pagina di Steam nel browser. Accedi lì e il Toybox va avanti da solo.
+3. Premi **Accedi con steam e partecipa**. Si apre la pagina di Steam nel browser. Accedi lì e il Toybox va avanti da solo.
 
 Perché Steam? Così il nome resta tuo. Nessun altro può usarlo, e torna su qualsiasi PC su cui accedi. Il Toybox non vede mai la tua password, e la classifica non tiene il tuo Steam ID.
 
-**Regole per il nome:** da 3 a 20 tra lettere, numeri, spazi, - _ o . Un nome a testa. I nomi che si leggono uguali (maiuscole diverse, spazi, 0 al posto di o) contano come già presi. Puoi cambiarlo una volta ogni 30 giorni con **CAMBIA NOME**.
+**Regole per il nome:** da 3 a 20 tra lettere, numeri, spazi, - _ o . Un nome a testa. I nomi che si leggono uguali (maiuscole diverse, spazi, 0 al posto di o) contano come già presi. Puoi cambiarlo una volta ogni 30 giorni con **Cambia nome**.
 
 Ogni account Steam ha un posto. Se ce l'ha già un altro dei tuoi cacciatori, il Toybox ti chiede se vuoi mettere questo cacciatore al suo posto.
 
@@ -24,7 +24,7 @@ Ogni account Steam ha un posto. Se ce l'ha già un altro dei tuoi cacciatori, il
 
 In alto: **IN CLASSIFICA COME** il tuo nome, il tuo rango e titolo, e la tua posizione nei punti sfida di questa stagione (*#3 su 11 · 70 punti stagione*).
 
-Gruppi: **RECORD, CACCIA, SPECIE, ARMI, SFIDE, TROFEI**. Quasi tutte le classifiche hanno **GENERALE** e **QUESTA STAGIONE**, e ogni classifica ha un lato **VANILLA** e un lato **MODDATO** (vedi [Vanilla e Moddato](#vanilla-e-moddato)). Le classifiche si aprono sul tuo lato.
+Gruppi: **Record, Caccia, Specie, Armi, Sfide, Trofei**. Quasi tutte le classifiche hanno **Generale** e **Questa stagione**, e ogni classifica ha un lato **Vanilla** e un lato **Moddato** (vedi [Vanilla e Moddato](#vanilla-e-moddato)). Le classifiche si aprono sul tuo lato.
 
 Un pallino verde accanto a un nome vuol dire che quel cacciatore è nel gioco in questo momento. Clicca un nome per la scheda di quel cacciatore.
 
@@ -32,37 +32,37 @@ Ogni classifica mostra il tuo valore e la tua posizione (*Tu #2 di 18*) e chi è
 
 ## Tutte le classifiche
 
-**RECORD**
+**Record**
 - **Tiro più lungo:** il tuo tiro più lungo su una preda.
 - **Serie più lunga con un colpo:** il maggior numero di prede di fila, ognuna abbattuta con un colpo solo. Se colpisci un animale e lo perdi, la serie si rompe. Serve la mod Toybox Stats attiva nel gioco.
 - **Cacce perfette (S++):** prede con una valutazione caccia S++.
 - **Punti stagione:** i punti delle sfide che hai concluso in questa stagione.
 
-**CACCIA**
+**Caccia**
 - **Prede:** tutte.
 - **Punti trofeo:** ogni animale che hai fatto imbalsamare dal tassidermista, con i punteggi trofeo sommati. Gli animali venduti non contano. Non deve per forza essere esposto nel tuo chalet.
 - **Trofei da 5 stelle.**
 - **Manti rari.** Gli animali della storia non contano.
 
-**SPECIE** (scegli un animale qualsiasi)
+**Specie** (scegli un animale qualsiasi)
 - **Miglior trofeo**, **Più pesante**, **Tiro più lungo** per quell'animale.
 - Il cervo mulo delle Montagne Rocciose ha due classifiche Miglior trofeo, **Tipico** e **Non tipico**, perché i palchi non tipici fanno molti più punti.
 
-**ARMI** (Fucile, Arco, Balestra, Fucile a canna liscia, poi *Ogni fucile* o un'arma precisa)
+**Armi** (Fucile, Arco, Balestra, Fucile a canna liscia, poi *Ogni fucile* o un'arma precisa)
 - **Prede** e **Tiro più lungo** con quella.
 
-**SFIDE**
+**Sfide**
 - **Punti sfida** (Generale) o **Punti stagione** (questa stagione).
 - **Questa settimana:** punti da lunedì alle 00:00 UTC.
 - **Sfide d'élite** e **Sfide super élite:** quante ne hai concluse.
 
-**TROFEI**
+**Trofei**
 - I trofei di stagione, in ordine di ori, poi argenti, poi bronzi.
 
 ## Stagioni
 
 - Una nuova stagione inizia il **1° di ogni mese** alle 00:00 UTC. La stagione 1 è andata dal 20 ottobre al 1° novembre 2026.
-- Le classifiche di **QUESTA STAGIONE** ripartono da zero ogni stagione. **GENERALE** mai.
+- Le classifiche di **Questa stagione** ripartono da zero ogni stagione. **Generale** mai.
 - Quando finisce una stagione, i primi 100 di ogni classifica vengono tenuti, e **1°, 2° e 3° di ogni classifica vincono un trofeo di stagione**, sul lato Vanilla e sul lato Moddato. Compaiono nella tua **VETRINA DEI TROFEI** (Sfide › Ricompense) e nella classifica TROFEI.
 - I trofei vengono assegnati 3 giorni dopo la fine della stagione, così le tue ultime cacce contano ancora se arrivano in ritardo. Possono vincerli solo i cacciatori che erano in classifica prima della fine della stagione.
 - I punti stagione non contano la crescita della serie né i bonus della serie. I punti sfida generali sì.
@@ -80,7 +80,7 @@ La classifica calcola ogni numero da questo. Nient'altro del tuo salvataggio vie
 
 ## Vanilla e Moddato
 
-Ci sono due gruppi di classifiche: **VANILLA** per le partite normali e **MODDATO** per quelle moddate.
+Ci sono due gruppi di classifiche: **Vanilla** per le partite normali e **Moddato** per quelle moddate.
 
 - Cosa ti mette su Moddato: altre mod nel gioco, file del gioco modificati, patch del gioco, trainer e salvataggi modificati. Anche un diario di caccia che non può essere vero: un animale su una mappa dove non vive, una munizione in un'arma di un altro calibro, o un tiro da più di 1.150 m.
 - La mod Toybox Stats no. Nemmeno ReShade e gli strumenti di frame generation o upscaling (OptiScaler, DLSS Enabler, FSR 3 frame gen).
@@ -89,8 +89,8 @@ Ci sono due gruppi di classifiche: **VANILLA** per le partite normali e **MODDAT
 
 ## Uscire
 
-**SMETTI DI CONDIVIDERE** in fondo. Il tuo nome e i tuoi numeri spariscono da ogni classifica e il Toybox smette di inviare il tuo diario di caccia. Puoi partecipare di nuovo quando vuoi. I tuoi punti tornano dal tuo salvataggio.
+**Smetti di condividere** in fondo. Il tuo nome e i tuoi numeri spariscono da ogni classifica e il Toybox smette di inviare il tuo diario di caccia. Puoi partecipare di nuovo quando vuoi. I tuoi punti tornano dal tuo salvataggio.
 
-**AGGIORNA** in fondo ricarica le classifiche.
+**Aggiorna** in fondo ricarica le classifiche.
 
 È una cosa separata da **Condividi i miei abbattimenti e il salvataggio** in [Impostazioni](Settings-it#aiuta-a-migliorare-i-punteggi-dei-trofei).

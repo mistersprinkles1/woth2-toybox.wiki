@@ -14,31 +14,31 @@ La sauvegarde que le jeu va charger : ton rang, ton argent et la date de la dern
 
 | Bouton | Ce qu'il fait |
 |---|---|
-| **SAUVEGARDER MAINTENANT** | Copie la sauvegarde dans *SaveData.bak* dans le même dossier. Il n'écrase jamais un ancien .bak. Pour t'en resservir, ferme le jeu et renomme-le en *SaveData.nrgs*. |
+| **Sauvegarder maintenant** | Copie la sauvegarde dans *SaveData.bak* dans le même dossier. Il n'écrase jamais un ancien .bak. Pour t'en resservir, ferme le jeu et renomme-le en *SaveData.nrgs*. |
 | **ENREGISTRER DANS « nom »** | S'affiche à la place de SAUVEGARDER MAINTENANT quand tu joues sur une copie nommée. Réécrit la sauvegarde du jeu dans cette copie. |
-| **ENREGISTRER SOUS…** | Garde la sauvegarde comme copie avec un nom, comme *Sortie wapiti*. Ensuite, ENREGISTRER DANS écrit dedans. |
-| **EXPORTER…** | Enregistre une copie où tu veux, nommée avec la date, le rang et l'argent. |
-| **REPARTIR DE ZÉRO…** | Supprime ta sauvegarde du jeu pour que le jeu en commence une toute nouvelle. Tes autres copies restent. Il demande deux fois, et il faut que Steam Cloud soit désactivé. |
+| **Enregistrer sous…** | Garde la sauvegarde comme copie avec un nom, comme *Sortie wapiti*. Ensuite, ENREGISTRER DANS écrit dedans. |
+| **Exporter…** | Enregistre une copie où tu veux, nommée avec la date, le rang et l'argent. |
+| **Repartir de zéro…** | Supprime ta sauvegarde du jeu pour que le jeu en commence une toute nouvelle. Tes autres copies restent. Il demande deux fois, et il faut que Steam Cloud soit désactivé. |
 
 ## Comment garder deux sauvegardes
 
-1. Ferme le jeu. Clique sur **ENREGISTRER SOUS…** et donne un nom à ta sauvegarde.
-2. Clique sur **REPARTIR DE ZÉRO…** La sauvegarde du jeu est supprimée (ta copie nommée reste).
+1. Ferme le jeu. Clique sur **Enregistrer sous…** et donne un nom à ta sauvegarde.
+2. Clique sur **Repartir de zéro…** La sauvegarde du jeu est supprimée (ta copie nommée reste).
 3. Lance le jeu. Sans sauvegarde, il en crée une toute nouvelle. Joue, puis ferme le jeu.
-4. Clique encore sur **ENREGISTRER SOUS…** et nomme la nouvelle sauvegarde.
-5. Pour changer : ferme le jeu, clique sur **ENREGISTRER DANS « nom »** pour garder celle sur laquelle tu as joué, puis **CHARGER** l'autre.
+4. Clique encore sur **Enregistrer sous…** et nomme la nouvelle sauvegarde.
+5. Pour changer : ferme le jeu, clique sur **ENREGISTRER DANS « nom »** pour garder celle sur laquelle tu as joué, puis **Charger** l'autre.
 
 Laisse Steam Cloud désactivé pour Way of the Hunter 2 tout du long.
 
-Ces étapes sont aussi dans l'appli, sous **▸ COMMENT GARDER DEUX SAUVEGARDES** sur la page Sauvegardes.
+Ces étapes sont aussi dans l'appli, sous **▸ Comment garder deux sauvegardes** sur la page Sauvegardes.
 
 ## TES COPIES
 
-En haut : **IMPORTER UNE SAUVEGARDE…**, **SÉLECTIONNER** et **NETTOYER…**
+En haut : **Importer une sauvegarde…**, **Sélectionner** et **Nettoyer…**
 
 La liste a trois parties :
 - **TES SAUVEGARDES :** les copies que tu as nommées, renommées ou importées.
-- **▸ SAUVEGARDES AUTOMATIQUES (N) :** les copies que le Toybox a faites tout seul, par exemple avant de charger une autre sauvegarde. Clique dessus pour ouvrir la liste. Groupées par jour. Les 10 plus récentes s'affichent, **AFFICHER LES N PLUS ANCIENS** montre le reste.
+- **▸ Sauvegardes automatiques (N) :** les copies que le Toybox a faites tout seul, par exemple avant de charger une autre sauvegarde. Clique dessus pour ouvrir la liste. Groupées par jour. Les 10 plus récentes s'affichent, **Afficher les N plus anciens** montre le reste.
 - **GARDÉ POUR DE BON :** la sauvegarde d'origine, s'il y en a une. Elle ne peut pas être supprimée.
 
 Chaque copie montre son nom (ou pourquoi elle a été faite), l'heure, le rang et l'argent, et des badges :
@@ -48,16 +48,16 @@ Chaque copie montre son nom (ou pourquoi elle a été faite), l'heure, le rang e
 
 | Bouton | Ce qu'il fait |
 |---|---|
-| **CHARGER** | Met cette copie dans le jeu. Ce qui est dans le jeu en ce moment est d'abord gardé comme copie, donc tu peux toujours revenir en arrière. Ensuite, lance le jeu et charge ta sauvegarde. Sur la copie qui est déjà dans le jeu, le bouton affiche **DANS LE JEU** et on ne peut pas cliquer dessus. Pareil pour une copie plus ancienne qui est identique à la sauvegarde du jeu. |
-| **SUPPRIMER** | Supprime la copie pour de bon (il demande d'abord). |
+| **Charger** | Met cette copie dans le jeu. Ce qui est dans le jeu en ce moment est d'abord gardé comme copie, donc tu peux toujours revenir en arrière. Ensuite, lance le jeu et charge ta sauvegarde. Sur la copie qui est déjà dans le jeu, le bouton affiche **Dans le jeu** et on ne peut pas cliquer dessus. Pareil pour une copie plus ancienne qui est identique à la sauvegarde du jeu. |
+| **Supprimer** | Supprime la copie pour de bon (il demande d'abord). |
 | **⋯ › Exporter une copie…** | Enregistre la copie où tu veux. |
 | **⋯ › Renommer…** | Lui donne un nouveau nom. Ses notes la suivent. |
 
-**SÉLECTIONNER** met une case à cocher sur chaque copie, pour pouvoir **EXPORTER…** ou **SUPPRIMER** plusieurs copies à la fois. **TOUS** les coche toutes.
+**Sélectionner** met une case à cocher sur chaque copie, pour pouvoir **Exporter…** ou **Supprimer** plusieurs copies à la fois. **Tout** les coche toutes.
 
-**IMPORTER UNE SAUVEGARDE…** choisit un fichier de sauvegarde (.nrgs ou .bak) et le met dans le jeu. **Ça écrase la sauvegarde de ton jeu sans sauvegarde de secours.** Utilise d'abord SAUVEGARDER MAINTENANT ou EXPORTER si tu veux la garder.
+**Importer une sauvegarde…** choisit un fichier de sauvegarde (.nrgs ou .bak) et le met dans le jeu. **Ça écrase la sauvegarde de ton jeu sans sauvegarde de secours.** Utilise d'abord SAUVEGARDER MAINTENANT ou EXPORTER si tu veux la garder.
 
-**NETTOYER…** supprime les sauvegardes automatiques les plus anciennes et garde les 20 plus récentes. Il ne supprime jamais une copie que tu as faite, renommée ou importée, l'originale, ni celle qui est dans le jeu.
+**Nettoyer…** supprime les sauvegardes automatiques les plus anciennes et garde les 20 plus récentes. Il ne supprime jamais une copie que tu as faite, renommée ou importée, l'originale, ni celle qui est dans le jeu.
 
 Les copies sont gardées dans `%LOCALAPPDATA%\woth2-toybox\backups`.
 

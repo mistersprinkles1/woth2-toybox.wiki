@@ -8,7 +8,7 @@ Nuove cacce da fare ogni giorno e ogni settimana. Tutti i cacciatori del Toybox 
 
 In alto c'è il tuo rango (per esempio **CACCIATORE · PRINCIPIANTE**), i tuoi punti, quanti punti mancano al prossimo rango e i tuoi giorni di fila.
 
-Tre viste: **OGGI**, **SETTIMANALI** e **RICOMPENSE**.
+Tre viste: **Oggi**, **Settimanali** e **Ricompense**.
 
 ## OGGI
 
@@ -84,7 +84,7 @@ Ogni scheda ha una storia raccontata da un personaggio del gioco e le regole in 
 
 - Facile ha 1 regola in più, Media 2, Difficile 3: sesso, distanza o peso.
 - Conta qualsiasi preda giusta fatta in quella settimana.
-- **MOSTRA SULLA MAPPA** mostra solo i branchi di quell'animale. **VAI A QUESTA MAPPA** cambia mappa.
+- **Mostra sulla mappa** mostra solo i branchi di quell'animale. **Vai a questa mappa** cambia mappa.
 - **SETTIMANA SCORSA** mostra le tre della settimana scorsa e se le hai fatte.
 
 ## RICOMPENSE
@@ -175,7 +175,7 @@ Il tuo titolo compare dopo il rango in questa pagina e nelle classifiche.
 
 ## Con un salvataggio
 
-Il gioco scrive le nuove cacce nel salvataggio quando salva. Il Toybox le legge da solo (oppure premi **RILEGGI IL SALVATAGGIO** in fondo). Una sfida che hai concluso resta conclusa.
+Il gioco scrive le nuove cacce nel salvataggio quando salva. Il Toybox le legge da solo (oppure premi **Rileggi il salvataggio** in fondo). Una sfida che hai concluso resta conclusa.
 
 Le sfide contano le prede da quando il Toybox ha letto per la prima volta il tuo diario di caccia in questa pagina.
 

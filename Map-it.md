@@ -15,7 +15,7 @@ Dove sta cosa:
 
 ## Mappe
 
-**LAURENTIA**, **KILIMAYA** e **QG** in cima al pannello laterale cambiano mappa (o i tasti **1**, **2**, **3**). Il Toybox si apre sull'ultima mappa che hai usato. Puoi cambiarlo in **Impostazioni › Aperto su**.
+**Laurentia**, **Kilimaya** e **Qg** in cima al pannello laterale cambiano mappa (o i tasti **1**, **2**, **3**). Il Toybox si apre sull'ultima mappa che hai usato. Puoi cambiarlo in **Impostazioni › Aperto su**.
 
 Ogni mappa ha le sue note, le sue puntine e il suo anno del gioco.
 
@@ -26,11 +26,11 @@ Ogni mappa ha le sue note, le sue puntine e il suo anno del gioco.
 | **2D** | La mappa piatta, col nord in alto, con i colori della mappa del gioco. |
 | **3D** | Il terreno con colline e valli. Trascina col tasto destro per girare e inclinare. |
 | **◀ / ▶** | Nasconde o mostra il pannello laterale (tasto **[**). |
-| **ADATTA** | Mostra di nuovo tutta la mappa, col nord in alto (**F**). |
-| **IO** | Vola dove si trova il tuo cacciatore nel salvataggio (**M**). |
-| **RIGHELLO** | Misura le distanze (**R**). Vedi [Righello](#righello). |
+| **Adatta** | Mostra di nuovo tutta la mappa, col nord in alto (**F**). |
+| **Io** | Vola dove si trova il tuo cacciatore nel salvataggio (**M**). |
+| **Righello** | Misura le distanze (**R**). Vedi [Righello](#righello). |
 | **ANNO · GIORNO** | L'anno e il giorno del gioco su questa mappa. Cliccalo per aprire la pagina Note. Un anno del gioco dura 3 giorni. |
-| **+1 GIORNO / +1 ANNO** | Solo quando la mappa non ha ancora un orologio nel salvataggio, o senza salvataggio. Fa avanzare l'anno a mano così i membri del tuo branco invecchiano. |
+| **+1 Giorno / +1 Anno** | Solo quando la mappa non ha ancora un orologio nel salvataggio, o senza salvataggio. Fa avanzare l'anno a mano così i membri del tuo branco invecchiano. |
 
 **Tab** passa da 2D a 3D. **Impostazioni › Vista mappa** sceglie con quale delle due parte il Toybox.
 
@@ -55,8 +55,8 @@ La bussola gira con la vista 3D. Sotto, **DIREZIONE N 000°** dà la direzione i
 
 ![Aiuto per la ricerca](images/search-help.png)
 
-- **TUTTE LE SPECIE** e una riga per ogni animale di questa mappa. I numeri contano i **branchi**, non gli animali.
-- Clicca una specie per vedere solo i suoi branchi. Clicca altre specie per aggiungerle. Cliccane una di nuovo per toglierla. **TUTTE LE SPECIE** mostra di nuovo tutto.
+- **Tutte le specie** e una riga per ogni animale di questa mappa. I numeri contano i **branchi**, non gli animali.
+- Clicca una specie per vedere solo i suoi branchi. Clicca altre specie per aggiungerle. Cliccane una di nuovo per toglierla. **Tutte le specie** mostra di nuovo tutto.
 - **Tutte le regioni** (non sul QG) mostra solo i branchi che vivono in una regione.
 - **Cerca specie e nelle tue note…** trova le specie per nome e cerca anche in tutto quello che hai scritto. I risultati dalle tue note compaiono sotto **NELLE TUE NOTE** e puoi cliccarli.
 
@@ -120,7 +120,7 @@ Ogni interruttore viene ricordato.
 | Solo i branchi che ho modificato (note, colore o segni) | Solo i branchi con qualcosa di tuo sopra: un colore, un'etichetta, note, un commento, un membro o il segno di una zona. |
 | Solo i branchi senza note scritte | Nasconde i branchi su cui hai già scritto note, commenti o etichette. Comodo per vedere cosa non hai ancora esplorato. |
 
-**VAI AL MIO PROSSIMO SEGNALE DEL GIOCO (N)** vola ai tuoi segnali del gioco uno alla volta e dice quanto è lontano ognuno.
+**Vai al mio prossimo segnale del gioco (n)** vola ai tuoi segnali del gioco uno alla volta e dice quanto è lontano ognuno.
 
 ## I branchi sulla mappa
 
@@ -181,7 +181,7 @@ Clic destro su un punto vuoto: **Aggiungi qui una puntina del Toybox**. Su un to
 
 ![Righello](images/ruler.png)
 
-1. Premi **RIGHELLO** o **R**.
+1. Premi **Righello** o **R**.
 2. Clicca dei punti sulla mappa. Quanti ne vuoi. Il primo dice INIZIO. Ogni punto mostra la distanza fatta fin lì.
 3. La misura dice per esempio: *1.835 m sul terreno · 1.513 m in linea d'aria · -34 m di dislivello*.
    - **sul terreno:** seguendo le colline, da punto a punto.

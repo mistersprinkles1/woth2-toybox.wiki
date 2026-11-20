@@ -10,7 +10,7 @@ In alto: il tuo nome da cacciatore, le date del diario e quante prede contiene.
 
 ## Filtri
 
-In PANORAMICA, ANIMALI, ARMI ed ELENCO PREDE ci sono quattro filtri: **Tutte le mappe**, **Tutte le specie**, **Tutte le armi** ed **Entrambi i sessi**. Spunta quello che vuoi vedere. Ogni voce ha accanto il suo numero. **Seleziona tutto** e **Cancella tutto** sono in cima a ogni lista. Se non spunti niente vuol dire tutto. **CANCELLA** spegne tutti i filtri.
+In PANORAMICA, ANIMALI, ARMI ed ELENCO PREDE ci sono quattro filtri: **Tutte le mappe**, **Tutte le specie**, **Tutte le armi** ed **Entrambi i sessi**. Spunta quello che vuoi vedere. Ogni voce ha accanto il suo numero. **Seleziona tutto** e **Cancella tutto** sono in cima a ogni lista. Se non spunti niente vuol dire tutto. **Cancella** spegne tutti i filtri.
 
 Ogni numero, grafico e tabella della pagina segue i filtri.
 
@@ -34,7 +34,7 @@ Questi due si vedono solo quando non c'è nessun filtro attivo.
 
 Le valutazioni caccia vanno **E, D, C, B, A, A+, A++, S, S+, S++** (da 0–9 a 90–100). Gli animali investiti mostrano *Investito*.
 
-**PARETE DEI TROFEI**: Tiro più lungo, Più pesante, Miglior trofeo (più stelle, poi punteggio) e i tuoi ultimi 5 Manto raro e unici. Ogni scheda mostra l'arma, la munizione, il peso, la condizione, la valutazione caccia, la distanza, la mappa e la data. **SALVA IMMAGINE** su Tiro più lungo, Più pesante e Miglior trofeo fa un'immagine della scheda da condividere.
+**PARETE DEI TROFEI**: Tiro più lungo, Più pesante, Miglior trofeo (più stelle, poi punteggio) e i tuoi ultimi 5 Manto raro e unici. Ogni scheda mostra l'arma, la munizione, il peso, la condizione, la valutazione caccia, la distanza, la mappa e la data. **Salva immagine** su Tiro più lungo, Più pesante e Miglior trofeo fa un'immagine della scheda da condividere.
 
 > **Palchi venduti.** Quando vendi palchi o corna, il gioco tiene solo le stelle, non il punteggio. Il Toybox mostra il punteggio più probabile con una **~** davanti. Manda l'animale dal tassidermista per tenere il punteggio vero.
 
@@ -58,7 +58,7 @@ Clicca una specie per la sua pagina:
 - **Armi usate** (cliccane una per aprire quell'arma), **Munizioni usate**, **Mappe**, **Manti e condizioni**, **Meteo**.
 - **Migliori valutazioni caccia** e **Prede più pesanti**, le prime 10.
 
-**TUTTE LE SPECIE** torna indietro.
+**Tutte le specie** torna indietro.
 
 ## I MIEI TROFEI
 
@@ -100,7 +100,7 @@ L'ora della morte è quella dell'orologio del gioco. La data è quando l'hai ven
 
 ## SFIDE
 
-Le sfide del gioco con i loro gradi: *grado 2 di 4*, una barra di avanzamento e gli obiettivi di ogni grado (*3 · 10 · 25 · 60*). **TUTTI / DA FARE / FATTO** le filtra.
+Le sfide del gioco con i loro gradi: *grado 2 di 4*, una barra di avanzamento e gli obiettivi di ogni grado (*3 · 10 · 25 · 60*). **Tutti / Da fare / Fatto** le filtra.
 
 ## MISSIONI
 

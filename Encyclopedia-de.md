@@ -18,7 +18,7 @@ Das Lexikon des Spiels, dazu wie Trophäen, Sterne, das Altern und Herden funkti
 
 ![Spoiler-Abdeckung](images/enc-spoiler.png)
 
-Seiten darüber, wie das Spiel unter der Haube funktioniert, sind verschwommen: **SPOILER · SPIELMECHANIK · Zum Anzeigen klicken**. Ein Klick zeigt sie, bis du die App schließt. Auf den Seiten der Tiere sind nur manche Teile abgedeckt (Sinne, Bester Ort, Trophäe, Seltene Felle, Herdenmanagement).
+Seiten darüber, wie das Spiel unter der Haube funktioniert, sind verschwommen: **Spoiler · Spielmechanik · Zum Anzeigen klicken**. Ein Klick zeigt sie, bis du die App schließt. Auf den Seiten der Tiere sind nur manche Teile abgedeckt (Sinne, Bester Ort, Trophäe, Seltene Felle, Herdenmanagement).
 
 Willst du keine Unschärfe? **Einstellungen › Spoiler › Immer anzeigen**.
 

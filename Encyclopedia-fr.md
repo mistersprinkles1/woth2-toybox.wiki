@@ -18,7 +18,7 @@ Le codex du jeu, plus comment marchent les trophées, les étoiles, le vieilliss
 
 ![Cache anti-spoiler](images/enc-spoiler.png)
 
-Les pages qui expliquent comment le jeu marche en coulisses sont floutées : **SPOILER · MÉCANIQUES DU JEU · Clique pour afficher**. Un clic l'affiche jusqu'à ce que tu fermes l'appli. Sur les pages des animaux, seules certaines parties sont cachées (Sens, Meilleur endroit, Trophée, Pelages rares, Gestion de troupeau).
+Les pages qui expliquent comment le jeu marche en coulisses sont floutées : **Spoiler · mécaniques du jeu · Clique pour afficher**. Un clic l'affiche jusqu'à ce que tu fermes l'appli. Sur les pages des animaux, seules certaines parties sont cachées (Sens, Meilleur endroit, Trophée, Pelages rares, Gestion de troupeau).
 
 Tu ne veux pas du flou ? **Paramètres › Spoilers › Toujours afficher**.
 

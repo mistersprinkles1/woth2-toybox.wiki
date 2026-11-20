@@ -9,13 +9,13 @@ Non. La carte, les notes, les statistiques, les défis et le classement ne font 
 Oui. Laisse-le ouvert sur un deuxième écran. Il lit la nouvelle sauvegarde à chaque sauvegarde du jeu. CHARGER, IMPORTER UNE SAUVEGARDE et REPARTIR DE ZÉRO attendent que le jeu soit fermé.
 
 ### Mon nouveau prélèvement ne s'affiche pas.
-Le jeu n'écrit les chasses dans la sauvegarde que quand il sauvegarde. Sauvegarde dans le jeu (ou attends qu'il le fasse), puis clique sur **ACTUALISER** (F5). Sur le site web, importe de nouveau ta sauvegarde.
+Le jeu n'écrit les chasses dans la sauvegarde que quand il sauvegarde. Sauvegarde dans le jeu (ou attends qu'il le fasse), puis clique sur **Actualiser** (F5). Sur le site web, importe de nouveau ta sauvegarde.
 
 ### « Aucun fichier de sauvegarde trouvé »
-Choisis ta sauvegarde avec **CHOISIR MON FICHIER DE SAUVEGARDE…** Elle est dans `%LOCALAPPDATA%\WOTH2\Saved\SaveGames\Account_<number>\SaveData.nrgs`. Tu es sur console ? Clique sur **JE JOUE SUR CONSOLE**.
+Choisis ta sauvegarde avec **Choisir mon fichier de sauvegarde…** Elle est dans `%LOCALAPPDATA%\WOTH2\Saved\SaveGames\Account_<number>\SaveData.nrgs`. Tu es sur console ? Clique sur **Je joue sur console**.
 
 ### « Où est le jeu ? »
-Clique sur **TROUVER LE DOSSIER DU JEU** et choisis le dossier qui s'appelle « Way of the Hunter 2 ». Dans Steam : clic droit sur le jeu › Gérer › Parcourir les fichiers locaux pour voir où il est.
+Clique sur **Trouver le dossier du jeu** et choisis le dossier qui s'appelle « Way of the Hunter 2 ». Dans Steam : clic droit sur le jeu › Gérer › Parcourir les fichiers locaux pour voir où il est.
 
 ### Le premier chargement de la carte est lent.
 La première fois sur chaque carte, il lit les fichiers du jeu. Ensuite, c'est rapide. Après une mise à jour du jeu, il les relit une fois.
@@ -37,7 +37,7 @@ Tu n'as pas encore trouvé cette zone dans le jeu. Pour la voir sur la carte, ac
 
 ### Il manque des troupeaux sur la carte.
 - **Calques › Troupeaux non découverts** est désactivé, donc les troupeaux que tu n'as pas trouvés sont cachés.
-- Un filtre d'espèce est actif. Clique sur **TOUTES LES ESPÈCES**.
+- Un filtre d'espèce est actif. Clique sur **Toutes les espèces**.
 - **Seulement les troupeaux que j'ai modifiés** ou **Seulement les troupeaux sans notes écrites** est activé.
 - Une région est choisie. Remets **Toutes les régions**.
 
@@ -51,16 +51,16 @@ La zone existe bien. Le jeu met ses indices (couches, coins d'alimentation et po
 Chaque troupeau de la carte est dans le jeu. Un troupeau n'apparaît sur la carte du jeu qu'une fois que tu as trouvé une de ses zones de besoin. Chaque troupeau a ses propres points d'alimentation, d'eau et de repos, et ils peuvent être loin de l'icône du troupeau. Un troupeau a 3 zones de chaque sorte mais n'en utilise qu'une de chaque. Il ne passe aux 2 autres que quand il est beaucoup chassé là où il est. Clique sur le troupeau pour voir les 9. Celles que tu n'as pas trouvées s'affichent quand tu actives **Calques › Zones de besoin que je n'ai pas trouvées**, dans une couleur plus sombre. Avec ta sauvegarde chargée, les zones que le troupeau utilise vraiment sont dessinées plus grandes. Vérifie les trois sortes, pas seulement l'eau.
 
 ### Mes notes ont disparu sur le site web.
-Le navigateur a été vidé. Si la sauvegarde cloud était activée, tape ton code dans **Paramètres › Sauvegarde cloud › J'AI UN CODE…** pour les récupérer. Active la sauvegarde cloud pour que ça ne se reproduise pas.
+Le navigateur a été vidé. Si la sauvegarde cloud était activée, tape ton code dans **Paramètres › Sauvegarde cloud › J'ai un code…** pour les récupérer. Active la sauvegarde cloud pour que ça ne se reproduise pas.
 
 ### Comment passer mes notes sur un autre PC ou téléphone ?
-**Paramètres › Sauvegarde cloud**, ou **Paramètres › Tes infos › EXPORTER MES FICHIERS** et importe-les sur l'autre.
+**Paramètres › Sauvegarde cloud**, ou **Paramètres › Tes infos › Exporter mes fichiers** et importe-les sur l'autre.
 
 ### Pourquoi mes défis ne se cochent pas ?
 Pour les défis du jour, seuls les prélèvements sur cette carte et ce jour-là (UTC) comptent. Le jeu doit d'abord sauvegarder. Les défis comptent les prélèvements à partir du moment où le Toybox a lu ton journal de chasse pour la première fois sur la page Défis.
 
 ### Les infos sont-elles officielles ?
-Non. Le Toybox est un outil non officiel fait par un fan, pas fait par THQ Nordic ou Nine Rocks Games ni lié à eux. Tout ce qu'il contient peut être faux ou dépassé après une mise à jour du jeu. Tu vois une erreur ? Envoie une **Correction** avec **AVIS**.
+Non. Le Toybox est un outil non officiel fait par un fan, pas fait par THQ Nordic ou Nine Rocks Games ni lié à eux. Tout ce qu'il contient peut être faux ou dépassé après une mise à jour du jeu. Tu vois une erreur ? Envoie une **Correction** avec **Avis**.
 
 ### Est-ce que c'est payant ?
 Non. C'est gratuit. Si tu veux soutenir le projet, tu peux [m'offrir un café](https://buymeacoffee.com/thebaadgoaty).
@@ -69,4 +69,4 @@ Non. C'est gratuit. Si tu veux soutenir le projet, tu peux [m'offrir un café](h
 Oui. L'appli a un téléchargement Linux sur la [page Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest). Elle te prévient quand une nouvelle version sort. Le site web marche sur tout ce qui a un navigateur.
 
 ### Comment signaler un bug ?
-**AVIS** dans la barre du haut, ou **Paramètres › Donner mon avis**. Dis ce qui s'est passé, sur quoi tu as cliqué et ce que tu attendais. Ça arrive sur la [page Issues](https://github.com/mistersprinkles1/woth2-toybox/issues).
+**Avis** dans la barre du haut, ou **Paramètres › Donner mon avis**. Dis ce qui s'est passé, sur quoi tu as cliqué et ce que tu attendais. Ça arrive sur la [page Issues](https://github.com/mistersprinkles1/woth2-toybox/issues).

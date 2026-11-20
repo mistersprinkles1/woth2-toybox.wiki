@@ -2,7 +2,7 @@
 
 # Keys and controls
 
-Press **?** in the top bar or **F1** to see these in the app. On a phone it's **Settings > Help > TOUCH CONTROLS**.
+Press **?** in the top bar or **F1** to see these in the app. On a phone it's **Settings > Help > Touch controls**.
 
 ![Keys](images/keys.png)
 

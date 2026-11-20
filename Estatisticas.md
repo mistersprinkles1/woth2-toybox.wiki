@@ -10,7 +10,7 @@ No topo: seu nome de caçador, as datas do registro e quantas coletas ele tem.
 
 ## Filtros
 
-Em VISÃO GERAL, ANIMAIS, ARMAS e REGISTRO DE COLETAS há quatro filtros: **Todos os mapas**, **Todas as espécies**, **Todas as armas** e **Ambos os sexos**. Marque o que você quer ver. Cada valor mostra a contagem ao lado. **Selecionar tudo** e **Limpar tudo** ficam no topo de cada lista. Nada marcado quer dizer tudo. **LIMPAR** desliga todos os filtros.
+Em VISÃO GERAL, ANIMAIS, ARMAS e REGISTRO DE COLETAS há quatro filtros: **Todos os mapas**, **Todas as espécies**, **Todas as armas** e **Ambos os sexos**. Marque o que você quer ver. Cada valor mostra a contagem ao lado. **Selecionar tudo** e **Limpar tudo** ficam no topo de cada lista. Nada marcado quer dizer tudo. **Limpar** desliga todos os filtros.
 
 Todo número, gráfico e tabela da página segue os filtros.
 
@@ -34,7 +34,7 @@ Esses dois só aparecem quando não tem nenhum filtro ligado.
 
 As classificações da caça vão **E, D, C, B, A, A+, A++, S, S+, S++** (0–9 até 90–100). Atropelamento aparece como *Atropelamento*.
 
-**PAREDE DE TROFÉUS**: Tiro mais longo, Mais pesado, Melhor troféu (mais estrelas, depois pontuação) e os 5 mais recentes em Pelagem rara e únicos. Cada cartão mostra a arma, a munição, o peso, o condicionamento, a classificação da caça, a distância, o mapa e a data. **SALVAR IMAGEM** em Tiro mais longo, Mais pesado e Melhor troféu faz uma imagem do cartão para compartilhar.
+**PAREDE DE TROFÉUS**: Tiro mais longo, Mais pesado, Melhor troféu (mais estrelas, depois pontuação) e os 5 mais recentes em Pelagem rara e únicos. Cada cartão mostra a arma, a munição, o peso, o condicionamento, a classificação da caça, a distância, o mapa e a data. **Salvar imagem** em Tiro mais longo, Mais pesado e Melhor troféu faz uma imagem do cartão para compartilhar.
 
 > **Galhadas vendidas.** Quando você vende galhadas ou chifres, o jogo guarda só as estrelas, não a pontuação. O Toybox mostra a pontuação mais provável com um **~** na frente. Mande o animal para a taxidermia para guardar a pontuação real.
 
@@ -58,7 +58,7 @@ Clique numa espécie para abrir a página dela:
 - **Armas usadas** (clique numa para abrir a arma), **Munições usadas**, **Mapas**, **Pelagens e condições**, **Clima**.
 - **Melhores classificações da caça** e **Coletas mais pesadas**, as 10 melhores.
 
-**TODAS AS ESPÉCIES** volta.
+**Todas as espécies** volta.
 
 ## MEUS TROFÉUS
 
@@ -100,7 +100,7 @@ A hora da morte é pelo relógio do jogo. A data é quando você vendeu ou empal
 
 ## DESAFIOS
 
-Os desafios do próprio jogo com seus graus: *grau 2 de 4*, uma barra de progresso e as metas de cada grau (*3 · 10 · 25 · 60*). **TODOS / A FAZER / FEITO** filtra a lista.
+Os desafios do próprio jogo com seus graus: *grau 2 de 4*, uma barra de progresso e as metas de cada grau (*3 · 10 · 25 · 60*). **Todos / A fazer / Feito** filtra a lista.
 
 ## MISSÕES
 

@@ -10,7 +10,7 @@ Oben: dein Jägername, die Daten des Protokolls und wie viele Erlegungen drinste
 
 ## Filter
 
-Bei ÜBERSICHT, TIERE, WAFFEN und ERLEGUNGSLISTE gibt es vier Filter: **Alle Karten**, **Alle Arten**, **Alle Waffen** und **Beide Geschlechter**. Kreuz an, was du sehen willst. Neben jedem Wert steht, wie oft er vorkommt. **Alle auswählen** und **Alles leeren** stehen oben in jeder Liste. Nichts angekreuzt heißt alles. **LEEREN** schaltet jeden Filter aus.
+Bei ÜBERSICHT, TIERE, WAFFEN und ERLEGUNGSLISTE gibt es vier Filter: **Alle Karten**, **Alle Arten**, **Alle Waffen** und **Beide Geschlechter**. Kreuz an, was du sehen willst. Neben jedem Wert steht, wie oft er vorkommt. **Alle auswählen** und **Alles leeren** stehen oben in jeder Liste. Nichts angekreuzt heißt alles. **Leeren** schaltet jeden Filter aus.
 
 Jede Zahl, jedes Diagramm und jede Tabelle auf der Seite folgt den Filtern.
 
@@ -34,7 +34,7 @@ Diese beiden siehst du nur, wenn kein Filter an ist.
 
 Jagdwertungen gehen **E, D, C, B, A, A+, A++, S, S+, S++** (0–9 bis 90–100). Verkehrsopfer zeigen *Verkehrstot*.
 
-**TROPHÄENWAND**: Weitester Schuss, Schwerstes, Beste Trophäe (meiste Sterne, dann Punkte) und deine 5 neuesten seltenen Felle & Einzigartigen. Jede Karte zeigt Waffe, Munition, Gewicht, Fitness, Jagdwertung, Distanz, Karte und Datum. **BILD SPEICHERN** bei Weitester Schuss, Schwerstes und Beste Trophäe macht ein Bild der Karte zum Teilen.
+**TROPHÄENWAND**: Weitester Schuss, Schwerstes, Beste Trophäe (meiste Sterne, dann Punkte) und deine 5 neuesten seltenen Felle & Einzigartigen. Jede Karte zeigt Waffe, Munition, Gewicht, Fitness, Jagdwertung, Distanz, Karte und Datum. **Bild speichern** bei Weitester Schuss, Schwerstes und Beste Trophäe macht ein Bild der Karte zum Teilen.
 
 > **Verkaufte Geweihe.** Wenn du Geweihe oder Hörner verkaufst, behält das Spiel nur die Sterne, nicht die Punkte. Die Toybox zeigt die wahrscheinlichsten Punkte mit einem **~** davor. Schick das Tier zum Präparator, um die echten Punkte zu behalten.
 
@@ -58,7 +58,7 @@ Klick auf eine Art für ihre eigene Seite:
 - **Benutzte Waffen** (klick eine an, um diese Waffe zu öffnen), **Benutzte Munition**, **Karten**, **Felle und Zustände**, **Wetter**.
 - **Beste Jagdwertungen** und **Schwerste Erlegungen**, jeweils die Top 10.
 
-**ALLE ARTEN** geht zurück.
+**Alle Arten** geht zurück.
 
 ## MEINE TROPHÄEN
 
@@ -100,7 +100,7 @@ Die Todeszeit ist die Spieluhr. Das Datum ist, wann du das Tier verkauft oder pr
 
 ## HERAUSFORDERUNGEN
 
-Die Herausforderungen des Spiels mit ihren Stufen: *Stufe 2 von 4*, ein Fortschrittsbalken und die Ziele der Stufen (*3 · 10 · 25 · 60*). **ALLE / ZU ERLEDIGEN / ERLEDIGT** filtert sie.
+Die Herausforderungen des Spiels mit ihren Stufen: *Stufe 2 von 4*, ein Fortschrittsbalken und die Ziele der Stufen (*3 · 10 · 25 · 60*). **Alle / Zu erledigen / Erledigt** filtert sie.
 
 ## MISSIONEN
 

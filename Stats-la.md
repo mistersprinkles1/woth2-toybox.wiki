@@ -10,7 +10,7 @@ Arriba: tu nombre de cazador, las fechas de la bitácora y cuántas presas tiene
 
 ## Filtros
 
-En RESUMEN, ANIMALES, ARMAS y REGISTRO DE PRESAS hay cuatro filtros: **Todos los mapas**, **Todas las especies**, **Todas las armas** y **Ambos sexos**. Marca lo que quieras ver. Cada opción tiene al lado cuántas hay. **Seleccionar todo** y **Borrar todo** están arriba de cada lista. Si no marcas nada, se muestra todo. **BORRAR** apaga todos los filtros.
+En RESUMEN, ANIMALES, ARMAS y REGISTRO DE PRESAS hay cuatro filtros: **Todos los mapas**, **Todas las especies**, **Todas las armas** y **Ambos sexos**. Marca lo que quieras ver. Cada opción tiene al lado cuántas hay. **Seleccionar todo** y **Borrar todo** están arriba de cada lista. Si no marcas nada, se muestra todo. **Borrar** apaga todos los filtros.
 
 Todos los números, gráficas y tablas de la página siguen los filtros.
 
@@ -34,7 +34,7 @@ Estos dos solo salen cuando no hay ningún filtro puesto.
 
 Las clasificaciones de caza van **E, D, C, B, A, A+, A++, S, S+, S++** (de 0–9 hasta 90–100). Un animal atropellado muestra *Animal atropellado*.
 
-**Pared de trofeos**: Tiro más largo, Más pesado, Mejor trofeo (más estrellas, y después puntuación) y tus 5 Pelaje raro y únicos más nuevos. Cada tarjeta muestra el arma, la munición, el peso, el estado físico, la clasificación de caza, la distancia, el mapa y la fecha. **GUARDAR IMAGEN** en Tiro más largo, Más pesado y Mejor trofeo hace una imagen de la tarjeta para compartir.
+**Pared de trofeos**: Tiro más largo, Más pesado, Mejor trofeo (más estrellas, y después puntuación) y tus 5 Pelaje raro y únicos más nuevos. Cada tarjeta muestra el arma, la munición, el peso, el estado físico, la clasificación de caza, la distancia, el mapa y la fecha. **Guardar imagen** en Tiro más largo, Más pesado y Mejor trofeo hace una imagen de la tarjeta para compartir.
 
 > **Cornamentas vendidas.** Cuando vendes cornamentas o cuernos, el juego solo guarda las estrellas, no la puntuación. El Toybox muestra la puntuación más probable con una **~** adelante. Manda el animal a disecar para quedarte con la puntuación real.
 
@@ -58,7 +58,7 @@ Haz clic en una especie para ver su propia página:
 - **Armas usadas** (haz clic en una para abrir esa arma), **Munición usada**, **Mapas**, **Pelajes y condiciones**, **Clima**.
 - **Mejores clasificaciones de caza** y **Presas más pesadas**, las 10 mejores.
 
-**TODAS LAS ESPECIES** te regresa.
+**Todas las especies** te regresa.
 
 ## MIS TROFEOS
 
@@ -100,7 +100,7 @@ La hora de muerte es la del reloj del juego. La fecha es cuando lo vendiste o lo
 
 ## DESAFÍOS
 
-Los desafíos propios del juego con sus niveles: *nivel 2 de 4*, una barra de progreso y las metas de cada nivel (*3 · 10 · 25 · 60*). **TODOS / POR HACER / HECHO** los filtra.
+Los desafíos propios del juego con sus niveles: *nivel 2 de 4*, una barra de progreso y las metas de cada nivel (*3 · 10 · 25 · 60*). **Todos / Por hacer / Hecho** los filtra.
 
 ## MISIONES
 

@@ -44,4 +44,4 @@ WOTH2 Toybox 是 **Way of the Hunter 2** 的免費輔助應用程式。它會顯
 
 按頂端列的 **意見回饋**（或 **設定 › 傳送意見**）。它會出現在 [Issues 頁面](https://github.com/mistersprinkles1/woth2-toybox/issues)上。
 
-聊狩獵、提問或分享想法，請到 [Toybox 的 Discord](https://discord.gg/vCsrD4AVef)（頂部列的 **DISCORD** 按鈕，或 **設定 > 說明 > 加入 DISCORD**）。
+聊狩獵、提問或分享想法，請到 [Toybox 的 Discord](https://discord.gg/vCsrD4AVef)（頂部列的 **Discord** 按鈕，或 **設定 > 說明 > 加入 Discord**）。

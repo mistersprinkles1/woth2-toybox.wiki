@@ -10,7 +10,7 @@ En haut : ton nom de chasseur, les dates du journal et le nombre de prélèvemen
 
 ## Filtres
 
-Sur APERÇU, ANIMAUX, ARMES et LISTE DES PRÉLÈVEMENTS, il y a quatre filtres : **Toutes les cartes**, **Toutes les espèces**, **Toutes les armes** et **Les deux sexes**. Coche ce que tu veux voir. Chaque valeur a son nombre à côté. **Tout sélectionner** et **Tout effacer** sont en haut de chaque liste. Rien de coché, ça veut dire tout. **EFFACER** désactive tous les filtres.
+Sur APERÇU, ANIMAUX, ARMES et LISTE DES PRÉLÈVEMENTS, il y a quatre filtres : **Toutes les cartes**, **Toutes les espèces**, **Toutes les armes** et **Les deux sexes**. Coche ce que tu veux voir. Chaque valeur a son nombre à côté. **Tout sélectionner** et **Tout effacer** sont en haut de chaque liste. Rien de coché, ça veut dire tout. **Effacer** désactive tous les filtres.
 
 Chaque chiffre, graphique et tableau de la page suit les filtres.
 
@@ -34,7 +34,7 @@ Ces deux-là ne s'affichent que quand aucun filtre n'est actif.
 
 Les classements de chasse vont de **E, D, C, B, A, A+, A++, S, S+, S++** (de 0–9 à 90–100). Un animal tué sur la route affiche *Animal tué sur la route*.
 
-**MUR DES TROPHÉES** : Tir le plus lointain, Le plus lourd, Meilleur trophée (le plus d'étoiles, puis le score) et tes 5 derniers Pelage rare et unique. Chaque carte montre l'arme, la munition, le poids, la condition, le classement de chasse, la distance, la carte et la date. **ENREGISTRER L'IMAGE** sur Tir le plus lointain, Le plus lourd et Meilleur trophée fait une image de la carte à partager.
+**MUR DES TROPHÉES** : Tir le plus lointain, Le plus lourd, Meilleur trophée (le plus d'étoiles, puis le score) et tes 5 derniers Pelage rare et unique. Chaque carte montre l'arme, la munition, le poids, la condition, le classement de chasse, la distance, la carte et la date. **Enregistrer l'image** sur Tir le plus lointain, Le plus lourd et Meilleur trophée fait une image de la carte à partager.
 
 > **Bois vendus.** Quand tu vends des bois ou des cornes, le jeu ne garde que les étoiles, pas le score. Le Toybox montre le score le plus probable avec un **~** devant. Envoie l'animal à l'empaillage pour garder le vrai score.
 
@@ -58,7 +58,7 @@ Clique sur une espèce pour sa propre page :
 - **Armes utilisées** (clique sur une pour ouvrir cette arme), **Munitions utilisées**, **Cartes**, **Pelages et états**, **Météo**.
 - **Meilleurs classements de chasse** et **Prélèvements les plus lourds**, les 10 premiers.
 
-**TOUTES LES ESPÈCES** revient en arrière.
+**Toutes les espèces** revient en arrière.
 
 ## MES TROPHÉES
 
@@ -100,7 +100,7 @@ L'heure de la mort, c'est l'horloge du jeu. La date, c'est quand tu l'as vendu o
 
 ## DÉFIS
 
-Les défis du jeu avec leurs niveaux : *niveau 2 sur 4*, une barre de progression, et les objectifs de chaque niveau (*3 · 10 · 25 · 60*). **TOUT / À FAIRE / FAIT** les filtre.
+Les défis du jeu avec leurs niveaux : *niveau 2 sur 4*, une barre de progression, et les objectifs de chaque niveau (*3 · 10 · 25 · 60*). **Tout / À faire / Fait** les filtre.
 
 ## MISSIONS
 

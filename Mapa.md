@@ -15,7 +15,7 @@ O que fica onde:
 
 ## Mapas
 
-**LAURENTIA**, **KILIMAYA** e **SEDE** no topo do painel lateral trocam de mapa (ou as teclas **1**, **2**, **3**). O Toybox abre no último mapa que você usou. Dá para mudar isso em **Ajustes › Abrir em**.
+**Laurentia**, **Kilimaya** e **Sede** no topo do painel lateral trocam de mapa (ou as teclas **1**, **2**, **3**). O Toybox abre no último mapa que você usou. Dá para mudar isso em **Ajustes › Abrir em**.
 
 Cada mapa tem suas próprias anotações, marcadores e ano do jogo.
 
@@ -26,11 +26,11 @@ Cada mapa tem suas próprias anotações, marcadores e ano do jogo.
 | **2D** | O mapa plano, norte para cima, nas cores do próprio mapa do jogo. |
 | **3D** | O terreno com morros e vales. Arraste com o botão direito para girar e inclinar. |
 | **◀ / ▶** | Esconde ou mostra o painel lateral (tecla **[**). |
-| **AJUSTAR** | Mostra o mapa inteiro de novo, norte para cima (**F**). |
-| **EU** | Vai até onde seu caçador está no save (**M**). |
-| **RÉGUA** | Mede distâncias (**R**). Veja [Régua](#régua). |
+| **Ajustar** | Mostra o mapa inteiro de novo, norte para cima (**F**). |
+| **Eu** | Vai até onde seu caçador está no save (**M**). |
+| **Régua** | Mede distâncias (**R**). Veja [Régua](#régua). |
 | **ANO · DIA** | O ano e o dia do jogo neste mapa. Clique para abrir a página ANOTAÇÕES. Um ano do jogo tem 3 dias. |
-| **+1 DIA / +1 ANO** | Só quando o mapa ainda não tem relógio no save, ou sem save. Passa o ano na mão para os membros do rebanho envelhecerem. |
+| **+1 Dia / +1 Ano** | Só quando o mapa ainda não tem relógio no save, ou sem save. Passa o ano na mão para os membros do rebanho envelhecerem. |
 
 **Tab** troca entre 2D e 3D. **Ajustes › Visão do mapa** escolhe em qual o Toybox abre.
 
@@ -55,8 +55,8 @@ A bússola gira com a vista 3D. Embaixo dela, **DIREÇÃO N 000°** dá a direç
 
 ![Ajuda da busca](images/search-help.png)
 
-- **TODAS AS ESPÉCIES** e uma linha para cada animal deste mapa. Os números são quantidades de **rebanhos**, não de animais.
-- Clique numa espécie para mostrar só os rebanhos dela. Clique em mais espécies para somar. Clique de novo numa para tirar. **TODAS AS ESPÉCIES** mostra tudo de novo.
+- **Todas as espécies** e uma linha para cada animal deste mapa. Os números são quantidades de **rebanhos**, não de animais.
+- Clique numa espécie para mostrar só os rebanhos dela. Clique em mais espécies para somar. Clique de novo numa para tirar. **Todas as espécies** mostra tudo de novo.
 - **Todas as regiões** (não aparece na Sede) mostra só os rebanhos que vivem numa região.
 - **Buscar espécies e suas anotações…** acha espécies pelo nome e também busca em tudo que você escreveu. O que vier das suas anotações aparece em **NAS SUAS ANOTAÇÕES** e dá para clicar.
 
@@ -120,7 +120,7 @@ Cada opção fica lembrada.
 | Só rebanhos que editei (anotações, cor ou marcas) | Só rebanhos com algo seu: uma cor, etiqueta, anotações, comentário, membro ou marca de local. |
 | Só rebanhos sem anotações escritas | Esconde os rebanhos em que você já escreveu anotações, comentários ou etiquetas. Bom para ver o que você ainda não explorou. |
 
-**IR PARA MEU PRÓXIMO MARCADOR DO JOGO (N)** vai até seus marcadores do jogo, um por um, e diz a distância de cada um.
+**Ir para meu próximo marcador do jogo (n)** vai até seus marcadores do jogo, um por um, e diz a distância de cada um.
 
 ## Rebanhos no mapa
 
@@ -181,7 +181,7 @@ Clique direito no chão vazio: **Adicionar um marcador do Toybox aqui**. Em tela
 
 ![Régua](images/ruler.png)
 
-1. Clique em **RÉGUA** ou aperte **R**.
+1. Clique em **Régua** ou aperte **R**.
 2. Clique em pontos no mapa. Quantos quiser. O primeiro diz INÍCIO. Cada ponto mostra a distância até ali.
 3. A leitura diz, por exemplo: *1,835 m pelo chão · 1,513 m em linha reta · -34 m de altura*.
    - **pelo chão:** seguindo os morros, de ponto a ponto.

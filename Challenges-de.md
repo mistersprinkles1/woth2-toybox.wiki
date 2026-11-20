@@ -8,7 +8,7 @@ Jeden Tag und jede Woche neue Jagden. Jeder Toybox-Jäger bekommt dieselben. Mit
 
 Oben stehen dein Rang (z. B. **JÄGER · NEULING**), deine Punkte, wie viele Punkte dir bis zum nächsten Rang fehlen und deine Tage in Folge.
 
-Drei Ansichten: **HEUTE**, **WOCHE** und **BELOHNUNGEN**.
+Drei Ansichten: **Heute**, **Woche** und **Belohnungen**.
 
 ## HEUTE
 
@@ -84,7 +84,7 @@ Jede Wochenherausforderung hat eine Geschichte von jemandem aus dem Spiel und di
 
 - Leicht hat 1 Extra-Regel, Mittel 2, Schwer 3: Geschlecht, Distanz oder Gewicht.
 - Jede passende Erlegung in dieser Woche zählt.
-- **AUF DER KARTE ZEIGEN** zeigt nur die Herden dieses Tieres. **ZU DIESER KARTE** wechselt die Karte.
+- **Auf der Karte zeigen** zeigt nur die Herden dieses Tieres. **Zu dieser Karte** wechselt die Karte.
 - **LETZTE WOCHE** zeigt die drei der letzten Woche und ob du sie geschafft hast.
 
 ## BELOHNUNGEN
@@ -175,7 +175,7 @@ Dein Titel steht hinter deinem Rang, auf dieser Seite und in den Bestenlisten.
 
 ## Mit Spielstand
 
-Das Spiel schreibt neue Jagden in den Spielstand, wenn es speichert. Die Toybox liest sie von selbst ein (oder drück unten **SPIELSTAND NEU LESEN**). Eine geschaffte Herausforderung bleibt geschafft.
+Das Spiel schreibt neue Jagden in den Spielstand, wenn es speichert. Die Toybox liest sie von selbst ein (oder drück unten **Spielstand neu lesen**). Eine geschaffte Herausforderung bleibt geschafft.
 
 Die Herausforderungen zählen Erlegungen ab dem Moment, in dem die Toybox dein Jagdprotokoll zum ersten Mal auf dieser Seite gelesen hat.
 

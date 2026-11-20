@@ -15,17 +15,17 @@
 - wyzwania (zaznaczasz **Udało się** samodzielnie)
 - MOJE TROFEA, RZADKIE, WYZWANIA, ZADANIA i UMIEJĘTNOŚCI w Statystykach (zaznaczasz je samodzielnie)
 
-Bez zapisu nie ma mgły wojny, każde stado liczy się jako odkryte, nie ma zegara gry, a rok przesuwasz przyciskami **+1 DZIEŃ / +1 ROK**.
+Bez zapisu nie ma mgły wojny, każde stado liczy się jako odkryte, nie ma zegara gry, a rok przesuwasz przyciskami **+1 Dzień / +1 Rok**.
 
 ### Zaimportuj swój zapis (gracze na PC)
 
 Z twoim zapisem strona dostaje też Statystyki, mgłę wojny, twoje pozyskania, odkryte miejsca, wykonane prace, rozstawiony sprzęt i znaczniki oraz wyzwania, które zaznaczają się same.
 
-1. **Ustawienia › Plik zapisu › IMPORTUJ MÓJ ZAPIS…**
+1. **Ustawienia › Plik zapisu › Importuj mój zapis…**
 2. Kliknij **KOPIUJ FOLDER** i wklej go w pasek adresu okna wyboru pliku. Twój zapis jest w `%LOCALAPPDATA%\WOTH2\Saved\SaveGames\Account_<number>\SaveData.nrgs`.
 3. Wybierz **SaveData.nrgs**.
 
-Za pierwszym razem pobiera około 36 MB, żeby go odczytać. Twój zapis zostaje w tej przeglądarce. Nie aktualizuje się sam: po kolejnych polowaniach zaimportuj go ponownie (**IMPORTUJ NOWSZY ZAPIS…**). **ZAPOMNIJ MÓJ ZAPIS** go usuwa.
+Za pierwszym razem pobiera około 36 MB, żeby go odczytać. Twój zapis zostaje w tej przeglądarce. Nie aktualizuje się sam: po kolejnych polowaniach zaimportuj go ponownie (**Importuj nowszy zapis…**). **Zapomnij mój zapis** go usuwa.
 
 Import zapisu udostępnia też twoje pozyskania i kopię zapisu z usuniętym imieniem myśliwego, żeby punktacja trofeów była lepsza. Nie są wysyłane żadne imiona, konta ani Steam ID. Możesz to wyłączyć w [Ustawieniach](Settings-pl#pomóż-ulepszyć-punktację-trofeów).
 
@@ -37,16 +37,16 @@ Notatki są trzymane w przeglądarce. Jeśli przeglądarka zostanie wyczyszczona
 
 ### Udostępnianie stada
 
-Otwórz stado i kliknij **UDOSTĘPNIJ**. Kopiuje to link, który otwiera Toybox od razu na tym stadzie.
+Otwórz stado i kliknij **Udostępnij**. Kopiuje to link, który otwiera Toybox od razu na tym stadzie.
 
 ### Pobierz aplikację
 
-**POBIERZ APLIKACJĘ** na górnym pasku otwiera kartę z **POBIERZ** (Windows) i **POBIERZ DLA LINUKSA**. Aplikacja czyta twój zapis prosto z gry, bez importowania. Notatki ze strony nie przenoszą się same: użyj Zapisu w chmurze albo EKSPORTUJ… na stronie Notatki i IMPORTUJ… w aplikacji.
+**Pobierz aplikację** na górnym pasku otwiera kartę z **POBIERZ** (Windows) i **POBIERZ DLA LINUKSA**. Aplikacja czyta twój zapis prosto z gry, bez importowania. Notatki ze strony nie przenoszą się same: użyj Zapisu w chmurze albo EKSPORTUJ… na stronie Notatki i IMPORTUJ… w aplikacji.
 
 ## Na telefonie albo tablecie
 
 - Panel boczny na starcie jest zwinięty. **◀ / ▶** go otwiera.
-- Dotknij stada, żeby otworzyć jego kartę. Karta zakrywa dół mapy. **▼ MAPA** ją zmniejsza, **▲ WIĘCEJ** powiększa.
+- Dotknij stada, żeby otworzyć jego kartę. Karta zakrywa dół mapy. **▼ Mapa** ją zmniejsza, **▲ Więcej** powiększa.
 - Przytrzymaj palec na mapie, żeby postawić pinezkę.
 - Jeden palec przesuwa, szczypanie przybliża, obrót dwoma palcami obraca (3D), dwa palce w górę lub w dół pochylają widok (3D).
 - Dotknij kompasu, żeby ustawić widok na północ.
@@ -54,7 +54,7 @@ Otwórz stado i kliknij **UDOSTĘPNIJ**. Kopiuje to link, który otwiera Toybox 
 
 ## PlayStation i Xbox
 
-Zapisów z konsoli nie da się odczytać, ale cała reszta działa. Skorzystaj ze strony albo w aplikacji wybierz **GRAM NA KONSOLI** (lub **Ustawienia › Plik zapisu › Brak zapisu**). Rób notatki podczas zwiadu, odhaczaj ręcznie wyzwania i trofea i sprawdzaj stada, ich rytm dnia i strefy potrzeb w trakcie gry.
+Zapisów z konsoli nie da się odczytać, ale cała reszta działa. Skorzystaj ze strony albo w aplikacji wybierz **Gram na konsoli** (lub **Ustawienia › Plik zapisu › Brak zapisu**). Rób notatki podczas zwiadu, odhaczaj ręcznie wyzwania i trofea i sprawdzaj stada, ich rytm dnia i strefy potrzeb w trakcie gry.
 
 ## Aplikacja czy strona?
 

@@ -18,7 +18,7 @@ O códice do jogo, mais como funcionam troféus, estrelas, envelhecimento e reba
 
 ![Capa de spoiler](images/enc-spoiler.png)
 
-As páginas sobre como o jogo funciona por dentro ficam borradas: **SPOILER · MECÂNICAS DO JOGO · Clique para mostrar**. Um clique mostra até você fechar o app. Nas páginas de animais só algumas partes ficam cobertas (Sentidos, Melhor lugar, Troféu, Pelagens raras, Manejo do rebanho).
+As páginas sobre como o jogo funciona por dentro ficam borradas: **Spoiler · mecânicas do jogo · Clique para mostrar**. Um clique mostra até você fechar o app. Nas páginas de animais só algumas partes ficam cobertas (Sentidos, Melhor lugar, Troféu, Pelagens raras, Manejo do rebanho).
 
 Não quer o borrado? **Ajustes › Spoilers › Sempre mostrar**.
 

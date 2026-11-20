@@ -10,7 +10,7 @@ Na górze: imię twojego myśliwego, daty dziennika i ile jest w nim pozyskań.
 
 ## Filtry
 
-W zakładkach PRZEGLĄD, ZWIERZĘTA, BRONIE i LISTA POZYSKAŃ są cztery filtry: **Wszystkie mapy**, **Wszystkie gatunki**, **Wszystkie bronie** i **Obie płcie**. Zaznacz, co chcesz widzieć. Przy każdej wartości stoi jej liczba. **Zaznacz wszystko** i **Wyczyść wszystko** są na górze każdej listy. Gdy nic nie jest zaznaczone, widać wszystko. **WYCZYŚĆ** wyłącza wszystkie filtry.
+W zakładkach PRZEGLĄD, ZWIERZĘTA, BRONIE i LISTA POZYSKAŃ są cztery filtry: **Wszystkie mapy**, **Wszystkie gatunki**, **Wszystkie bronie** i **Obie płcie**. Zaznacz, co chcesz widzieć. Przy każdej wartości stoi jej liczba. **Zaznacz wszystko** i **Wyczyść wszystko** są na górze każdej listy. Gdy nic nie jest zaznaczone, widać wszystko. **Wyczyść** wyłącza wszystkie filtry.
 
 Każda liczba, wykres i tabela na stronie idzie za filtrami.
 
@@ -34,7 +34,7 @@ Te dwa widać tylko wtedy, gdy żaden filtr nie jest włączony.
 
 Oceny polowania idą **E, D, C, B, A, A+, A++, S, S+, S++** (od 0–9 do 90–100). Przy potrąceniu pojazdem jest *Potrącenie*.
 
-**ŚCIANA TROFEÓW**: Najdalszy strzał, Najcięższe, Najlepsze trofeum (najwięcej gwiazdek, potem punkty) i 5 twoich najnowszych z Rzadkie umaszczenie i unikalne. Każda karta pokazuje broń, amunicję, wagę, kondycję, ocenę polowania, odległość, mapę i datę. **ZAPISZ OBRAZ** przy Najdalszy strzał, Najcięższe i Najlepsze trofeum robi obrazek karty, którym możesz się podzielić.
+**ŚCIANA TROFEÓW**: Najdalszy strzał, Najcięższe, Najlepsze trofeum (najwięcej gwiazdek, potem punkty) i 5 twoich najnowszych z Rzadkie umaszczenie i unikalne. Każda karta pokazuje broń, amunicję, wagę, kondycję, ocenę polowania, odległość, mapę i datę. **Zapisz obraz** przy Najdalszy strzał, Najcięższe i Najlepsze trofeum robi obrazek karty, którym możesz się podzielić.
 
 > **Sprzedane poroża.** Gdy sprzedajesz poroże albo rogi, gra zachowuje tylko gwiazdki, a nie punkty. Toybox pokazuje najbardziej prawdopodobne punkty z **~** z przodu. Oddaj zwierzę do taksydermii, żeby zachować prawdziwe punkty.
 
@@ -58,7 +58,7 @@ Kliknij gatunek, żeby otworzyć jego stronę:
 - **Użyta broń** (kliknij jedną, żeby ją otworzyć), **Zużyta amunicja**, **Mapy**, **Umaszczenia i stany**, **Pogoda**.
 - **Najlepsze oceny polowania** i **Najcięższe pozyskania**, pierwsza dziesiątka.
 
-**WSZYSTKIE GATUNKI** wraca.
+**Wszystkie gatunki** wraca.
 
 ## MOJE TROFEA
 
@@ -100,7 +100,7 @@ Pora śmierci to zegar gry. Data to dzień, w którym zwierzę sprzedano albo wy
 
 ## WYZWANIA
 
-Wyzwania z samej gry z ich poziomami: *poziom 2 z 4*, pasek postępu i progi poziomów (*3 · 10 · 25 · 60*). **WSZYSTKIE / DO ZROBIENIA / GOTOWE** je filtruje.
+Wyzwania z samej gry z ich poziomami: *poziom 2 z 4*, pasek postępu i progi poziomów (*3 · 10 · 25 · 60*). **Wszystkie / Do zrobienia / Gotowe** je filtruje.
 
 ## ZADANIA
 

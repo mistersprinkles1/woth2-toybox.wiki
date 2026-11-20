@@ -15,7 +15,7 @@ Où est quoi :
 
 ## Cartes
 
-**LAURENTIA**, **KILIMAYA** et **SIÈGE** en haut du panneau latéral changent de carte (ou les touches **1**, **2**, **3**). Le Toybox s'ouvre sur la dernière carte utilisée. Tu peux changer ça dans **Paramètres › Ouvrir sur**.
+**Laurentia**, **Kilimaya** et **Siège** en haut du panneau latéral changent de carte (ou les touches **1**, **2**, **3**). Le Toybox s'ouvre sur la dernière carte utilisée. Tu peux changer ça dans **Paramètres › Ouvrir sur**.
 
 Chaque carte a ses propres notes, épingles et année de jeu.
 
@@ -26,11 +26,11 @@ Chaque carte a ses propres notes, épingles et année de jeu.
 | **2D** | La carte à plat, nord en haut, avec les couleurs de la carte du jeu. |
 | **3D** | Le terrain avec ses collines et ses vallées. Glisser avec le clic droit pour tourner et incliner. |
 | **◀ / ▶** | Cacher ou afficher le panneau latéral (touche **[**). |
-| **AJUSTER** | Revoir toute la carte, nord en haut (**F**). |
-| **MOI** | Aller là où se trouve ton chasseur dans la sauvegarde (**M**). |
-| **RÈGLE** | Mesurer des distances (**R**). Voir [Règle](#règle). |
+| **Ajuster** | Revoir toute la carte, nord en haut (**F**). |
+| **Moi** | Aller là où se trouve ton chasseur dans la sauvegarde (**M**). |
+| **Règle** | Mesurer des distances (**R**). Voir [Règle](#règle). |
 | **ANNÉE · JOUR** | L'année et le jour de jeu sur cette carte. Clique dessus pour ouvrir la page Notes. Une année de jeu dure 3 jours. |
-| **+1 JOUR / +1 AN** | Seulement quand la carte n'a pas encore d'heure dans la sauvegarde, ou sans sauvegarde. Fait avancer l'année à la main pour que les membres de tes troupeaux vieillissent. |
+| **+1 Jour / +1 An** | Seulement quand la carte n'a pas encore d'heure dans la sauvegarde, ou sans sauvegarde. Fait avancer l'année à la main pour que les membres de tes troupeaux vieillissent. |
 
 **Tab** passe de la 2D à la 3D. **Paramètres › Vue de la carte** choisit celle avec laquelle le Toybox démarre.
 
@@ -55,8 +55,8 @@ La boussole tourne avec la vue 3D. En dessous, **DIRECTION N 000°** donne la di
 
 ![Aide de la recherche](images/search-help.png)
 
-- **TOUTES LES ESPÈCES** et une ligne par animal de cette carte. Les chiffres comptent les **troupeaux**, pas les animaux.
-- Clique sur une espèce pour ne voir que ses troupeaux. Clique sur d'autres espèces pour les ajouter. Reclique sur une espèce pour la retirer. **TOUTES LES ESPÈCES** remontre tout.
+- **Toutes les espèces** et une ligne par animal de cette carte. Les chiffres comptent les **troupeaux**, pas les animaux.
+- Clique sur une espèce pour ne voir que ses troupeaux. Clique sur d'autres espèces pour les ajouter. Reclique sur une espèce pour la retirer. **Toutes les espèces** remontre tout.
 - **Toutes les régions** (pas sur le Siège) ne montre que les troupeaux qui vivent dans une région.
 - **Rechercher une espèce ou tes notes…** trouve les espèces par leur nom et cherche aussi dans tout ce que tu as écrit. Ce qui vient de tes notes s'affiche sous **DANS TES NOTES** et tu peux cliquer dessus.
 
@@ -120,7 +120,7 @@ Chaque interrupteur est mémorisé.
 | Seulement les troupeaux que j'ai modifiés (notes, couleur ou marques) | Seulement les troupeaux qui ont quelque chose à toi : une couleur, un tag, des notes, un commentaire, un membre ou une marque de zone. |
 | Seulement les troupeaux sans notes écrites | Cache les troupeaux sur lesquels tu as déjà écrit des notes, des commentaires ou des tags. Pratique pour voir ce que tu n'as pas encore repéré. |
 
-**ALLER À MON PROCHAIN REPÈRE DU JEU (N)** va vers tes repères du jeu un par un et dit à quelle distance est chacun.
+**Aller à mon prochain repère du jeu (n)** va vers tes repères du jeu un par un et dit à quelle distance est chacun.
 
 ## Les troupeaux sur la carte
 
@@ -181,7 +181,7 @@ Clic droit sur un endroit vide : **Ajouter une épingle Toybox ici**. Sur un éc
 
 ![Règle](images/ruler.png)
 
-1. Clique sur **RÈGLE** ou appuie sur **R**.
+1. Clique sur **Règle** ou appuie sur **R**.
 2. Clique des points sur la carte. Autant que tu veux. Le premier affiche DÉPART. Chaque point montre la distance jusque-là.
 3. L'affichage dit par exemple : *1 835 m au sol · 1 513 m en ligne droite · -34 m de dénivelé*.
    - **au sol :** en suivant les collines, de point en point.

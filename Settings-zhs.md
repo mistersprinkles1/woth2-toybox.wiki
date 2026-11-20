@@ -88,9 +88,9 @@
 
 **键盘和鼠标（F1）** 显示所有按键。见 [按键和操作](Keys-and-Controls-zhs)。
 
-**WIKI：一切怎么用** 打开这个 wiki。
+**Wiki：一切怎么用** 打开这个 wiki。
 
-**加入 DISCORD** 会在浏览器中打开 Toybox 的 Discord。
+**加入 Discord** 会在浏览器中打开 Toybox 的 Discord。
 
 **游戏内模组：下载** 打开 Toybox Stats 的下载和安装步骤。它是把你的狩猎手记放进游戏里的模组。
 

@@ -10,13 +10,13 @@ Die Bestenlisten werden aus dem Jagdprotokoll in deinem Spielstand berechnet, de
 
 ![Beitreten](images/leaderboard-join.png)
 
-1. Öffne **BESTENLISTE**.
+1. Öffne **Bestenliste**.
 2. Tipp den Namen ein, den du in den Bestenlisten haben willst. Am Anfang steht dein Jägername drin.
-3. Drück **MIT STEAM ANMELDEN UND BEITRETEN**. Die Steam-Seite öffnet sich in deinem Browser. Melde dich dort an, und die Toybox macht von selbst weiter.
+3. Drück **Mit Steam anmelden und beitreten**. Die Steam-Seite öffnet sich in deinem Browser. Melde dich dort an, und die Toybox macht von selbst weiter.
 
 Warum Steam? Damit dein Name deiner bleibt. Kein anderer kann ihn nutzen, und er kommt auf jedem PC zurück, auf dem du dich anmeldest. Die Toybox sieht nie dein Passwort, und die Bestenliste speichert deine Steam-ID nicht.
 
-**Regeln für Namen:** 3 bis 20 Buchstaben, Zahlen, Leerzeichen, - _ oder . Ein Name pro Person. Namen, die gleich aussehen (andere Großbuchstaben, Leerzeichen, 0 statt o), gelten als vergeben. Du kannst ihn alle 30 Tage einmal mit **NAMEN ÄNDERN** ändern.
+**Regeln für Namen:** 3 bis 20 Buchstaben, Zahlen, Leerzeichen, - _ oder . Ein Name pro Person. Namen, die gleich aussehen (andere Großbuchstaben, Leerzeichen, 0 statt o), gelten als vergeben. Du kannst ihn alle 30 Tage einmal mit **Namen ändern** ändern.
 
 Jedes Steam-Konto hat einen Platz. Hat ihn schon ein anderer deiner Jäger, fragt die Toybox, ob du stattdessen diesen Jäger dort eintragen willst.
 
@@ -24,7 +24,7 @@ Jedes Steam-Konto hat einen Platz. Hat ihn schon ein anderer deiner Jäger, frag
 
 Oben: **IN DEN BESTENLISTEN ALS** dein Name, dein Rang und Titel und dein Platz bei den Herausforderungspunkten dieser Saison (*#3 von 11 · 70 Saisonpunkte*).
 
-Gruppen: **REKORDE, AUF DER JAGD, ARTEN, WAFFEN, HERAUSFORDERUNGEN, TROPHÄEN**. Die meisten Bestenlisten haben **GESAMT** und **DIESE SAISON**, und jede Bestenliste hat eine Seite **VANILLA** und eine Seite **GEMODDET** (siehe [Vanilla und Gemoddet](#vanilla-und-gemoddet)). Die Bestenlisten öffnen sich auf deiner eigenen Seite.
+Gruppen: **Rekorde, AUF DER Jagd, Arten, Waffen, Herausforderungen, Trophäen**. Die meisten Bestenlisten haben **Gesamt** und **Diese Saison**, und jede Bestenliste hat eine Seite **Vanilla** und eine Seite **Gemoddet** (siehe [Vanilla und Gemoddet](#vanilla-und-gemoddet)). Die Bestenlisten öffnen sich auf deiner eigenen Seite.
 
 Ein grüner Punkt neben einem Namen heißt, dass dieser Jäger gerade im Spiel ist. Klick auf einen Namen für die Karte dieses Jägers.
 
@@ -32,37 +32,37 @@ Jede Bestenliste zeigt deinen Wert und Platz (*Du #2 von 18*) und wer vorne ist.
 
 ## Alle Bestenlisten
 
-**REKORDE**
+**Rekorde**
 - **Weitester Schuss:** dein weitester Schuss bei einer Erlegung.
 - **Längste Ein-Schuss-Serie:** die meisten Erlegungen in Folge, jede mit einem Schuss gestreckt. Triffst du ein Tier und verlierst es, ist die Serie gerissen. Sie braucht die Toybox-Stats-Mod im laufenden Spiel.
 - **Perfekte Jagden (S++):** Erlegungen mit Jagdwertung S++.
 - **Saisonpunkte:** die Punkte der Herausforderungen, die du in dieser Saison geschafft hast.
 
-**AUF DER JAGD**
+**AUF DER Jagd**
 - **Erlegungen:** alle.
 - **Trophäenpunkte:** jedes Tier, das du beim Präparator hast präparieren lassen, die Trophäenpunkte zusammengezählt. Verkaufte Tiere zählen nicht. Es muss nicht in deinem Jagdhaus ausgestellt sein.
 - **5-Sterne-Trophäen.**
 - **Seltene Felle.** Story-Tiere zählen nicht.
 
-**ARTEN** (wähl irgendein Tier)
+**Arten** (wähl irgendein Tier)
 - **Beste Trophäe**, **Schwerstes**, **Weitester Schuss** für dieses Tier.
 - Der Maultierhirsch hat zwei Bestenlisten für Beste Trophäe, **Typisch** und **Untypisch**, weil untypische Geweihe viel mehr Punkte bringen.
 
-**WAFFEN** (Gewehr, Bogen, Armbrust, Schrotflinte, dann *jedes Gewehr* oder eine bestimmte Waffe)
+**Waffen** (Gewehr, Bogen, Armbrust, Schrotflinte, dann *jedes Gewehr* oder eine bestimmte Waffe)
 - **Erlegungen** und **Weitester Schuss** damit.
 
-**HERAUSFORDERUNGEN**
+**Herausforderungen**
 - **Herausforderungspunkte** (gesamt) oder **Saisonpunkte** (diese Saison).
 - **Diese Woche:** Punkte seit Montag 00:00 UTC.
 - **Elite-Herausforderungen** und **Super-Elite-Herausforderungen:** wie viele du geschafft hast.
 
-**TROPHÄEN**
+**Trophäen**
 - Saisontrophäen, sortiert nach Gold, dann Silber, dann Bronze.
 
 ## Saisons
 
 - Eine neue Saison beginnt am **1. jedes Monats** um 00:00 UTC. Saison 1 lief vom 20. Oktober bis zum 1. November 2026.
-- Die Bestenlisten **DIESE SAISON** fangen jede Saison neu an. **GESAMT** nie.
+- Die Bestenlisten **Diese Saison** fangen jede Saison neu an. **Gesamt** nie.
 - Wenn eine Saison endet, werden die Top 100 jeder Bestenliste festgehalten, und **die Plätze 1, 2 und 3 jeder Bestenliste gewinnen eine Saisontrophäe**, auf der Vanilla-Seite und auf der Gemoddet-Seite. Sie stehen in deiner **TROPHÄENSCHRANK** (Herausforderungen › Belohnungen) und in der Bestenliste TROPHÄEN.
 - Die Trophäen werden 3 Tage nach Saisonende vergeben, damit deine letzten Jagden noch zählen, wenn sie spät ankommen. Gewinnen können nur Jäger, die schon vor Saisonende in den Bestenlisten waren.
 - Zu den Saisonpunkten zählen weder das Wachstum durch Serien noch Serien-Boni. Zu den Herausforderungspunkten gesamt schon.
@@ -80,7 +80,7 @@ Die Bestenliste berechnet daraus jede Zahl. Sonst wird nichts aus deinem Spielst
 
 ## Vanilla und Gemoddet
 
-Es gibt zwei Sätze von Bestenlisten: **VANILLA** für normale Spiele und **GEMODDET** für gemoddete.
+Es gibt zwei Sätze von Bestenlisten: **Vanilla** für normale Spiele und **Gemoddet** für gemoddete.
 
 - Was dich zu Gemoddet bringt: andere Mods im Spiel, geänderte Spieldateien, Spiel-Patches, Trainer und bearbeitete Spielstände. Ein Jagdprotokoll, das nicht echt sein kann, auch: ein Tier auf einer Karte, auf der es nicht lebt, eine Ladung in einer Waffe mit anderem Kaliber oder ein Schuss aus mehr als 1.150 m.
 - Die Toybox-Stats-Mod nicht. ReShade und Tools für Frame Generation oder Upscaling (OptiScaler, DLSS Enabler, FSR 3 Frame Gen) auch nicht.
@@ -89,8 +89,8 @@ Es gibt zwei Sätze von Bestenlisten: **VANILLA** für normale Spiele und **GEMO
 
 ## Aussteigen
 
-**NICHT MEHR TEILEN** ganz unten. Dein Name und deine Zahlen verschwinden aus jeder Bestenliste, und die Toybox sendet dein Jagdprotokoll nicht mehr. Du kannst jederzeit wieder beitreten. Deine Punkte kommen aus deinem Spielstand zurück.
+**Nicht mehr teilen** ganz unten. Dein Name und deine Zahlen verschwinden aus jeder Bestenliste, und die Toybox sendet dein Jagdprotokoll nicht mehr. Du kannst jederzeit wieder beitreten. Deine Punkte kommen aus deinem Spielstand zurück.
 
-**AKTUALISIEREN** ganz unten holt die Bestenlisten neu.
+**Aktualisieren** ganz unten holt die Bestenlisten neu.
 
 Das ist getrennt von **Meine Abschüsse und meinen Spielstand teilen** in den [Einstellungen](Settings-de#hilf-mit-die-trophäenpunkte-zu-verbessern).

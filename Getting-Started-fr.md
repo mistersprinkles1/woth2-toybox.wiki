@@ -25,7 +25,7 @@ Il marche avec le Contrôle intelligent des applications (Smart App Control) de 
 
 ## Premier lancement
 
-**1. Le message.** Un grand message dit que le Toybox est un outil non officiel fait par un fan. Clique sur **J'AI COMPRIS**. Il s'affiche à chaque lancement jusqu'à ce que tu coches **Ne plus afficher**. Tu peux le faire revenir avec **Paramètres › REVOIR LE MESSAGE**. **REJOINDRE LE DISCORD** sur le message ouvre le Discord du Toybox dans ton navigateur. Le message reste affiché.
+**1. Le message.** Un grand message dit que le Toybox est un outil non officiel fait par un fan. Clique sur **J'ai compris**. Il s'affiche à chaque lancement jusqu'à ce que tu coches **Ne plus afficher**. Tu peux le faire revenir avec **Paramètres › Revoir le message**. **REJOINDRE LE DISCORD** sur le message ouvre le Discord du Toybox dans ton navigateur. Le message reste affiché.
 
 ![Message au lancement](images/notice.png)
 
@@ -38,11 +38,11 @@ Il marche avec le Contrôle intelligent des applications (Smart App Control) de 
 Si plusieurs comptes Steam jouent sur le PC, il prend la sauvegarde du compte connecté à Steam à ce moment-là.
 
 S'il ne trouve pas de sauvegarde, tu as **Aucun fichier de sauvegarde trouvé** avec trois boutons :
-- **CHOISIR MON FICHIER DE SAUVEGARDE…** choisis une sauvegarde ailleurs (.nrgs ou .bak).
-- **JE JOUE SUR CONSOLE** utilise-le sans sauvegarde : la carte complète, chaque troupeau et zone de besoin, tes notes et l'encyclopédie.
-- **RÉESSAYER** cherche encore.
+- **Choisir mon fichier de sauvegarde…** choisis une sauvegarde ailleurs (.nrgs ou .bak).
+- **Je joue sur console** utilise-le sans sauvegarde : la carte complète, chaque troupeau et zone de besoin, tes notes et l'encyclopédie.
+- **Réessayer** cherche encore.
 
-**3. Trouver le jeu.** Le Toybox lit les cartes et l'encyclopédie dans les fichiers du jeu, donc il cherche le jeu dans tes bibliothèques Steam. S'il ne les trouve pas, tu as **Où est le jeu ?** Clique sur **TROUVER LE DOSSIER DU JEU** et choisis le dossier qui s'appelle « Way of the Hunter 2 ». Pour savoir où il est : dans Steam, clic droit sur le jeu › Gérer › Parcourir les fichiers locaux.
+**3. Trouver le jeu.** Le Toybox lit les cartes et l'encyclopédie dans les fichiers du jeu, donc il cherche le jeu dans tes bibliothèques Steam. S'il ne les trouve pas, tu as **Où est le jeu ?** Clique sur **Trouver le dossier du jeu** et choisis le dossier qui s'appelle « Way of the Hunter 2 ». Pour savoir où il est : dans Steam, clic droit sur le jeu › Gérer › Parcourir les fichiers locaux.
 
 **4. Première fois sur chaque carte.** La première fois que tu ouvres une carte, il affiche *Première fois sur New Laurentia : lecture des fichiers du jeu* avec une barre de chargement. Ça n'arrive qu'une fois. Après une mise à jour du jeu, ça peut revenir.
 
@@ -54,19 +54,19 @@ La barre du haut est sur chaque page :
 
 | Bouton | Ce qu'il fait |
 |---|---|
-| **CARTE** | La carte de chasse. Voir [Carte](Map-fr). |
-| **STATISTIQUES** | Ton journal de chasse en chiffres et en graphiques. Voir [Statistiques](Stats-fr). |
-| **ENCYCLOPÉDIE** | Le codex du jeu, plus comment marchent les trophées, les troupeaux et le reste. Voir [Encyclopédie](Encyclopedia-fr). |
-| **SAUVEGARDES** | Sauvegardes de secours et copies de sauvegarde. Voir [Sauvegardes](Saves-fr). |
-| **DÉFIS** | Défis du jour et de la semaine, et tes récompenses. Voir [Défis](Challenges-fr). |
-| **CLASSEMENT** | Compare ta chasse avec celle des autres chasseurs du Toybox. Voir [Classement](Leaderboard-fr). |
-| **PARAMÈTRES** | Toutes les options. Voir [Paramètres](Settings-fr). |
-| **ACTUALISER** | Relit la sauvegarde (F5). Sans risque pendant que le jeu tourne. |
-| **NOUVEAUTÉS · v1.3.1** | Ce qui a changé, version par version. Le numéro est la version que tu as. |
-| **MOD POUR LE JEU** | Toybox Stats, le mod qui met ton carnet de chasse dans le jeu : télécharge-le et vois comment l'installer, pour Windows et pour Steam Deck / Linux. |
-| **WIKI** | Ouvre ce wiki. |
-| **DISCORD** | Ouvre le Discord du Toybox dans ton navigateur. |
-| **AVIS** | Envoie un bug, une correction, une demande ou ton avis. |
+| **Carte** | La carte de chasse. Voir [Carte](Map-fr). |
+| **Statistiques** | Ton journal de chasse en chiffres et en graphiques. Voir [Statistiques](Stats-fr). |
+| **Encyclopédie** | Le codex du jeu, plus comment marchent les trophées, les troupeaux et le reste. Voir [Encyclopédie](Encyclopedia-fr). |
+| **Sauvegardes** | Sauvegardes de secours et copies de sauvegarde. Voir [Sauvegardes](Saves-fr). |
+| **Défis** | Défis du jour et de la semaine, et tes récompenses. Voir [Défis](Challenges-fr). |
+| **Classement** | Compare ta chasse avec celle des autres chasseurs du Toybox. Voir [Classement](Leaderboard-fr). |
+| **Paramètres** | Toutes les options. Voir [Paramètres](Settings-fr). |
+| **Actualiser** | Relit la sauvegarde (F5). Sans risque pendant que le jeu tourne. |
+| **Nouveautés · v1.3.1** | Ce qui a changé, version par version. Le numéro est la version que tu as. |
+| **Mod pour le jeu** | Toybox Stats, le mod qui met ton carnet de chasse dans le jeu : télécharge-le et vois comment l'installer, pour Windows et pour Steam Deck / Linux. |
+| **Wiki** | Ouvre ce wiki. |
+| **Discord** | Ouvre le Discord du Toybox dans ton navigateur. |
+| **Avis** | Envoie un bug, une correction, une demande ou ton avis. |
 | **?** | Touches et souris (F1). |
 | **☕** (petite tasse, tout à droite) | Soutenir le Toybox. Ça ne débloque rien et n'achète rien. |
 
@@ -86,11 +86,11 @@ Quand une nouvelle version sort, une fenêtre affiche **Nouvelle version : X** :
 
 Sous Linux, la fenêtre a **TÉLÉCHARGER** à la place : prends le nouveau fichier et décompresse-le par-dessus l'ancien. Tes notes, tes paramètres et tes sauvegardes restent.
 
-Pas envie d'attendre le prochain lancement ? **Paramètres › Mises à jour › CHERCHER UNE MISE À JOUR** regarde tout de suite.
+Pas envie d'attendre le prochain lancement ? **Paramètres › Mises à jour › Chercher une mise à jour** regarde tout de suite.
 
 Après la mise à jour, un message affiche *Mis à jour en X.* Si quelque chose a raté, il dit pourquoi, et tu peux télécharger toi-même le nouveau zip sur [Releases](https://github.com/mistersprinkles1/woth2-toybox/releases/latest).
 
-Clique sur **NOUVEAUTÉS** dans la barre du haut pour voir ce qui a changé.
+Clique sur **Nouveautés** dans la barre du haut pour voir ce qui a changé.
 
 ## Où sont gardées les choses
 

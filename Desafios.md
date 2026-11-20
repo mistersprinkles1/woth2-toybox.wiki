@@ -8,7 +8,7 @@ Caçadas novas para correr atrás todo dia e toda semana. Todo caçador do Toybo
 
 No topo fica seu ranque (tipo **CAÇADOR · PRINCIPIANTE**), seus pontos, quantos pontos faltam para o próximo ranque e seus dias seguidos.
 
-Três telas: **HOJE**, **SEMANAIS** e **RECOMPENSAS**.
+Três telas: **Hoje**, **Semanais** e **Recompensas**.
 
 ## HOJE
 
@@ -84,7 +84,7 @@ Cada cartão tem uma história de alguém do jogo e as regras em dourado, tipo: 
 
 - O Fácil tem 1 regra extra, o Médio 2, o Difícil 3: sexo, distância ou peso.
 - Qualquer coleta que bata com as regras naquela semana conta.
-- **MOSTRAR NO MAPA** mostra só os rebanhos daquele animal. **IR PARA ESTE MAPA** troca de mapa.
+- **Mostrar no mapa** mostra só os rebanhos daquele animal. **Ir para este mapa** troca de mapa.
 - **SEMANA PASSADA** mostra os três da semana passada e se você conseguiu.
 
 ## RECOMPENSAS
@@ -175,7 +175,7 @@ Seu título aparece depois do seu ranque nesta página e nos rankings.
 
 ## Com save
 
-O jogo grava as caçadas novas no save quando salva. O Toybox lê sozinho (ou clique em **LER O SAVE DE NOVO** lá embaixo). Um desafio que você terminou continua terminado.
+O jogo grava as caçadas novas no save quando salva. O Toybox lê sozinho (ou clique em **Ler o save de novo** lá embaixo). Um desafio que você terminou continua terminado.
 
 Os desafios contam coletas a partir de quando o Toybox leu seu registro de caça pela primeira vez nesta página.
 

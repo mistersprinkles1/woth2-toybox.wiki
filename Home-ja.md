@@ -44,4 +44,4 @@ WOTH2 Toyboxは、**Way of the Hunter 2** のための無料のお供アプリ�
 
 上のバーの **フィードバック** を押してください(または **設定 › フィードバックを送る**)。内容は [Issuesページ](https://github.com/mistersprinkles1/woth2-toybox/issues) に載ります。
 
-狩りの話、質問、アイデアは [ToyboxのDiscord](https://discord.gg/vCsrD4AVef) へ（上部バーの **DISCORD** ボタン、または **設定 > ヘルプ > DISCORDに参加**）。
+狩りの話、質問、アイデアは [ToyboxのDiscord](https://discord.gg/vCsrD4AVef) へ（上部バーの **Discord** ボタン、または **設定 > ヘルプ > Discordに参加**）。

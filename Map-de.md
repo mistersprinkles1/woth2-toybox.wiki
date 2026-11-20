@@ -15,7 +15,7 @@ Was wo ist:
 
 ## Karten
 
-**LAURENTIA**, **KILIMAYA** und **HQ** oben in der Seitenleiste wechseln die Karte (oder die Tasten **1**, **2**, **3**). Die Toybox öffnet sich auf der Karte, die du zuletzt benutzt hast. Das kannst du unter **Einstellungen › Öffnen in** ändern.
+**Laurentia**, **Kilimaya** und **HQ** oben in der Seitenleiste wechseln die Karte (oder die Tasten **1**, **2**, **3**). Die Toybox öffnet sich auf der Karte, die du zuletzt benutzt hast. Das kannst du unter **Einstellungen › Öffnen in** ändern.
 
 Jede Karte hat ihre eigenen Notizen, Pins und ihr eigenes Spieljahr.
 
@@ -26,11 +26,11 @@ Jede Karte hat ihre eigenen Notizen, Pins und ihr eigenes Spieljahr.
 | **2D** | Die flache Karte, Norden oben, in den Kartenfarben des Spiels. |
 | **3D** | Das Gelände mit Hügeln und Tälern. Mit gedrückter rechter Maustaste drehen und neigen. |
 | **◀ / ▶** | Seitenleiste aus- oder einblenden (Taste **[**). |
-| **EINPASSEN** | Wieder die ganze Karte zeigen, Norden oben (**F**). |
-| **ICH** | Dorthin fliegen, wo dein Jäger im Spielstand steht (**M**). |
-| **LINEAL** | Entfernungen messen (**R**). Siehe [Lineal](#lineal). |
+| **Einpassen** | Wieder die ganze Karte zeigen, Norden oben (**F**). |
+| **Ich** | Dorthin fliegen, wo dein Jäger im Spielstand steht (**M**). |
+| **Lineal** | Entfernungen messen (**R**). Siehe [Lineal](#lineal). |
 | **JAHR · TAG** | Spieljahr und Tag auf dieser Karte. Klick drauf, um die Seite Notizen zu öffnen. Ein Spieljahr hat 3 Tage. |
-| **+1 TAG / +1 JAHR** | Nur wenn die Karte im Spielstand noch keine Uhr hat, oder ohne Spielstand. Stellt das Jahr von Hand weiter, damit deine Herdentiere älter werden. |
+| **+1 Tag / +1 Jahr** | Nur wenn die Karte im Spielstand noch keine Uhr hat, oder ohne Spielstand. Stellt das Jahr von Hand weiter, damit deine Herdentiere älter werden. |
 
 **Tab** wechselt zwischen 2D und 3D. **Einstellungen › Kartenansicht** legt fest, womit die Toybox startet.
 
@@ -55,8 +55,8 @@ Der Kompass dreht sich mit der 3D-Ansicht. Darunter zeigt **RICHTUNG N 000°** d
 
 ![Hilfe zur Suche](images/search-help.png)
 
-- **ALLE ARTEN** und eine Zeile pro Tier auf dieser Karte. Die Zahlen sind **Herden**, keine Tiere.
-- Klick auf eine Art, um nur ihre Herden zu zeigen. Klick weitere Arten an, um sie dazuzunehmen. Klick eine noch mal an, um sie wieder rauszunehmen. **ALLE ARTEN** zeigt wieder alles.
+- **Alle Arten** und eine Zeile pro Tier auf dieser Karte. Die Zahlen sind **Herden**, keine Tiere.
+- Klick auf eine Art, um nur ihre Herden zu zeigen. Klick weitere Arten an, um sie dazuzunehmen. Klick eine noch mal an, um sie wieder rauszunehmen. **Alle Arten** zeigt wieder alles.
 - **Alle Regionen** (nicht im HQ) zeigt nur die Herden, die in einer Region leben.
 - **Arten und deine Notizen durchsuchen…** findet Arten nach Namen und durchsucht auch alles, was du geschrieben hast. Treffer aus deinen Notizen stehen unter **IN DEINEN NOTIZEN**, und du kannst sie anklicken.
 
@@ -120,7 +120,7 @@ Jeder Schalter wird gespeichert.
 | Nur Herden, die ich bearbeitet habe (Notizen, Farbe oder Markierungen) | Nur Herden, an denen etwas von dir hängt: eine Farbe, ein Tag, Notizen, ein Kommentar, ein Tier oder eine Zonenmarkierung. |
 | Nur Herden ohne geschriebene Notizen | Blendet Herden aus, zu denen du schon Notizen, Kommentare oder Tags geschrieben hast. Praktisch, um zu sehen, was du noch nicht ausgekundschaftet hast. |
 
-**ZU MEINER NÄCHSTEN SPIELMARKIERUNG (N)** fliegt deine Spielmarkierungen eine nach der anderen ab und sagt, wie weit jede weg ist.
+**Zu meiner nächsten Spielmarkierung (n)** fliegt deine Spielmarkierungen eine nach der anderen ab und sagt, wie weit jede weg ist.
 
 ## Herden auf der Karte
 
@@ -181,7 +181,7 @@ Rechtsklick auf leeren Boden: **Toybox-Pin hier setzen**. Auf einem Touchscreen 
 
 ![Lineal](images/ruler.png)
 
-1. Drück **LINEAL** oder **R**.
+1. Drück **Lineal** oder **R**.
 2. Klick Punkte auf der Karte an. So viele du willst. Am ersten steht START. Jeder Punkt zeigt die Strecke bis dahin.
 3. Die Anzeige sagt zum Beispiel: *1.835 m über den Boden · 1.513 m Luftlinie · -34 m Höhe*.
    - **über den Boden:** über die Hügel, von Punkt zu Punkt.

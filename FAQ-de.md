@@ -9,13 +9,13 @@ Nein. Karte, Notizen, Statistik, Herausforderungen und Bestenliste lesen deinen 
 Ja. Lass sie auf einem zweiten Bildschirm offen. Sie liest den neuen Spielstand jedes Mal, wenn das Spiel speichert. LADEN, SPIELSTAND IMPORTIEREN und NEU ANFANGEN warten, bis das Spiel zu ist.
 
 ### Meine neue Erlegung taucht nicht auf.
-Das Spiel schreibt Jagden nur beim Speichern in den Spielstand. Speichere im Spiel (oder warte, bis es speichert), dann drück **AKTUALISIEREN** (F5). Auf der Website importierst du deinen Spielstand noch mal.
+Das Spiel schreibt Jagden nur beim Speichern in den Spielstand. Speichere im Spiel (oder warte, bis es speichert), dann drück **Aktualisieren** (F5). Auf der Website importierst du deinen Spielstand noch mal.
 
 ### „Keine Spielstanddatei gefunden“
-Wähl deinen Spielstand mit **MEINE SPIELSTANDDATEI WÄHLEN…** Er liegt in `%LOCALAPPDATA%\WOTH2\Saved\SaveGames\Account_<number>\SaveData.nrgs`. Du spielst auf Konsole? Drück **ICH SPIELE AUF KONSOLE**.
+Wähl deinen Spielstand mit **Meine Spielstanddatei wählen…** Er liegt in `%LOCALAPPDATA%\WOTH2\Saved\SaveGames\Account_<number>\SaveData.nrgs`. Du spielst auf Konsole? Drück **Ich spiele auf Konsole**.
 
 ### „Wo ist das Spiel?“
-Drück **SPIELORDNER FINDEN** und wähl den Ordner „Way of the Hunter 2“. In Steam: Rechtsklick auf das Spiel › Verwalten › Lokale Dateien durchsuchen, dann siehst du, wo er liegt.
+Drück **Spielordner finden** und wähl den Ordner „Way of the Hunter 2“. In Steam: Rechtsklick auf das Spiel › Verwalten › Lokale Dateien durchsuchen, dann siehst du, wo er liegt.
 
 ### Das erste Laden einer Karte dauert lange.
 Beim ersten Mal auf jeder Karte liest sie die Spieldateien. Danach geht es schnell. Nach einem Spiel-Update liest sie sie noch einmal.
@@ -37,7 +37,7 @@ Du hast diese Zone im Spiel noch nicht gefunden. Um sie auf der Karte zu sehen, 
 
 ### Auf der Karte fehlen Herden.
 - **Ebenen › Unentdeckte Herden** ist aus, also sind Herden, die du nicht gefunden hast, ausgeblendet.
-- Ein Arten-Filter ist an. Drück **ALLE ARTEN**.
+- Ein Arten-Filter ist an. Drück **Alle Arten**.
 - **Nur Herden, die ich bearbeitet habe** oder **Nur Herden ohne geschriebene Notizen** ist an.
 - Eine Region ist gewählt. Stell sie zurück auf **Alle Regionen**.
 
@@ -51,16 +51,16 @@ Die Zone gibt es wirklich. Das Spiel legt seine Spuren (Liegeplätze, Fress- und
 Jede Herde auf der Karte gibt es im Spiel. Auf der Karte im Spiel erscheint eine Herde erst, wenn du eine ihrer Bedürfniszonen findest. Jede Herde hat ihre eigenen Futter-, Trink- und Raststellen, und die können weit vom Herden-Symbol weg sein. Eine Herde hat 3 von jeder Art, nutzt aber nur 1 von jeder. Zu den anderen 2 zieht sie nur, wenn sie dort stark bejagt wird. Klick auf die Herde, um alle 9 zu sehen. Die, die du noch nicht gefunden hast, erscheinen in einer dunkleren Farbe, wenn du **Ebenen › Bedürfniszonen, die ich nicht gefunden habe** einschaltest. Mit geladenem Spielstand werden die Zonen, die die Herde wirklich nutzt, größer gezeichnet. Schau bei allen drei Arten nach, nicht nur beim Trinken.
 
 ### Meine Notizen auf der Website sind weg.
-Der Browser wurde geleert. Wenn der Cloud-Speicher an war, tipp deinen Code unter **Einstellungen › Cloud-Speicher › ICH HABE EINEN CODE…** ein, um sie zurückzuholen. Schalte den Cloud-Speicher ein, damit das nicht wieder passiert.
+Der Browser wurde geleert. Wenn der Cloud-Speicher an war, tipp deinen Code unter **Einstellungen › Cloud-Speicher › Ich habe einen Code…** ein, um sie zurückzuholen. Schalte den Cloud-Speicher ein, damit das nicht wieder passiert.
 
 ### Wie bringe ich meine Notizen auf einen anderen PC oder ein Handy?
-**Einstellungen › Cloud-Speicher**, oder **Einstellungen › Deine Daten › MEINE DATEN EXPORTIEREN** und auf dem anderen Gerät importieren.
+**Einstellungen › Cloud-Speicher**, oder **Einstellungen › Deine Daten › Meine Daten exportieren** und auf dem anderen Gerät importieren.
 
 ### Warum haken sich meine Herausforderungen nicht ab?
 Für Tagesherausforderungen zählen nur Erlegungen auf dieser Karte und an diesem Tag (UTC). Das Spiel muss erst speichern. Die Herausforderungen zählen Erlegungen ab dem Moment, in dem die Toybox dein Jagdprotokoll zum ersten Mal auf der Seite Herausforderungen gelesen hat.
 
 ### Sind die Infos offiziell?
-Nein. Die Toybox ist ein inoffizielles Fan-Tool, nicht von THQ Nordic oder Nine Rocks Games gemacht und nicht mit ihnen verbunden. Alles darin kann nach einem Spiel-Update falsch oder veraltet sein. Siehst du einen Fehler? Schick mit **FEEDBACK** eine **Korrektur**.
+Nein. Die Toybox ist ein inoffizielles Fan-Tool, nicht von THQ Nordic oder Nine Rocks Games gemacht und nicht mit ihnen verbunden. Alles darin kann nach einem Spiel-Update falsch oder veraltet sein. Siehst du einen Fehler? Schick mit **Feedback** eine **Korrektur**.
 
 ### Kostet sie etwas?
 Nein. Sie ist kostenlos. Wenn du das Projekt unterstützen willst, kannst du [mir einen Kaffee spendieren](https://buymeacoffee.com/thebaadgoaty).
@@ -69,4 +69,4 @@ Nein. Sie ist kostenlos. Wenn du das Projekt unterstützen willst, kannst du [mi
 Ja. Die App gibt es für Linux auf der [Releases-Seite](https://github.com/mistersprinkles1/woth2-toybox/releases/latest). Sie sagt dir Bescheid, wenn eine neue Version raus ist. Die Website läuft auf allem, was einen Browser hat.
 
 ### Wie melde ich einen Bug?
-**FEEDBACK** in der oberen Leiste oder **Einstellungen › Feedback senden**. Sag, was passiert ist, was du geklickt hast und was du erwartet hast. Es taucht auf der [Issues-Seite](https://github.com/mistersprinkles1/woth2-toybox/issues) auf.
+**Feedback** in der oberen Leiste oder **Einstellungen › Feedback senden**. Sag, was passiert ist, was du geklickt hast und was du erwartet hast. Es taucht auf der [Issues-Seite](https://github.com/mistersprinkles1/woth2-toybox/issues) auf.
