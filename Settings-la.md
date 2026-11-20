@@ -86,11 +86,11 @@ Se publica en la [página de Issues](https://github.com/mistersprinkles1/woth2-t
 
 ## Ayuda
 
-**Teclas y mouse (f1)** muestra todas las teclas. Mira [Teclas y controles](Keys-and-Controls-la).
+**Teclas y mouse (F1)** muestra todas las teclas. Mira [Teclas y controles](Keys-and-Controls-la).
 
 **Wiki: cómo funciona todo** abre esta wiki.
 
-**Únete al discord** abre el Discord de Toybox en tu navegador.
+**Únete al Discord** abre el Discord de Toybox en tu navegador.
 
 **Mod del juego: descargar** abre la descarga de Toybox Stats, el mod que pone tu libro de caza dentro del juego, con los pasos para instalarlo.
 

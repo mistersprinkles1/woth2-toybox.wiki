@@ -2,7 +2,7 @@
 
 # Tasten und Steuerung
 
-Drück **?** in der oberen Leiste oder **F1**, um sie in der App zu sehen. Auf dem Handy ist es **Einstellungen › Hilfe › Touch-steuerung**.
+Drück **?** in der oberen Leiste oder **F1**, um sie in der App zu sehen. Auf dem Handy ist es **Einstellungen › Hilfe › Touch-Steuerung**.
 
 ![Tasten](images/keys.png)
 

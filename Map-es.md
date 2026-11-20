@@ -49,7 +49,7 @@ La hora del juego también mueve la parte AHORA MISMO de la ficha de la manada y
 
 ## Brújula
 
-La brújula gira con la vista 3D. Debajo, **MIRANDO AL N 000°** da la dirección en grados. Haz clic en la brújula para volver a mirar al norte. En 2D siempre apunta al norte.
+La brújula gira con la vista 3D. Debajo, **N 000°** da la dirección en grados. Haz clic en la brújula para volver a mirar al norte. En 2D siempre apunta al norte.
 
 ## Página ESPECIES
 
@@ -120,7 +120,7 @@ Cada interruptor se recuerda.
 | Solo manadas que he editado (notas, color o marcas) | Solo las manadas que tienen algo tuyo: un color, una etiqueta, notas, un comentario, un miembro o una marca de zona. |
 | Solo manadas sin notas escritas | Oculta las manadas en las que ya has escrito notas, comentarios o etiquetas. Viene bien para ver lo que aún no has explorado. |
 
-**Ir a mi siguiente marcador del juego (n)** vuela a tus marcadores del juego uno por uno y dice a qué distancia está cada uno.
+**Ir a mi siguiente marcador del juego (N)** vuela a tus marcadores del juego uno por uno y dice a qué distancia está cada uno.
 
 ## Manadas en el mapa
 

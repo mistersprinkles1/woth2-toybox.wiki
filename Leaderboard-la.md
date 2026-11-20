@@ -12,7 +12,7 @@ Los rankings se arman con la bitácora de caza de tu partida, así que necesitan
 
 1. Abre **Ranking**.
 2. Escribe el nombre que quieres en los rankings. Empieza con el nombre de tu cazador.
-3. Presiona **Inicia sesión con steam y únete**. Se abre la página de Steam en tu navegador. Inicia sesión ahí y el Toybox sigue solo.
+3. Presiona **Inicia sesión con Steam y únete**. Se abre la página de Steam en tu navegador. Inicia sesión ahí y el Toybox sigue solo.
 
 ¿Por qué Steam? Para que tu nombre siga siendo tuyo. Nadie más lo puede usar, y vuelve en cualquier computadora donde inicies sesión. El Toybox nunca ve tu contraseña, y el ranking no guarda tu Steam ID.
 

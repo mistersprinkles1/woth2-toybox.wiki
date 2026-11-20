@@ -86,11 +86,11 @@ C'est publié sur la [page Issues](https://github.com/mistersprinkles1/woth2-toy
 
 ## Aide
 
-**Clavier et souris (f1)** montre toutes les touches. Voir [Touches et commandes](Keys-and-Controls-fr).
+**Clavier et souris (F1)** montre toutes les touches. Voir [Touches et commandes](Keys-and-Controls-fr).
 
 **Wiki : comment tout marche** ouvre ce wiki.
 
-**Rejoindre le discord** ouvre le Discord de Toybox dans votre navigateur.
+**Rejoindre le Discord** ouvre le Discord de Toybox dans votre navigateur.
 
 **Mod pour le jeu : télécharger** ouvre le téléchargement de Toybox Stats, le mod qui met ton carnet de chasse dans le jeu, avec les étapes pour l'installer.
 

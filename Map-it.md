@@ -15,7 +15,7 @@ Dove sta cosa:
 
 ## Mappe
 
-**Laurentia**, **Kilimaya** e **Qg** in cima al pannello laterale cambiano mappa (o i tasti **1**, **2**, **3**). Il Toybox si apre sull'ultima mappa che hai usato. Puoi cambiarlo in **Impostazioni › Aperto su**.
+**Laurentia**, **Kilimaya** e **QG** in cima al pannello laterale cambiano mappa (o i tasti **1**, **2**, **3**). Il Toybox si apre sull'ultima mappa che hai usato. Puoi cambiarlo in **Impostazioni › Aperto su**.
 
 Ogni mappa ha le sue note, le sue puntine e il suo anno del gioco.
 
@@ -49,7 +49,7 @@ L'ora del gioco decide anche la parte ADESSO della scheda del branco e il livell
 
 ## Bussola
 
-La bussola gira con la vista 3D. Sotto, **DIREZIONE N 000°** dà la direzione in gradi. Clicca la bussola per riportare la vista a nord. In 2D punta sempre a nord.
+La bussola gira con la vista 3D. Sotto, **N 000°** dà la direzione in gradi. Clicca la bussola per riportare la vista a nord. In 2D punta sempre a nord.
 
 ## Pagina SPECIE
 
@@ -120,7 +120,7 @@ Ogni interruttore viene ricordato.
 | Solo i branchi che ho modificato (note, colore o segni) | Solo i branchi con qualcosa di tuo sopra: un colore, un'etichetta, note, un commento, un membro o il segno di una zona. |
 | Solo i branchi senza note scritte | Nasconde i branchi su cui hai già scritto note, commenti o etichette. Comodo per vedere cosa non hai ancora esplorato. |
 
-**Vai al mio prossimo segnale del gioco (n)** vola ai tuoi segnali del gioco uno alla volta e dice quanto è lontano ognuno.
+**Vai al mio prossimo segnale del gioco (N)** vola ai tuoi segnali del gioco uno alla volta e dice quanto è lontano ognuno.
 
 ## I branchi sulla mappa
 

@@ -49,7 +49,7 @@ Die Spielzeit steuert auch den Teil GERADE JETZT auf der Herdenkarte und die Ebe
 
 ## Kompass
 
-Der Kompass dreht sich mit der 3D-Ansicht. Darunter zeigt **RICHTUNG N 000°** die Richtung in Grad. Klick auf den Kompass, um die Ansicht wieder nach Norden zu drehen. In 2D zeigt er immer nach Norden.
+Der Kompass dreht sich mit der 3D-Ansicht. Darunter zeigt **N 000°** die Richtung in Grad. Klick auf den Kompass, um die Ansicht wieder nach Norden zu drehen. In 2D zeigt er immer nach Norden.
 
 ## Seite ARTEN
 
@@ -120,7 +120,7 @@ Jeder Schalter wird gespeichert.
 | Nur Herden, die ich bearbeitet habe (Notizen, Farbe oder Markierungen) | Nur Herden, an denen etwas von dir hängt: eine Farbe, ein Tag, Notizen, ein Kommentar, ein Tier oder eine Zonenmarkierung. |
 | Nur Herden ohne geschriebene Notizen | Blendet Herden aus, zu denen du schon Notizen, Kommentare oder Tags geschrieben hast. Praktisch, um zu sehen, was du noch nicht ausgekundschaftet hast. |
 
-**Zu meiner nächsten Spielmarkierung (n)** fliegt deine Spielmarkierungen eine nach der anderen ab und sagt, wie weit jede weg ist.
+**Zu meiner nächsten Spielmarkierung (N)** fliegt deine Spielmarkierungen eine nach der anderen ab und sagt, wie weit jede weg ist.
 
 ## Herden auf der Karte
 

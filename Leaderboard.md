@@ -12,7 +12,7 @@ The leaderboards are worked out from the hunting log in your save, so they need 
 
 1. Open **Leaderboard**.
 2. Type the name you want on the boards. It starts with your hunter's name.
-3. Press **Sign in with steam and join**. The Steam page opens in your browser. Sign in there and the Toybox carries on by itself.
+3. Press **Sign in with Steam and join**. The Steam page opens in your browser. Sign in there and the Toybox carries on by itself.
 
 Why Steam? So your name stays yours. Nobody else can use it, and it comes back on any PC you sign in on. The Toybox never sees your password, and the board doesn't keep your Steam ID.
 

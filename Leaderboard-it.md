@@ -12,7 +12,7 @@ Le classifiche vengono calcolate dal diario di caccia nel tuo salvataggio, quind
 
 1. Apri **Classifica**.
 2. Scrivi il nome che vuoi nelle classifiche. All'inizio c'è il nome del tuo cacciatore.
-3. Premi **Accedi con steam e partecipa**. Si apre la pagina di Steam nel browser. Accedi lì e il Toybox va avanti da solo.
+3. Premi **Accedi con Steam e partecipa**. Si apre la pagina di Steam nel browser. Accedi lì e il Toybox va avanti da solo.
 
 Perché Steam? Così il nome resta tuo. Nessun altro può usarlo, e torna su qualsiasi PC su cui accedi. Il Toybox non vede mai la tua password, e la classifica non tiene il tuo Steam ID.
 

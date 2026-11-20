@@ -12,7 +12,7 @@ Os rankings saem do registro de caça do seu save, então precisam do app do Toy
 
 1. Abra **Ranking**.
 2. Digite o nome que você quer nos rankings. Ele começa com o nome do seu caçador.
-3. Aperte **Entrar com a steam e participar**. A página da Steam abre no navegador. Entre por lá e o Toybox segue sozinho.
+3. Aperte **Entrar com a Steam e participar**. A página da Steam abre no navegador. Entre por lá e o Toybox segue sozinho.
 
 Por que a Steam? Para o seu nome continuar seu. Ninguém mais pode usar, e ele volta em qualquer PC onde você entrar. O Toybox nunca vê sua senha, e o ranking não guarda seu Steam ID.
 

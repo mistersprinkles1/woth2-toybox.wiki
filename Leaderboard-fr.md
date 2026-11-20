@@ -12,7 +12,7 @@ Les classements sont calculés à partir du journal de chasse de ta sauvegarde, 
 
 1. Ouvre **Classement**.
 2. Tape le nom que tu veux dans les classements. Au départ, c'est le nom de ton chasseur.
-3. Clique sur **Se connecter avec steam et participer**. La page Steam s'ouvre dans ton navigateur. Connecte-toi là-bas et le Toybox continue tout seul.
+3. Clique sur **Se connecter avec Steam et participer**. La page Steam s'ouvre dans ton navigateur. Connecte-toi là-bas et le Toybox continue tout seul.
 
 Pourquoi Steam ? Pour que ton nom reste à toi. Personne d'autre ne peut le prendre, et il revient sur n'importe quel PC où tu te connectes. Le Toybox ne voit jamais ton mot de passe, et le classement ne garde pas ton Steam ID.
 

@@ -44,4 +44,4 @@ Nigdy nie zmienia twojej gry. Tylko czyta twój zapis.
 
 Kliknij **Opinia** na górnym pasku (albo **Ustawienia › Wyślij opinię**). Trafi to na [stronę Issues](https://github.com/mistersprinkles1/woth2-toybox/issues).
 
-Pogadaj o polowaniu, zadaj pytanie albo podrzuć pomysł na [Discordzie Toybox](https://discord.gg/vCsrD4AVef) (przycisk **Discord** na górnym pasku albo **Ustawienia > Pomoc > Dołącz do discorda**).
+Pogadaj o polowaniu, zadaj pytanie albo podrzuć pomysł na [Discordzie Toybox](https://discord.gg/vCsrD4AVef) (przycisk **Discord** na górnym pasku albo **Ustawienia > Pomoc > Dołącz do Discorda**).

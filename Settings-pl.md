@@ -86,11 +86,11 @@ Trafia to na [stronę Issues](https://github.com/mistersprinkles1/woth2-toybox/i
 
 ## Pomoc
 
-**Klawisze i mysz (f1)** pokazuje wszystkie klawisze. Zobacz [Klawisze i sterowanie](Keys-and-Controls-pl).
+**Klawisze i mysz (F1)** pokazuje wszystkie klawisze. Zobacz [Klawisze i sterowanie](Keys-and-Controls-pl).
 
 **Wiki: jak wszystko działa** otwiera tę wiki.
 
-**Dołącz do discorda** otwiera Discorda Toybox w przeglądarce.
+**Dołącz do Discorda** otwiera Discorda Toybox w przeglądarce.
 
 **Mod do gry: pobierz** otwiera pobieranie Toybox Stats, moda, który wkłada twoją księgę łowiecką do gry, razem z krokami, jak go wgrać.
 

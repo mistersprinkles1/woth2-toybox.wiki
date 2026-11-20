@@ -86,11 +86,11 @@ Viene pubblicato nella [pagina Issues](https://github.com/mistersprinkles1/woth2
 
 ## Aiuto
 
-**Tasti e mouse (f1)** mostra tutti i tasti. Vedi [Tasti e comandi](Keys-and-Controls-it).
+**Tasti e mouse (F1)** mostra tutti i tasti. Vedi [Tasti e comandi](Keys-and-Controls-it).
 
 **Wiki: come funziona tutto** apre questa wiki.
 
-**Unisciti al discord** apre il Discord di Toybox nel browser.
+**Unisciti al Discord** apre il Discord di Toybox nel browser.
 
 **Mod nel gioco: scarica** apre il download di Toybox Stats, la mod che mette il tuo registro di caccia dentro il gioco, con i passaggi per installarla.
 

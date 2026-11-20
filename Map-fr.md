@@ -49,7 +49,7 @@ L'heure du jeu sert aussi à la partie EN CE MOMENT de la fiche du troupeau et a
 
 ## Boussole
 
-La boussole tourne avec la vue 3D. En dessous, **DIRECTION N 000°** donne la direction en degrés. Clique sur la boussole pour remettre la vue face au nord. En 2D, elle montre toujours le nord.
+La boussole tourne avec la vue 3D. En dessous, **N 000°** donne la direction en degrés. Clique sur la boussole pour remettre la vue face au nord. En 2D, elle montre toujours le nord.
 
 ## Page ESPÈCES
 
@@ -120,7 +120,7 @@ Chaque interrupteur est mémorisé.
 | Seulement les troupeaux que j'ai modifiés (notes, couleur ou marques) | Seulement les troupeaux qui ont quelque chose à toi : une couleur, un tag, des notes, un commentaire, un membre ou une marque de zone. |
 | Seulement les troupeaux sans notes écrites | Cache les troupeaux sur lesquels tu as déjà écrit des notes, des commentaires ou des tags. Pratique pour voir ce que tu n'as pas encore repéré. |
 
-**Aller à mon prochain repère du jeu (n)** va vers tes repères du jeu un par un et dit à quelle distance est chacun.
+**Aller à mon prochain repère du jeu (N)** va vers tes repères du jeu un par un et dit à quelle distance est chacun.
 
 ## Les troupeaux sur la carte
 

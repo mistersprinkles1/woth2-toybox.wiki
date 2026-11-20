@@ -86,11 +86,11 @@ It's posted on the [Issues page](https://github.com/mistersprinkles1/woth2-toybo
 
 ## Help
 
-**Keys and mouse (f1)** shows every key. See [Keys and controls](Keys-and-Controls).
+**Keys and mouse (F1)** shows every key. See [Keys and controls](Keys-and-Controls).
 
 **Wiki: how everything works** opens this wiki.
 
-**Join the discord** opens the Toybox Discord in your browser.
+**Join the Discord** opens the Toybox Discord in your browser.
 
 **In-game mod: download** opens the download for Toybox Stats, the mod that puts your hunting ledger inside the game, with the steps to put it in.
 

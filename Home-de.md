@@ -44,4 +44,4 @@ Sie ändert nie etwas an deinem Spiel. Sie liest nur deinen Spielstand.
 
 Klicke auf **Feedback** in der oberen Leiste (oder **Einstellungen › Feedback senden**). Es landet auf der [Issues-Seite](https://github.com/mistersprinkles1/woth2-toybox/issues).
 
-Zum Reden über die Jagd, für Fragen oder Ideen: der [Toybox-Discord](https://discord.gg/vCsrD4AVef) (Schaltfläche **Discord** in der oberen Leiste oder **Einstellungen › Hilfe › Dem discord beitreten**).
+Zum Reden über die Jagd, für Fragen oder Ideen: der [Toybox-Discord](https://discord.gg/vCsrD4AVef) (Schaltfläche **Discord** in der oberen Leiste oder **Einstellungen › Hilfe › Dem Discord beitreten**).

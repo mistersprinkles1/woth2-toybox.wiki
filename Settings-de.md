@@ -86,11 +86,11 @@ Es wird auf der [Issues-Seite](https://github.com/mistersprinkles1/woth2-toybox/
 
 ## Hilfe
 
-**Tasten und Maus (f1)** zeigt jede Taste. Siehe [Tasten und Steuerung](Keys-and-Controls-de).
+**Tasten und Maus (F1)** zeigt jede Taste. Siehe [Tasten und Steuerung](Keys-and-Controls-de).
 
 **Wiki: wie alles funktioniert** öffnet dieses Wiki.
 
-**Dem discord beitreten** öffnet den Toybox-Discord im Browser.
+**Dem Discord beitreten** öffnet den Toybox-Discord im Browser.
 
 **Mod im Spiel: herunterladen** öffnet den Download für Toybox Stats, die Mod, die dein Jagdbuch ins Spiel bringt, mit den Schritten zum Einbauen.
 

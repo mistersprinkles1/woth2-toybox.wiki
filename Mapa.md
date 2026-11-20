@@ -49,7 +49,7 @@ A hora do jogo também comanda a parte AGORA da ficha do rebanho e a camada *O q
 
 ## Bússola
 
-A bússola gira com a vista 3D. Embaixo dela, **DIREÇÃO N 000°** dá a direção em graus. Clique na bússola para virar a vista de volta para o norte. Em 2D ela sempre aponta para o norte.
+A bússola gira com a vista 3D. Embaixo dela, **N 000°** dá a direção em graus. Clique na bússola para virar a vista de volta para o norte. Em 2D ela sempre aponta para o norte.
 
 ## Página ESPÉCIE
 
@@ -120,7 +120,7 @@ Cada opção fica lembrada.
 | Só rebanhos que editei (anotações, cor ou marcas) | Só rebanhos com algo seu: uma cor, etiqueta, anotações, comentário, membro ou marca de local. |
 | Só rebanhos sem anotações escritas | Esconde os rebanhos em que você já escreveu anotações, comentários ou etiquetas. Bom para ver o que você ainda não explorou. |
 
-**Ir para meu próximo marcador do jogo (n)** vai até seus marcadores do jogo, um por um, e diz a distância de cada um.
+**Ir para meu próximo marcador do jogo (N)** vai até seus marcadores do jogo, um por um, e diz a distância de cada um.
 
 ## Rebanhos no mapa
 

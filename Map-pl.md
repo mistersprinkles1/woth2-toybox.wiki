@@ -49,7 +49,7 @@ Czas w grze steruje też częścią TERAZ na karcie stada i warstwą *Co robią 
 
 ## Kompas
 
-Kompas obraca się razem z widokiem 3D. Pod nim **KIERUNEK N 000°** podaje kierunek w stopniach. Kliknij kompas, żeby obrócić widok z powrotem na północ. W 2D zawsze wskazuje północ.
+Kompas obraca się razem z widokiem 3D. Pod nim **N 000°** podaje kierunek w stopniach. Kliknij kompas, żeby obrócić widok z powrotem na północ. W 2D zawsze wskazuje północ.
 
 ## Strona GATUNKI
 
@@ -120,7 +120,7 @@ Każdy przełącznik jest zapamiętywany.
 | Tylko stada, które edytowano (notatki, kolor lub oznaczenia) | Tylko stada, na których jest coś twojego: kolor, tag, notatki, komentarz, członek stada albo oznaczenie strefy. |
 | Tylko stada bez wpisanych notatek | Chowa stada, przy których są już twoje notatki, komentarze albo tagi. Przydaje się, żeby zobaczyć, czego jeszcze nie sprawdzono. |
 
-**Idź do mojego następnego znacznika w grze (n)** leci po kolei do twoich znaczników z gry i mówi, jak daleko jest każdy z nich.
+**Idź do mojego następnego znacznika w grze (N)** leci po kolei do twoich znaczników z gry i mówi, jak daleko jest każdy z nich.
 
 ## Stada na mapie
 

@@ -49,7 +49,7 @@ The game time also drives the herd card's RIGHT NOW part and the *What herds do 
 
 ## Compass
 
-The compass turns with the 3D view. Under it, **FACING N 000°** gives the direction in degrees. Click the compass to turn the view back to north. In 2D it always points north.
+The compass turns with the 3D view. Under it, **N 000°** gives the direction in degrees. Click the compass to turn the view back to north. In 2D it always points north.
 
 ## SPECIES page
 
@@ -120,7 +120,7 @@ Every switch is remembered.
 | Only herds I've edited (notes, color or marks) | Only herds with something of yours on them: a color, tag, notes, comment, member or zone mark. |
 | Only herds without written notes | Hides herds you've already written notes, comments or tags on. Handy to see what you haven't scouted. |
 
-**Go to my next in-game marker (n)** flies to your in-game markers one by one and says how far each one is.
+**Go to my next in-game marker (N)** flies to your in-game markers one by one and says how far each one is.
 
 ## Herds on the map
 

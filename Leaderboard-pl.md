@@ -12,7 +12,7 @@ Rankingi są liczone z dziennika polowań w twoim zapisie, więc potrzebują apl
 
 1. Otwórz **Ranking**.
 2. Wpisz nazwę, którą chcesz mieć w rankingach. Na start jest tam imię twojego myśliwego.
-3. Kliknij **Zaloguj się przez steam i dołącz**. W przeglądarce otworzy się strona Steam. Zaloguj się tam, a Toybox sam dokończy resztę.
+3. Kliknij **Zaloguj się przez Steam i dołącz**. W przeglądarce otworzy się strona Steam. Zaloguj się tam, a Toybox sam dokończy resztę.
 
 Dlaczego Steam? Żeby twoja nazwa została twoja. Nikt inny nie może jej użyć, a wraca na każdym komputerze, na którym się zalogujesz. Toybox nigdy nie widzi twojego hasła, a ranking nie trzyma twojego Steam ID.
 
