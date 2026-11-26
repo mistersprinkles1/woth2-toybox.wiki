@@ -47,7 +47,7 @@ How scores, stars and aging work.
 - **What a harvest does to the herd:** culling, with examples.
 - **How herd fitness reaches the animals:** how new animals get their fitness.
 - **Herd size:** Big, Medium, Small and Solitary herds.
-- **Habitat jobs: every map:** every habitat improvement, clean-up, bridge and stand spot, with cost and what it does.
+- **Habitat jobs: every map:** every habitat enhancement, clean-up, bridge and stand spot, with cost and what it does.
 
 ### ANIMALS
 Every animal you can hunt, under each map it lives on. Each page has:
@@ -68,7 +68,7 @@ Every animal you can hunt, under each map it lives on. Each page has:
 
 ### GUIDES
 - **Game updates:** the official known issues list, the official roadmap, and the patch notes of every game update (1.1 to 1.5).
-- **Hunting guides:** Head lamp, Selling gear, DLC, How animals notice you, Where to shoot, Money and XP from a kill, Good to know, Hunting tips.
+- **Hunting guides:** Headlight, Selling gear, DLC, How animals notice you, Where to shoot, Money and XP from a kill, Good to know, Hunting tips.
 - The game's own guides: spot-and-stalk, ambushing, still-hunting, bird hunting, preparing hunts, finding and approaching animals, aiming, blood-tracking, culling, rare furs, the foxhound and more.
 
 ### GEAR

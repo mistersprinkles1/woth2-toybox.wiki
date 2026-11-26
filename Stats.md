@@ -34,7 +34,7 @@ These two only show when no filter is on.
 
 Hunt ratings go **E, D, C, B, A, A+, A++, S, S+, S++** (0–9 up to 90–100). Roadkill shows *Roadkill*.
 
-**TROPHY WALL**: Longest shot, Heaviest, Best trophy (most stars, then score) and your 5 newest Rare fur & unique. Each card shows the weapon, ammo, weight, fitness, hunt rating, distance, map and date. **Save picture** on Longest shot, Heaviest and Best trophy makes a picture of the card to share.
+**TROPHY WALL**: Longest shot, Heaviest, Best trophy (most stars, then score) and your 5 newest Rare coat & unique. Each card shows the weapon, ammo, weight, fitness, hunt rating, distance, map and date. **Save picture** on Longest shot, Heaviest and Best trophy makes a picture of the card to share.
 
 > **Sold racks.** When you sell antlers or horns, the game keeps only the stars, not the score. The Toybox shows the most likely score with a **~** in front. Send the animal to taxidermy to keep the real score.
 

@@ -105,7 +105,7 @@ Every switch is remembered.
 | Roads & rivers | Roads, tracks and rivers. |
 | Camps, cabins & fast travel | Camps, the lodge, cabins, stations, vehicle parking, shooting range. |
 | Hunting stands | The game's hunting stands that are built. A stand you still have to build isn't shown as a stand. You see its job instead, like in the game. |
-| Habitat, bridges & clean-ups to do | Jobs you haven't done: habitat improvements, damaged bridges, blocked roads and fallen trees, polluted lakes, invasive plants, and hunting stands you can build. |
+| Habitat, bridges & clean-ups to do | Jobs you haven't done: habitat enhancements, damaged bridges, blocked roads and fallen trees, polluted lakes, invasive plants, and hunting stands you can build. |
 | …also the ones already done | Done jobs too, marked **✓ DONE** in green. Turning it on lists what's done on this map. |
 | Names on camps, stands & jobs | The labels on those. |
 | Region borders / Region names | The dashed border lines and the big names of the regions, like WETIKO FOOTHILLS. |
