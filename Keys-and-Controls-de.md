@@ -23,7 +23,7 @@ Drück **?** in der oberen Leiste oder **F1**, um sie in der App zu sehen. Auf d
 | M | Zu mir fliegen |
 | 1 / 2 / 3 | New Laurentia / Kilimaya / HQ |
 | Tab | 2D / 3D |
-| R | Lineal: Punkte anklicken, Rechtsklick entfernt den letzten, Esc beendet |
+| R | Lineal: Punkte anklicken, Punkt ziehen zum Verschieben, Shift+Klick misst von dir aus, Rechtsklick entfernt den letzten, Esc beendet |
 | N | Nächste deiner Spielmarkierungen |
 | Klick auf den Kompass | 3D-Ansicht wieder nach Norden drehen |
 | [ | Seitenleiste aus- / einblenden |

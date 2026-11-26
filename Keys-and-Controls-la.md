@@ -23,7 +23,7 @@ Presiona **?** en la barra de arriba o **F1** para verlos en la app. En el celul
 | M | Ir a mí |
 | 1 / 2 / 3 | Nueva Laurencia / Kilimaya / Oficinas |
 | Tab | 2D / 3D |
-| R | Regla: haz clic en puntos, el clic derecho quita el último, Esc termina |
+| R | Regla: haz clic en puntos, arrastra un punto para moverlo, Shift+clic mide desde ti, el clic derecho quita el último, Esc termina |
 | N | Siguiente de tus marcadores del juego |
 | Haz clic en la brújula | Volver a poner la vista 3D hacia el norte |
 | [ | Ocultar / mostrar el panel lateral |

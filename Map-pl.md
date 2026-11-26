@@ -182,12 +182,12 @@ Kliknij prawym przyciskiem puste miejsce: **Dodaj tu pinezkę Toyboxa**. Na ekra
 ![Linijka](images/ruler.png)
 
 1. Kliknij **Linijka** albo **R**.
-2. Klikaj punkty na mapie. Ile chcesz. Przy pierwszym jest START. Każdy punkt pokazuje dotychczasową odległość.
-3. Odczyt mówi na przykład: *1835 m po ziemi · 1513 m w linii prostej · -34 m wysokości*.
-   - **po ziemi:** po wzgórzach, od punktu do punktu.
+2. Klikaj punkty na mapie. Ile chcesz. Linia idzie po ziemi i ma małe kreski co okrągłą odległość, jak prawdziwa linijka.
+3. Etykieta na końcu linii pokazuje odległość po ziemi, a pod nią na przykład: *1513 m w linii prostej · -34 m · 2° w dół*.
    - **w linii prostej:** od pierwszego punktu do ostatniego.
-   - **wysokości:** ostatni punkt minus pierwszy.
-4. Prawy przycisk usuwa ostatni punkt. **Esc**, **R** albo przycisk kończy pomiar.
+   - **wysokość:** ostatni punkt minus pierwszy.
+   - **pod górę albo w dół:** jak stroma jest ta linia prosta.
+4. Przeciągnij punkt, żeby go przesunąć. **Shift**+klik mierzy od miejsca, gdzie stoi twój myśliwy. Prawy przycisk usuwa ostatni punkt. **Esc**, **R** albo przycisk kończy pomiar.
 
 **Ustawienia › Jednostki** przełącza między metrami a jardami/stopami. Dotyczy to linijki, odległości na karcie stada i tabel energii w encyklopedii.
 

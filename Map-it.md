@@ -182,12 +182,12 @@ Clic destro su un punto vuoto: **Aggiungi qui una puntina del Toybox**. Su un to
 ![Righello](images/ruler.png)
 
 1. Premi **Righello** o **R**.
-2. Clicca dei punti sulla mappa. Quanti ne vuoi. Il primo dice INIZIO. Ogni punto mostra la distanza fatta fin lì.
-3. La misura dice per esempio: *1.835 m sul terreno · 1.513 m in linea d'aria · -34 m di dislivello*.
-   - **sul terreno:** seguendo le colline, da punto a punto.
+2. Clicca dei punti sulla mappa. Quanti ne vuoi. La linea segue il terreno e ha dei piccoli segni alle distanze tonde, come un vero righello.
+3. Un'etichetta alla fine della linea dice la distanza sul terreno e, sotto, per esempio: *1.513 m in linea d'aria · -34 m · 2° in discesa*.
    - **in linea d'aria:** dal primo punto all'ultimo.
-   - **dislivello:** l'ultimo punto meno il primo.
-4. Il clic destro toglie l'ultimo punto. **Esc**, **R** o il pulsante lo chiudono.
+   - **il dislivello:** l'ultimo punto meno il primo.
+   - **in salita o in discesa:** quanto è ripida quella linea d'aria.
+4. Trascina un punto per spostarlo. **Shift**+clic misura da dove si trova il tuo cacciatore. Il clic destro toglie l'ultimo punto. **Esc**, **R** o il pulsante lo chiudono.
 
 **Impostazioni › Unità** passa da metri a iarde/piedi. Vale per il righello, le distanze nella scheda del branco e le tabelle dell'energia dell'enciclopedia.
 

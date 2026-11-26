@@ -23,7 +23,7 @@ Clique sur **?** dans la barre du haut ou appuie sur **F1** pour les voir dans l
 | M | Aller jusqu'à moi |
 | 1 / 2 / 3 | New Laurentia / Kilimaya / Siège |
 | Tab | 2D / 3D |
-| R | Règle : clique sur des points, clic droit retire le dernier, Échap termine |
+| R | Règle : clique sur des points, fais glisser un point pour le déplacer, Shift+clic mesure depuis toi, clic droit retire le dernier, Échap termine |
 | N | Le prochain de tes repères du jeu |
 | Clique sur la boussole | Remettre la vue 3D vers le nord |
 | [ | Masquer / afficher le panneau latéral |

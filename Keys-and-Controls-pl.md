@@ -23,7 +23,7 @@ Kliknij **?** na górnym pasku albo naciśnij **F1**, żeby zobaczyć to w aplik
 | M | Leć do mnie |
 | 1 / 2 / 3 | Nowa Laurencja / Kilimaya / Siedziba |
 | Tab | 2D / 3D |
-| R | Linijka: klikaj punkty, prawy przycisk usuwa ostatni, Esc kończy |
+| R | Linijka: klikaj punkty, przeciągnij punkt, żeby go przesunąć, Shift+klik mierzy od ciebie, prawy przycisk usuwa ostatni, Esc kończy |
 | N | Następny z twoich znaczników w grze |
 | Klik na kompas | Obraca widok 3D z powrotem na północ |
 | [ | Chowa / pokazuje panel boczny |

@@ -23,7 +23,7 @@ Aperte **?** na barra de cima ou **F1** para ver isso no app. No celular fica em
 | M | Ir até mim |
 | 1 / 2 / 3 | Nova Laurentia / Kilimaya / Sede |
 | Tab | 2D / 3D |
-| R | Régua: clique nos pontos, clique direito tira o último, Esc encerra |
+| R | Régua: clique nos pontos, arraste um ponto para mover, Shift+clique mede a partir de você, clique direito tira o último, Esc encerra |
 | N | Próximo dos seus marcadores do jogo |
 | Clicar na bússola | Voltar a vista 3D para o norte |
 | [ | Esconder / mostrar o painel lateral |

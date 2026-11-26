@@ -182,12 +182,12 @@ Clic derecho en el suelo vacío: **Agregar un pin del Toybox aquí**. En una pan
 ![Regla](images/ruler.png)
 
 1. Presiona **Regla** o **R**.
-2. Haz clic en puntos del mapa. Todos los que quieras. El primero dice EMPEZAR. Cada punto muestra la distancia que llevas.
-3. La lectura dice, por ejemplo: *1,835 m por el terreno · 1,513 m en línea recta · -34 m de altura*.
-   - **por el terreno:** siguiendo los cerros, de punto a punto.
+2. Haz clic en puntos del mapa. Todos los que quieras. La línea sigue el terreno y tiene marcas pequeñas en distancias redondas, como una regla de verdad.
+3. Una etiqueta al final de la línea dice la distancia por el terreno y, abajo, por ejemplo: *1,513 m en línea recta · -34 m · 2° cuesta abajo*.
    - **en línea recta:** del primer punto al último.
-   - **de altura:** el último punto menos el primero.
-4. El clic derecho quita el último punto. **Esc**, **R** o el botón la terminan.
+   - **la altura:** el último punto menos el primero.
+   - **cuesta arriba o cuesta abajo:** qué tan empinada es esa línea recta.
+4. Arrastra un punto para moverlo. **Shift**+clic mide desde donde está tu cazador. El clic derecho quita el último punto. **Esc**, **R** o el botón la terminan.
 
 **Ajustes › Unidades** cambia entre metros y yardas/pies. Vale para la regla, las distancias en la ficha de la manada y las tablas de energía de la enciclopedia.
 

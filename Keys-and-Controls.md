@@ -23,7 +23,7 @@ Press **?** in the top bar or **F1** to see these in the app. On a phone it's **
 | M | Fly to me |
 | 1 / 2 / 3 | New Laurentia / Kilimaya / HQ |
 | Tab | 2D / 3D |
-| R | Ruler: click points, right-click removes the last, Esc ends |
+| R | Ruler: click points, drag a point to move it, Shift+click measures from you, right-click removes the last, Esc ends |
 | N | Next of your in-game markers |
 | Click the compass | Turn the 3D view back to north |
 | [ | Hide / show the side panel |

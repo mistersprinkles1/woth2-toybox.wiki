@@ -182,12 +182,12 @@ Clique direito no chão vazio: **Adicionar um marcador do Toybox aqui**. Em tela
 ![Régua](images/ruler.png)
 
 1. Clique em **Régua** ou aperte **R**.
-2. Clique em pontos no mapa. Quantos quiser. O primeiro diz INÍCIO. Cada ponto mostra a distância até ali.
-3. A leitura diz, por exemplo: *1,835 m pelo chão · 1,513 m em linha reta · -34 m de altura*.
-   - **pelo chão:** seguindo os morros, de ponto a ponto.
+2. Clique em pontos no mapa. Quantos quiser. A linha segue o chão e tem marquinhas nas distâncias redondas, como uma régua de verdade.
+3. Uma etiqueta no fim da linha diz a distância pelo chão e, embaixo, por exemplo: *1,513 m em linha reta · -34 m · 2° descendo*.
    - **em linha reta:** do primeiro ponto ao último.
-   - **de altura:** o último ponto menos o primeiro.
-4. Clique direito tira o último ponto. **Esc**, **R** ou o botão encerra.
+   - **a altura:** o último ponto menos o primeiro.
+   - **subindo ou descendo:** o quanto essa linha reta é inclinada.
+4. Arraste um ponto para mover. **Shift**+clique mede a partir de onde seu caçador está. Clique direito tira o último ponto. **Esc**, **R** ou o botão encerra.
 
 **Ajustes › Unidades** troca entre metros e jardas/pés. Vale para a régua, as distâncias na ficha do rebanho e as tabelas de energia da enciclopédia.
 

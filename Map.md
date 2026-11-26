@@ -182,12 +182,12 @@ Right-click empty ground: **Add a Toybox pin here**. On a touch screen, press an
 ![Ruler](images/ruler.png)
 
 1. Press **Ruler** or **R**.
-2. Click points on the map. As many as you want. The first one says START. Each point shows the distance so far.
-3. The readout says, for example: *1,835 m along the ground · 1,513 m straight · -34 m height*.
-   - **along the ground:** following the hills, point to point.
+2. Click points on the map. As many as you want. The line follows the ground and has small marks at round distances, like a real ruler.
+3. A tag at the end of the line says the distance along the ground, and under it, for example: *1,513 m straight · -34 m · 2° down*.
    - **straight:** from the first point to the last.
-   - **height:** the last point minus the first.
-4. Right-click removes the last point. **Esc**, **R** or the button ends it.
+   - **the height:** the last point minus the first.
+   - **up or down:** how steep that straight line is.
+4. Drag a point to move it. **Shift**+click measures from where your hunter stands. Right-click removes the last point. **Esc**, **R** or the button ends it.
 
 **Settings > Units** switches between meters and yards/feet. That goes for the ruler, distances on the herd card and the encyclopedia's energy tables.
 

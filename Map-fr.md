@@ -182,12 +182,12 @@ Clic droit sur un endroit vide : **Ajouter une épingle Toybox ici**. Sur un éc
 ![Règle](images/ruler.png)
 
 1. Clique sur **Règle** ou appuie sur **R**.
-2. Clique des points sur la carte. Autant que tu veux. Le premier affiche DÉPART. Chaque point montre la distance jusque-là.
-3. L'affichage dit par exemple : *1 835 m au sol · 1 513 m en ligne droite · -34 m de dénivelé*.
-   - **au sol :** en suivant les collines, de point en point.
+2. Clique des points sur la carte. Autant que tu veux. La ligne suit le sol et porte de petits traits aux distances rondes, comme une vraie règle.
+3. Une étiquette au bout de la ligne donne la distance au sol et, dessous, par exemple : *1 513 m en ligne droite · -34 m · 2° en descente*.
    - **en ligne droite :** du premier point au dernier.
-   - **dénivelé :** le dernier point moins le premier.
-4. Le clic droit retire le dernier point. **Échap**, **R** ou le bouton la termine.
+   - **le dénivelé :** le dernier point moins le premier.
+   - **en montée ou en descente :** la pente de cette ligne droite.
+4. Fais glisser un point pour le déplacer. **Shift**+clic mesure depuis l'endroit où se trouve ton chasseur. Le clic droit retire le dernier point. **Échap**, **R** ou le bouton la termine.
 
 **Paramètres › Unités** passe des mètres aux yards/pieds. Ça vaut pour la règle, les distances sur la fiche du troupeau et les tableaux de puissance de l'encyclopédie.
 

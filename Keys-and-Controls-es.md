@@ -23,7 +23,7 @@ Pulsa **?** en la barra superior o **F1** para verlos en la app. En el móvil es
 | M | Volar hasta mí |
 | 1 / 2 / 3 | Nueva Laurencia / Kilimaya / Sede |
 | Tab | 2D / 3D |
-| R | Regla: haz clic en puntos, el clic derecho quita el último, Esc la termina |
+| R | Regla: haz clic en puntos, arrastra un punto para moverlo, Shift+clic mide desde ti, clic derecho quita el último, Esc termina |
 | N | Siguiente de tus marcadores del juego |
 | Haz clic en la brújula | Volver a poner la vista 3D mirando al norte |
 | [ | Ocultar / mostrar el panel lateral |

@@ -182,12 +182,12 @@ Rechtsklick auf leeren Boden: **Toybox-Pin hier setzen**. Auf einem Touchscreen 
 ![Lineal](images/ruler.png)
 
 1. Drück **Lineal** oder **R**.
-2. Klick Punkte auf der Karte an. So viele du willst. Am ersten steht START. Jeder Punkt zeigt die Strecke bis dahin.
-3. Die Anzeige sagt zum Beispiel: *1.835 m über den Boden · 1.513 m Luftlinie · -34 m Höhe*.
-   - **über den Boden:** über die Hügel, von Punkt zu Punkt.
+2. Klick Punkte auf der Karte an. So viele du willst. Die Linie folgt dem Boden und hat kleine Striche bei runden Strecken, wie ein echtes Lineal.
+3. Ein Schild am Ende der Linie zeigt die Strecke über den Boden und darunter zum Beispiel: *1.513 m Luftlinie · -34 m · 2° bergab*.
    - **Luftlinie:** vom ersten bis zum letzten Punkt.
-   - **Höhe:** der letzte Punkt minus der erste.
-4. Rechtsklick entfernt den letzten Punkt. **Esc**, **R** oder der Button beendet es.
+   - **die Höhe:** der letzte Punkt minus der erste.
+   - **bergauf oder bergab:** wie steil diese Luftlinie ist.
+4. Zieh einen Punkt, um ihn zu verschieben. **Shift**+Klick misst von da, wo dein Jäger steht. Rechtsklick entfernt den letzten Punkt. **Esc**, **R** oder der Button beendet es.
 
 **Einstellungen › Einheiten** wechselt zwischen Metern und Yards/Fuß. Das gilt für das Lineal, die Entfernungen auf der Herdenkarte und die Energietabellen der Enzyklopädie.
 

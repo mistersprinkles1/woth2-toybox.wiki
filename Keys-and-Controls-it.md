@@ -23,7 +23,7 @@ Premi **?** nella barra in alto o **F1** per vederli nell'app. Su telefono è **
 | M | Vola da me |
 | 1 / 2 / 3 | Nuova Laurentia / Kilimaya / QG |
 | Tab | 2D / 3D |
-| R | Righello: clicca dei punti, clic destro toglie l'ultimo, Esc termina |
+| R | Righello: clicca dei punti, trascina un punto per spostarlo, Shift+clic misura da te, clic destro toglie l'ultimo, Esc termina |
 | N | Il prossimo dei tuoi segnali del gioco |
 | Clicca la bussola | Riporta la vista 3D verso nord |
 | [ | Nascondi / mostra il pannello laterale |
