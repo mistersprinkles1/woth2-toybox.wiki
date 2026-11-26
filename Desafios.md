@@ -132,13 +132,13 @@ Termine pelo menos um diário num dia (UTC) para manter sua sequência. Cada dia
 | Medalha | Como | Título |
 |---|---|---|
 | Primeiros passos | Termine um desafio | Principiante |
-| Assíduo | Termine 10 desafios | Assíduo |
+| Frequente | Termine 10 desafios | Frequente |
 | Experiente | Termine 50 desafios | Experiente |
 | Centurião | Termine 100 desafios | Centurião |
 | Caçador semanal | Termine um semanal | Caçador semanal |
-| Casca-grossa | Termine 5 semanais difíceis | Casca-grossa |
-| Semana completa | Os três semanais numa semana | Pente-fino |
-| Quadro completo | O quadro de um dia inteiro num mapa | Fecha-quadro |
+| Duro na queda | Termine 5 semanais difíceis | Duro na queda |
+| Limpa geral | Os três semanais numa semana | Varredor |
+| Quadro completo | O quadro de um dia inteiro num mapa | Quebra-quadro |
 | Elite | Termine um elite | Elite |
 | Caçador de elite | Termine 5 elites | Caçador de elite |
 | Veterano de elite | Termine 25 elites | Veterano |
@@ -146,13 +146,13 @@ Termine pelo menos um diário num dia (UTC) para manter sua sequência. Cada dia
 | Superelite | Termine um superelite | Superelite |
 | No limite | Termine 10 superelites | No limite |
 | Mítico | Termine 50 superelites | Mítico |
-| Pau pra toda obra | Todo tipo de diário | Pau pra toda obra |
+| Faz de tudo | Todo tipo de diário | Faz de tudo |
 | Andarilho | Um diário em cada mapa | Andarilho |
-| Embalado | Diários 3 dias seguidos | Constante |
-| Semana após semana | 7 dias seguidos | Incansável |
-| Firme por duas semanas | 14 dias seguidos | Dedicado |
+| Embalado | Diários 3 dias seguidos | Firme |
+| Semana após semana | 7 dias seguidos | Implacável |
+| Duas semanas firme | 14 dias seguidos | Dedicado |
 | Imparável | 30 dias seguidos | Imparável |
-| Vontade de ferro | 60 dias seguidos | Inabalável |
+| Vontade de ferro | 60 dias seguidos | Blindado |
 | Cem dias | 100 dias seguidos | Inquebrável |
 | Longa distância | 5 desafios de tiro longo | Atirador de elite |
 | Fantasma | 5 desafios sem ser visto | Fantasma |
