@@ -2,7 +2,7 @@
 
 # Encyklopedia
 
-Kodeks gry oraz to, jak działają trofea, gwiazdki, starzenie się i stada. Nie potrzebuje zapisu. Jest czytana z plików samej gry, więc nadąża za aktualizacjami gry.
+Kodeks gry oraz to, jak działają trofea, gwiazdki, starzenie się i stada.
 
 ![Strona zwierzęcia](images/enc-animal.png)
 

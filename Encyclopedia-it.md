@@ -2,7 +2,7 @@
 
 # Enciclopedia
 
-Il codex del gioco più come funzionano trofei, stelle, invecchiamento e branchi. Non serve un salvataggio. Viene letta dai file del gioco, quindi segue gli aggiornamenti del gioco.
+Il codex del gioco più come funzionano trofei, stelle, invecchiamento e branchi.
 
 ![Pagina di un animale](images/enc-animal.png)
 

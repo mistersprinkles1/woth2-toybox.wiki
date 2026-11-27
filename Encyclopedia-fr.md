@@ -2,7 +2,7 @@
 
 # Encyclopédie
 
-Le codex du jeu, plus comment marchent les trophées, les étoiles, le vieillissement et les troupeaux. Elle n'a pas besoin de sauvegarde. Elle est lue dans les fichiers du jeu, donc elle suit les mises à jour du jeu.
+Le codex du jeu, plus comment marchent les trophées, les étoiles, le vieillissement et les troupeaux.
 
 ![Page d'un animal](images/enc-animal.png)
 

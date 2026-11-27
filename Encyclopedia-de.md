@@ -2,7 +2,7 @@
 
 # Enzyklopädie
 
-Das Lexikon des Spiels, dazu wie Trophäen, Sterne, das Altern und Herden funktionieren. Sie braucht keinen Spielstand. Sie wird aus den Dateien des Spiels gelesen und geht deshalb mit Spiel-Updates mit.
+Das Lexikon des Spiels, dazu wie Trophäen, Sterne, das Altern und Herden funktionieren.
 
 ![Seite eines Tieres](images/enc-animal.png)
 

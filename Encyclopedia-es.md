@@ -2,7 +2,7 @@
 
 # Enciclopedia
 
-El códice del juego y además cómo funcionan los trofeos, las estrellas, la edad y las manadas. No necesita partida. Se lee de los propios archivos del juego, así que va al día con las actualizaciones.
+El códice del juego y además cómo funcionan los trofeos, las estrellas, la edad y las manadas.
 
 ![Página de un animal](images/enc-animal.png)
 

@@ -2,7 +2,7 @@
 
 # Encyclopedia
 
-The game's codex plus how trophies, stars, aging and herds work. It needs no save. It's read from the game's own files, so it follows game updates.
+The game's codex plus how trophies, stars, aging and herds work.
 
 ![Animal page](images/enc-animal.png)
 

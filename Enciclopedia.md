@@ -2,7 +2,7 @@
 
 # Enciclopédia
 
-O códice do jogo, mais como funcionam troféus, estrelas, envelhecimento e rebanhos. Não precisa de save. Tudo é lido dos próprios arquivos do jogo, então acompanha as atualizações do jogo.
+O códice do jogo, mais como funcionam troféus, estrelas, envelhecimento e rebanhos.
 
 ![Página de animal](images/enc-animal.png)
 
