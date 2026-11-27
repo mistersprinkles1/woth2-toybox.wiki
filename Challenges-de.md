@@ -53,6 +53,8 @@ Schaff alle sechs auf einer Karte, um ihre **★ ELITE**-Herausforderung freizus
 
 Manche Elite-Herausforderungen brauchen die Toybox-Stats-Mod im laufenden Spiel, weil nur die Mod sieht, wie du geschossen hast. Das steht dann bei der Herausforderung.
 
+Mit der Toybox-Stats-Mod sagt das Herausforderungsfeld im HUD **Falsche Waffe in der Hand.** oder **Falsche Munition geladen.**, wenn du nicht das hältst, was die verfolgte Herausforderung verlangt. Eine Erlegung, die für die verfolgte Herausforderung nicht zählt, sagt warum, zum Beispiel *92 m, nötig sind 100 m.*
+
 ### Super-Elite-Herausforderung (+300)
 
 Die **SUPER-ELITE** einer Karte öffnet sich, wenn du drei Dinge geschafft hast: die ganze Tagestafel dieser Karte, ihre Elite und alle drei Wochenherausforderungen der Woche. Sie braucht die Toybox-Stats-Mod im laufenden Spiel.

@@ -26,7 +26,7 @@ No topo: **NOS RANKINGS COMO** seu nome, seu ranque e título, e sua posição n
 
 Grupos: **Recordes, Caça, Espécie, Armas, Desafios, Troféus**. A maioria dos rankings tem **Geral** e **Esta temporada**, e todo ranking tem um lado **Vanilla** e um lado **Com mods** (veja [Vanilla e Com mods](#vanilla-e-com-mods)). Os rankings abrem no seu lado.
 
-Um ponto verde do lado de um nome quer dizer que aquele caçador está no jogo agora. Clique num nome para ver o cartão daquele caçador.
+Um ponto verde do lado de um nome quer dizer que aquele caçador está no jogo agora. Clique num nome para ver o cartão daquele caçador. No mod Toybox Stats o cartão abre como pop-up, com os números de sempre daquele caçador e como ele está contra você.
 
 Cada ranking mostra seu valor e sua posição (*Você #2 de 18*) e quem está em primeiro. Clique num ranking para ver ele inteiro: os 3 primeiros num pódio, depois todo o resto até o 100º, com você em dourado. Empate fica com quem chegou lá primeiro.
 

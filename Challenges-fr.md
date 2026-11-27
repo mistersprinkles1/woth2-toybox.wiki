@@ -53,6 +53,8 @@ Termine les six d'une carte pour ouvrir son défi **★ ÉLITE**. Seuls les pré
 
 Certains défis d'élite ont besoin du mod Toybox Stats lancé dans le jeu, parce que seul le mod voit comment tu as tiré. La carte du défi le dit.
 
+Avec le mod Toybox Stats, le cadre du défi sur ton HUD dit **Mauvaise arme en main.** ou **Mauvaises munitions chargées.** quand ce que tu tiens n'est pas ce que demande le défi suivi. Un prélèvement qui ne compte pas pour le défi suivi dit pourquoi, par exemple *92 m, il faut 100 m.*
+
 ### Défi super élite (+300)
 
 Le **SUPER ÉLITE** d'une carte s'ouvre quand tu termines trois choses : tout le tableau du jour de cette carte, son défi d'élite, et les trois défis de la semaine. Il faut le mod Toybox Stats lancé dans le jeu.

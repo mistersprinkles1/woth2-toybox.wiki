@@ -53,6 +53,8 @@ Termina los seis de un mapa para abrir su desafío **★ ÉLITE**. Para él solo
 
 Algunos de élite necesitan el mod Toybox Stats funcionando en el juego, porque solo el mod ve cómo hiciste el tiro. La tarjeta lo dice.
 
+Con el mod Toybox Stats, el cuadro del desafío en tu HUD dice **Arma equivocada en la mano.** o **Munición equivocada cargada.** cuando lo que llevas no es lo que pide el desafío seguido. Una cosecha que no cuenta para el desafío seguido dice por qué, como *92 m, hacen falta 100 m.*
+
 ### Desafío de súper élite (+300)
 
 El **SÚPER ÉLITE** de un mapa se abre cuando terminas tres cosas: todo el tablero diario de ese mapa, su élite y los tres semanales de la semana. Necesita el mod Toybox Stats funcionando en el juego.

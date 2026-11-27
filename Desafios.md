@@ -53,6 +53,8 @@ Termine os seis de um mapa para abrir o desafio **★ ELITE** dele. Para ele só
 
 Alguns elites precisam do mod Toybox Stats rodando no jogo, porque só o mod vê como você deu o tiro. O cartão avisa.
 
+Com o mod Toybox Stats, o quadro do desafio no seu HUD diz **Arma errada na mão.** ou **Munição errada carregada.** quando o que você segura não é o que o desafio seguido pede. Um abate que não conta para o desafio seguido diz por quê, como *92 m, precisa de 100 m.*
+
 ### Desafio superelite (+300)
 
 O **SUPERELITE** de um mapa abre quando você termina três coisas: o quadro diário inteiro daquele mapa, o elite dele e os três semanais da semana. Precisa do mod Toybox Stats rodando no jogo.

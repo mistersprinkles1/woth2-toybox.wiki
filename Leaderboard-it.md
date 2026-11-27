@@ -26,7 +26,7 @@ In alto: **IN CLASSIFICA COME** il tuo nome, il tuo rango e titolo, e la tua pos
 
 Gruppi: **Record, Caccia, Specie, Armi, Sfide, Trofei**. Quasi tutte le classifiche hanno **Generale** e **Questa stagione**, e ogni classifica ha un lato **Vanilla** e un lato **Moddato** (vedi [Vanilla e Moddato](#vanilla-e-moddato)). Le classifiche si aprono sul tuo lato.
 
-Un pallino verde accanto a un nome vuol dire che quel cacciatore è nel gioco in questo momento. Clicca un nome per la scheda di quel cacciatore.
+Un pallino verde accanto a un nome vuol dire che quel cacciatore è nel gioco in questo momento. Clicca un nome per la scheda di quel cacciatore. Nella mod Toybox Stats la scheda si apre come finestra, con i numeri di sempre di quel cacciatore e come sta rispetto a te.
 
 Ogni classifica mostra il tuo valore e la tua posizione (*Tu #2 di 18*) e chi è primo. Clicca una classifica per vederla intera: i primi 3 sul podio, poi tutti gli altri fino al 100°, con te in oro. A parità vince chi ci è arrivato prima.
 

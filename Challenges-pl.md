@@ -53,6 +53,8 @@ Ukończ wszystkie sześć na mapie, żeby otworzyć jej wyzwanie **★ ELITA**. 
 
 Niektóre wyzwania elitarne wymagają moda Toybox Stats działającego w grze, bo tylko mod widzi, jak oddano strzał. Karta o tym mówi.
 
+Z modem Toybox Stats ramka wyzwania w HUD-zie mówi **Zła broń w ręku.** albo **Załadowana zła amunicja.**, gdy to, co trzymasz, nie jest tym, czego chce śledzone wyzwanie. Zwierzyna, która nie liczy się do śledzonego wyzwania, mówi dlaczego, na przykład *92 m, potrzeba 100 m.*
+
 ### Wyzwanie superelitarne (+300)
 
 **SUPERELITA** mapy otwiera się, gdy ukończysz trzy rzeczy: całą tablicę dzienną tej mapy, jej wyzwanie elitarne i wszystkie trzy wyzwania tygodniowe z tego tygodnia. Wymaga moda Toybox Stats działającego w grze.

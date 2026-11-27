@@ -26,7 +26,7 @@ En haut : **AU CLASSEMENT SOUS LE NOM** ton nom, ton rang et ton titre, et ta pl
 
 Les groupes : **Records, Chasse, Espèces, Armes, Défis, Trophées**. La plupart des classements ont **Général** et **Cette saison**, et chaque classement a un côté **Vanilla** et un côté **Moddé** (voir [Vanilla et Moddé](#vanilla-et-moddé)). Les classements s'ouvrent sur ton côté à toi.
 
-Un point vert à côté d'un nom veut dire que ce chasseur est dans le jeu en ce moment. Clique sur un nom pour voir la fiche de ce chasseur.
+Un point vert à côté d'un nom veut dire que ce chasseur est dans le jeu en ce moment. Clique sur un nom pour voir la fiche de ce chasseur. Dans le mod Toybox Stats, la fiche s'ouvre en fenêtre, avec les chiffres de toujours de ce chasseur et où il en est face à toi.
 
 Chaque classement montre ta valeur et ta place (*Toi : 2e sur 18*) et qui est premier. Clique sur un classement pour le voir en entier : les 3 premiers sur un podium, puis tous les autres jusqu'au 100e, avec toi en doré. En cas d'égalité, c'est le premier arrivé qui passe devant.
 

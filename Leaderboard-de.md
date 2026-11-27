@@ -26,7 +26,7 @@ Oben: **IN DEN BESTENLISTEN ALS** dein Name, dein Rang und Titel und dein Platz 
 
 Gruppen: **Rekorde, AUF DER Jagd, Arten, Waffen, Herausforderungen, Trophäen**. Die meisten Bestenlisten haben **Gesamt** und **Diese Saison**, und jede Bestenliste hat eine Seite **Vanilla** und eine Seite **Gemoddet** (siehe [Vanilla und Gemoddet](#vanilla-und-gemoddet)). Die Bestenlisten öffnen sich auf deiner eigenen Seite.
 
-Ein grüner Punkt neben einem Namen heißt, dass dieser Jäger gerade im Spiel ist. Klick auf einen Namen für die Karte dieses Jägers.
+Ein grüner Punkt neben einem Namen heißt, dass dieser Jäger gerade im Spiel ist. Klick auf einen Namen für die Karte dieses Jägers. In der Toybox-Stats-Mod öffnet sich die Karte als Pop-up, mit den Gesamtzahlen dieses Jägers und wie er gegen dich steht.
 
 Jede Bestenliste zeigt deinen Wert und Platz (*Du #2 von 18*) und wer vorne ist. Klick auf eine Bestenliste, um sie ganz zu sehen: die Top 3 auf dem Podest, dann alle anderen bis Platz 100, du in Gold. Bei Gleichstand gewinnt, wer zuerst da war.
 

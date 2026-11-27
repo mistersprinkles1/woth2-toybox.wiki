@@ -26,7 +26,7 @@ Na górze: **W RANKINGACH JAKO** twoja nazwa, twoja ranga i tytuł oraz twoje mi
 
 Grupy: **Rekordy, Polowanie, Gatunki, Broń, Wyzwania, Trofea**. Większość rankingów ma **Ogółem** i **Ten sezon**, a każdy ranking ma stronę **Vanilla** i stronę **Z modami** (zobacz [Vanilla i Z modami](#vanilla-i-z-modami)). Rankingi otwierają się po twojej stronie.
 
-Zielona kropka przy nazwie znaczy, że ten myśliwy jest teraz w grze. Kliknij nazwę, żeby zobaczyć kartę tego myśliwego.
+Zielona kropka przy nazwie znaczy, że ten myśliwy jest teraz w grze. Kliknij nazwę, żeby zobaczyć kartę tego myśliwego. W modzie Toybox Stats karta otwiera się jako okienko, z liczbami tego myśliwego za cały czas i tym, jak wypada na twoim tle.
 
 Każdy ranking pokazuje twój wynik i miejsce (*Ty #2 z 18*) oraz kto jest pierwszy. Kliknij ranking, żeby zobaczyć go w całości: pierwsza trójka na podium, potem wszyscy pozostali do 100. miejsca, a ty na złoto. Przy remisie wyżej jest ten, kto osiągnął wynik wcześniej.
 

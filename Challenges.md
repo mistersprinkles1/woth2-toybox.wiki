@@ -53,6 +53,8 @@ Finish all six on a map to open its **★ ELITE** challenge. Only harvests after
 
 Some elites need the Toybox Stats mod running in the game, because only the mod sees how you took the shot. The card says so.
 
+With the Toybox Stats mod, the challenge box on your HUD says **Wrong weapon in hand.** or **Wrong ammo loaded.** when what you hold is not what the tracked challenge asks for. A harvest that misses the tracked challenge says why, like *92 m, it needs 100 m.*
+
 ### Super elite challenge (+300)
 
 A map's **SUPER ELITE** opens when you finish three things: that map's whole daily board, its elite, and all three weeklies of the week. It needs the Toybox Stats mod running in the game.

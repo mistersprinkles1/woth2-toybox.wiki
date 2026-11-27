@@ -26,7 +26,7 @@ At the top: **ON THE BOARDS AS** your name, your rank and title, and your place 
 
 Groups: **Records, Hunting, Species, Weapons, Challenges, Trophies**. Most boards have **All time** and **This season**, and every board has a **Vanilla** and a **Modded** side (see [Vanilla and Modded](#vanilla-and-modded)). The boards open on your own side.
 
-A green dot beside a name means that hunter is in the game right now. Click a name for that hunter's card.
+A green dot beside a name means that hunter is in the game right now. Click a name for that hunter's card. In the Toybox Stats mod the card opens as a pop-up, with that hunter's all-time numbers and where they stand against you.
 
 Each board shows your value and place (*You #2 of 18*) and who's first. Click a board to see it in full: the top 3 on a podium, then everyone else down to 100, with you in gold. Ties go to whoever got there first.
 

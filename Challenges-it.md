@@ -53,6 +53,8 @@ Finisci tutte e sei su una mappa per sbloccare la sua sfida **★ ÉLITE**. Cont
 
 Alcune élite hanno bisogno della mod Toybox Stats attiva nel gioco, perché solo la mod vede come hai fatto il tiro. La scheda lo dice.
 
+Con la mod Toybox Stats, il riquadro della sfida nel tuo HUD dice **Arma sbagliata in mano.** o **Munizioni sbagliate caricate.** quando quello che tieni non è quello che chiede la sfida seguita. Un abbattimento che non conta per la sfida seguita dice perché, per esempio *92 m, ne servono 100 m.*
+
 ### Sfida super élite (+300)
 
 La **SUPER ÉLITE** di una mappa si sblocca quando finisci tre cose: tutta la bacheca del giorno di quella mappa, la sua élite e tutte e tre le settimanali della settimana. Serve la mod Toybox Stats attiva nel gioco.
