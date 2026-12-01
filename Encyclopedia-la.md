@@ -67,7 +67,7 @@ Todos los animales que puedes cazar, debajo de cada mapa donde viven. Cada pági
 - **Nueva Laurencia, Reserva Kilimaya, Oficinas de Hearth & Hunt:** cada tierra con sus animales, el inicio de la manada y el límite de la manada.
 
 ### GUÍAS
-- **Actualizaciones del juego:** la lista oficial de problemas conocidos, la hoja de ruta oficial y las notas de los parches de cada actualización del juego (de la 1.1 a la 1.5).
+- **Actualizaciones del juego:** la lista oficial de problemas conocidos, la hoja de ruta oficial y las notas de los parches de cada actualización del juego (de la 1.1 a la 1.6).
 - **Guías de caza:** Linterna de cabeza, Vender equipo, DLC, Cómo te detectan los animales, Dónde disparar, Dinero y EXP de un abatido, Bueno saber, Consejos de caza.
 - Las guías propias del juego: rastrear y acechar, emboscar, caza al acecho, caza de aves, preparar cacerías, encontrar animales y acercarse, apuntar, seguir el rastro de sangre, caza selectiva, pelajes raros, el sabueso y más.
 

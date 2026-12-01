@@ -67,7 +67,7 @@ Ogni animale che puoi cacciare, sotto ogni mappa in cui vive. Ogni pagina ha:
 - **Nuova Laurentia, Riserva di Kilimaya, Quartier generale della Hearth & Hunt:** ogni zona con i suoi animali, l'inizio del branco e il limite del branco.
 
 ### GUIDE
-- **Aggiornamenti del gioco:** la lista ufficiale dei problemi noti, la roadmap ufficiale, e le note delle patch di ogni aggiornamento del gioco (dalla 1.1 alla 1.5).
+- **Aggiornamenti del gioco:** la lista ufficiale dei problemi noti, la roadmap ufficiale, e le note delle patch di ogni aggiornamento del gioco (dalla 1.1 alla 1.6).
 - **Guide di caccia:** Lampada frontale, Vendere strumenti, DLC, Come ti notano gli animali, Dove sparare, Soldi e PE da un abbattimento, Buono a sapersi, Consigli di caccia.
 - Le guide del gioco: caccia all'avvicinamento, all'aspetto, alla cerca, agli uccelli, preparare le cacce, trovare e avvicinare gli animali, mirare, seguire le tracce di sangue, selezione, manti rari, il segugio e altro.
 

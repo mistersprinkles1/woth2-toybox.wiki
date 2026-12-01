@@ -67,7 +67,7 @@ Każde zwierzę, na które można polować, pod każdą mapą, na której żyje.
 - **Nowa Laurencja, Rezerwat Kilimaya, Siedziba Hearth i Hunt:** każdy teren z jego zwierzętami, startem stada i limitem stada.
 
 ### PORADNIKI
-- **Aktualizacje gry:** oficjalna lista znanych problemów, oficjalny plan rozwoju i opisy zmian każdej aktualizacji gry (od 1.1 do 1.5).
+- **Aktualizacje gry:** oficjalna lista znanych problemów, oficjalny plan rozwoju i opisy zmian każdej aktualizacji gry (od 1.1 do 1.6).
 - **Poradniki łowieckie:** Czołówka, Sprzedaż sprzętu, DLC, Jak zwierzęta cię zauważają, Gdzie strzelać, Pieniądze i PD za ubicie, Dobrze wiedzieć, Porady łowieckie.
 - Poradniki z samej gry: podchód, polowanie z zasiadki, polowanie z podchodu, polowanie na ptaki, przygotowanie polowania, szukanie zwierząt i podchodzenie do nich, celowanie, tropienie po krwi, odstrzał selekcyjny, rzadkie umaszczenia, foxhound i nie tylko.
 

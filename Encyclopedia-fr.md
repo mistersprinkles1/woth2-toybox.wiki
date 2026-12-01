@@ -67,7 +67,7 @@ Chaque animal que tu peux chasser, sous chaque carte où il vit. Chaque page a :
 - **New Laurentia, Réserve de Kilimaya, Siège de Hearth & Hunt :** chaque terrain avec ses animaux, le départ du troupeau et sa limite.
 
 ### GUIDES
-- **Mises à jour du jeu :** la liste officielle des problèmes connus, la feuille de route officielle, et les notes de version de chaque mise à jour du jeu (de 1.1 à 1.5).
+- **Mises à jour du jeu :** la liste officielle des problèmes connus, la feuille de route officielle, et les notes de version de chaque mise à jour du jeu (de 1.1 à 1.6).
 - **Guides de chasse :** Lampe frontale, Revente d'équipement, DLC, Comment les animaux te remarquent, Où tirer, Argent et EXP d'un abattage, Bon à savoir, Conseils de chasse.
 - Les guides du jeu : chasse à l'approche, à l'affût, à la billebaude, chasse aux oiseaux, préparer ses chasses, trouver et approcher les animaux, viser, la traque au sang, la régulation, les pelages rares, le foxhound et plus encore.
 

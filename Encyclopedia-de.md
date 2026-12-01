@@ -67,7 +67,7 @@ Jedes Tier, das du jagen kannst, unter jeder Karte, auf der es lebt. Jede Seite 
 - **New Laurentia, Kilimaya-Reservat, Hearth & Hunt-Hauptquartier:** jedes Gebiet mit seinen Tieren, Herdenstart und Herdengrenze.
 
 ### ANLEITUNGEN
-- **Spiel-Updates:** die offizielle Liste bekannter Probleme, die offizielle Roadmap und die Patchnotes jedes Spiel-Updates (1.1 bis 1.5).
+- **Spiel-Updates:** die offizielle Liste bekannter Probleme, die offizielle Roadmap und die Patchnotes jedes Spiel-Updates (1.1 bis 1.6).
 - **Jagdanleitungen:** Stirnlampe, Ausrüstung verkaufen, DLC, Wie Tiere dich bemerken, Wohin schießen, Geld und EP aus einem Abschuss, Gut zu wissen, Jagdtipps.
 - Die Anleitungen des Spiels selbst: Pirsch, Auflauern, Pirschjagd, Vogeljagd, Jagdvorbereitung, Tiere finden und anpirschen, Zielen, Blutspurverfolgung, Keulung, seltene Felle, der Foxhound und mehr.
 

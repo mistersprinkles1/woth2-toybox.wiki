@@ -67,7 +67,7 @@ Cada animal que puedes cazar, dentro de cada mapa en el que vive. Cada página t
 - **Nueva Laurencia, Reserva Kilimaya, Sede de Hearth & Hunt:** cada propiedad con sus animales, el inicio de la manada y el límite de la manada.
 
 ### GUÍAS
-- **Actualizaciones del juego:** la lista oficial de problemas conocidos, la hoja de ruta oficial y las notas de los parches de cada actualización del juego (de la 1.1 a la 1.5).
+- **Actualizaciones del juego:** la lista oficial de problemas conocidos, la hoja de ruta oficial y las notas de los parches de cada actualización del juego (de la 1.1 a la 1.6).
 - **Guías de caza:** Luz frontal, Vender equipo, DLC, Cómo te detectan los animales, Dónde disparar, Dinero y EXP de una pieza, Conviene saber, Consejos de caza.
 - Las guías del propio juego: el acecho, la emboscada, la caza sigilosa, caza de aves, preparar las cacerías, encontrar y acercarse a los animales, apuntar, rastreo de sangre, sacrificio selectivo, pelajes inusuales, el foxhound y más.
 

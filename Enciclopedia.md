@@ -67,7 +67,7 @@ Todo animal que você pode caçar, dentro de cada mapa onde ele vive. Cada pági
 - **Nova Laurentia, Reserva Kilimaya, Sede da Hearth & Hunt:** todo terreno com os animais, o início do rebanho e o limite do rebanho.
 
 ### GUIAS
-- **Atualizações do jogo:** a lista oficial de problemas conhecidos, o roadmap oficial e as notas de todas as atualizações do jogo (da 1.1 à 1.5).
+- **Atualizações do jogo:** a lista oficial de problemas conhecidos, o roadmap oficial e as notas de todas as atualizações do jogo (da 1.1 à 1.6).
 - **Guias de caça:** Lanterna, Vender equipamento, DLC, Como os animais percebem você, Onde atirar, Dinheiro e EXP de um abate, Bom saber, Dicas de caça.
 - Os guias do próprio jogo: espreita, emboscada, caça de aproximação, caça de aves, preparar caçadas, achar e se aproximar dos animais, mirar, rastrear pelo sangue, abate seletivo, pelagens raras, o foxhound e mais.
 
