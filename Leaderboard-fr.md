@@ -16,7 +16,7 @@ Les classements sont calculés à partir du journal de chasse de ta sauvegarde, 
 
 Pourquoi Steam ? Pour que ton nom reste à toi. Personne d'autre ne peut le prendre, et il revient sur n'importe quel PC où tu te connectes. Le Toybox ne voit jamais ton mot de passe, et le classement ne garde pas ton Steam ID.
 
-**Règles du nom :** de 3 à 20 lettres, chiffres, espaces, - _ ou . Un nom par personne. Les noms qui se lisent pareil (autres majuscules, espaces, 0 à la place de o) comptent comme déjà pris. Tu peux le changer une fois tous les 30 jours avec **Changer de nom**.
+**Règles du nom :** de 3 à 20 lettres, chiffres, espaces, - _ ou . Un nom par personne. Les noms qui se lisent pareil (autres majuscules, espaces, 0 à la place de o) comptent comme déjà pris. Tu peux le changer une fois tous les 30 jours avec **Changer de nom**. **Changer de nom** se trouve dans l'appli et sur la page Classement du mod Toybox Stats. Le nom que tu choisis reste, et les deux affichent le même.
 
 Chaque compte Steam a une seule place. Si un autre de tes chasseurs l'a déjà, le Toybox te demande si tu veux mettre ce chasseur à sa place.
 

@@ -16,7 +16,7 @@ The leaderboards are worked out from the hunting log in your save, so they need 
 
 Why Steam? So your name stays yours. Nobody else can use it, and it comes back on any PC you sign in on. The Toybox never sees your password, and the board doesn't keep your Steam ID.
 
-**Name rules:** 3 to 20 letters, numbers, spaces, - _ or . One name each. Names that read the same (other capitals, spaces, 0 for o) count as taken. You can change it once every 30 days with **Change name**.
+**Name rules:** 3 to 20 letters, numbers, spaces, - _ or . One name each. Names that read the same (other capitals, spaces, 0 for o) count as taken. You can change it once every 30 days with **Change name**. **Change name** is in the app and on the Leaderboard page of the Toybox Stats mod. The name you pick stays, and both show the same one.
 
 Each Steam account has one spot. If another of your hunters already has it, the Toybox asks if you want to put this hunter on it instead.
 

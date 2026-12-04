@@ -16,7 +16,7 @@ Rankingi są liczone z dziennika polowań w twoim zapisie, więc potrzebują apl
 
 Dlaczego Steam? Żeby twoja nazwa została twoja. Nikt inny nie może jej użyć, a wraca na każdym komputerze, na którym się zalogujesz. Toybox nigdy nie widzi twojego hasła, a ranking nie trzyma twojego Steam ID.
 
-**Zasady nazwy:** od 3 do 20 liter, cyfr, spacji, - _ albo . Jedna nazwa na osobę. Nazwy, które czytają się tak samo (inne wielkie litery, spacje, 0 zamiast o), liczą się jako zajęte. Możesz ją zmienić raz na 30 dni przyciskiem **Zmień nazwę**.
+**Zasady nazwy:** od 3 do 20 liter, cyfr, spacji, - _ albo . Jedna nazwa na osobę. Nazwy, które czytają się tak samo (inne wielkie litery, spacje, 0 zamiast o), liczą się jako zajęte. Możesz ją zmienić raz na 30 dni przyciskiem **Zmień nazwę**. **Zmień nazwę** jest w aplikacji i na stronie Ranking w modzie Toybox Stats. Nazwa, którą wybierzesz, zostaje, a oba pokazują tę samą.
 
 Każde konto Steam ma jedno miejsce. Jeśli zajmuje je już inny z twoich myśliwych, Toybox zapyta, czy chcesz wstawić tam tego myśliwego.
 

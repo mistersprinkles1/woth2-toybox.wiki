@@ -16,7 +16,7 @@ Le classifiche vengono calcolate dal diario di caccia nel tuo salvataggio, quind
 
 Perché Steam? Così il nome resta tuo. Nessun altro può usarlo, e torna su qualsiasi PC su cui accedi. Il Toybox non vede mai la tua password, e la classifica non tiene il tuo Steam ID.
 
-**Regole per il nome:** da 3 a 20 tra lettere, numeri, spazi, - _ o . Un nome a testa. I nomi che si leggono uguali (maiuscole diverse, spazi, 0 al posto di o) contano come già presi. Puoi cambiarlo una volta ogni 30 giorni con **Cambia nome**.
+**Regole per il nome:** da 3 a 20 tra lettere, numeri, spazi, - _ o . Un nome a testa. I nomi che si leggono uguali (maiuscole diverse, spazi, 0 al posto di o) contano come già presi. Puoi cambiarlo una volta ogni 30 giorni con **Cambia nome**. **Cambia nome** è nell'app e nella pagina Classifica della mod Toybox Stats. Il nome che scegli resta, ed entrambe mostrano lo stesso.
 
 Ogni account Steam ha un posto. Se ce l'ha già un altro dei tuoi cacciatori, il Toybox ti chiede se vuoi mettere questo cacciatore al suo posto.
 

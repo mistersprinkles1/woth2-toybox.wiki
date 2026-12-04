@@ -16,7 +16,7 @@ Die Bestenlisten werden aus dem Jagdprotokoll in deinem Spielstand berechnet, de
 
 Warum Steam? Damit dein Name deiner bleibt. Kein anderer kann ihn nutzen, und er kommt auf jedem PC zurück, auf dem du dich anmeldest. Die Toybox sieht nie dein Passwort, und die Bestenliste speichert deine Steam-ID nicht.
 
-**Regeln für Namen:** 3 bis 20 Buchstaben, Zahlen, Leerzeichen, - _ oder . Ein Name pro Person. Namen, die gleich aussehen (andere Großbuchstaben, Leerzeichen, 0 statt o), gelten als vergeben. Du kannst ihn alle 30 Tage einmal mit **Namen ändern** ändern.
+**Regeln für Namen:** 3 bis 20 Buchstaben, Zahlen, Leerzeichen, - _ oder . Ein Name pro Person. Namen, die gleich aussehen (andere Großbuchstaben, Leerzeichen, 0 statt o), gelten als vergeben. Du kannst ihn alle 30 Tage einmal mit **Namen ändern** ändern. **Namen ändern** gibt es in der App und auf der Bestenlisten-Seite des Toybox Stats-Mods. Der Name, den du wählst, bleibt, und beide zeigen denselben.
 
 Jedes Steam-Konto hat einen Platz. Hat ihn schon ein anderer deiner Jäger, fragt die Toybox, ob du stattdessen diesen Jäger dort eintragen willst.
 

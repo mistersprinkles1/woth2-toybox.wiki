@@ -16,7 +16,7 @@ Los rankings se arman con la bitácora de caza de tu partida, así que necesitan
 
 ¿Por qué Steam? Para que tu nombre siga siendo tuyo. Nadie más lo puede usar, y vuelve en cualquier computadora donde inicies sesión. El Toybox nunca ve tu contraseña, y el ranking no guarda tu Steam ID.
 
-**Reglas del nombre:** de 3 a 20 letras, números, espacios, - _ o . Un nombre por persona. Los nombres que se leen igual (otras mayúsculas, espacios, 0 en vez de o) cuentan como ocupados. Lo puedes cambiar una vez cada 30 días con **Cambiar nombre**.
+**Reglas del nombre:** de 3 a 20 letras, números, espacios, - _ o . Un nombre por persona. Los nombres que se leen igual (otras mayúsculas, espacios, 0 en vez de o) cuentan como ocupados. Lo puedes cambiar una vez cada 30 días con **Cambiar nombre**. **Cambiar nombre** está en la app y en la página Ranking del mod Toybox Stats. El nombre que eliges se queda, y los dos muestran el mismo.
 
 Cada cuenta de Steam tiene un solo lugar. Si otro de tus cazadores ya lo tiene, el Toybox te pregunta si quieres poner a este cazador en su lugar.
 
