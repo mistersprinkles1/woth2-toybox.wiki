@@ -54,6 +54,14 @@ Toca un miembro para abrir su editor:
 
 **Borrar todas las notas de esta manada…** borra el color, las notas, los comentarios, los miembros, las estrellas y las marcas de zona de esta manada. Antes te lo pregunta.
 
+### Animales que has encontrado
+
+Con tu partida guardada. Los animales de esta manada de los que has estado cerca en el juego, cada uno con sexo, edad y estado físico, y las estrellas del juego cuando las tiene. Un animal del que nunca has estado cerca no sale en la lista. **Nota** escribe una nota sobre él y lo guarda en los miembros de la manada. **Recordar** te avisa cuando llega a su último año.
+
+### Faenado
+
+Con tu partida guardada. Lo que has cazado de esta manada: cuántos machos y hembras, y las mejores estrellas. **Mostrar** abre la lista, lo más nuevo primero, de 6 en 6. **Más nuevos** y **Más antiguos** pasan la página.
+
 ### Ahora mismo
 
 Solo cuando la partida tiene reloj para este mapa. Dice qué hace la manada a la hora del juego: **Alimentación**, **Bebida**, **Descanso** o *Moviéndose entre zonas*, y qué viene después: *Luego bebida a las 12:14, dentro de 3 h 30 min.*

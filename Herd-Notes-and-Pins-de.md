@@ -54,6 +54,14 @@ Tipp auf ein Tier, um es zu bearbeiten:
 
 **Alle Notizen zu dieser Herde löschen…** löscht Farbe, Notizen, Kommentare, Tiere, Sterne und Zonenmarkierungen dieser Herde. Es fragt vorher.
 
+### Tiere, denen du begegnet bist
+
+Mit deinem Spielstand. Die Tiere dieser Herde, denen du im Spiel nahe warst, jedes mit Geschlecht, Alter und Fitness und den Sternen des Spiels, wenn es sie hat. Ein Tier, dem du nie nahe warst, steht nicht in der Liste. **Notiz** schreibt eine Notiz zu einem Tier und behält es bei deinen Herdentieren. **Erinnern** sagt dir, wann es sein letztes Jahr erreicht.
+
+### Erlegt
+
+Mit deinem Spielstand. Was du aus dieser Herde erlegt hast: wie viele Männchen und Weibchen und die besten Sterne. **Anzeigen** öffnet die Liste, das Neueste zuerst, 6 auf einmal. **Neuere** und **Ältere** blättern um.
+
 ### Gerade jetzt
 
 Nur wenn der Spielstand eine Uhr für diese Karte hat. Es sagt, was die Herde zur Spielzeit macht: **Fressen**, **Trinken**, **Rasten** oder *Unterwegs zwischen den Zonen*, und was als Nächstes kommt: *Dann Trinken um 12:14, in 3 Std. 30 Min.*

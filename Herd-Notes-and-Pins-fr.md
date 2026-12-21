@@ -54,6 +54,14 @@ Touche un membre pour ouvrir sa fiche :
 
 **Effacer toutes les notes de ce troupeau…** efface la couleur, les notes, les commentaires, les membres, les étoiles et les marques de zone de ce troupeau. Il demande d'abord.
 
+### Animaux que tu as croisés
+
+Avec ta sauvegarde. Les animaux de ce troupeau dont tu t'es approché dans le jeu, chacun avec sexe, âge et condition, et les étoiles du jeu quand il les a. Un animal dont tu ne t'es jamais approché n'est pas dans la liste. **Note** écrit une note sur lui et le garde dans les membres du troupeau. **Rappel** te prévient quand il atteint sa dernière année.
+
+### Prélevé
+
+Avec ta sauvegarde. Ce que tu as prélevé dans ce troupeau : combien de mâles et de femelles, et les meilleures étoiles. **Afficher** ouvre la liste, du plus récent au plus ancien, 6 à la fois. **Plus récents** et **Plus anciens** tournent la page.
+
 ### En ce moment
 
 Seulement quand la sauvegarde a une heure pour cette carte. Ça dit ce que fait le troupeau à l'heure du jeu : **Alimentation**, **Eau**, **Repos** ou *En déplacement entre les zones*, et ce qui vient ensuite : *Ensuite eau à 12:14, dans 3 h 30 min.*

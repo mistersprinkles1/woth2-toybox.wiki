@@ -54,6 +54,14 @@ Tocca un membro per aprire la sua modifica:
 
 **Cancella tutte le note di questo branco…** cancella colore, note, commenti, membri, stelle e segni delle zone di questo branco. Prima chiede.
 
+### Animali che hai incontrato
+
+Con il tuo salvataggio. Gli animali di questo branco a cui sei stato vicino nel gioco, ognuno con sesso, età e condizione, e le stelle del gioco quando le ha. Un animale a cui non sei mai stato vicino non è in elenco. **Nota** scrive una nota su di lui e lo tiene tra i membri del branco. **Ricorda** ti avvisa quando arriva al suo ultimo anno.
+
+### Cacciato
+
+Con il tuo salvataggio. Quello che hai abbattuto in questo branco: quanti maschi e femmine, e le stelle migliori. **Mostra** apre l'elenco, dal più recente, 6 alla volta. **Più recenti** e **Più vecchi** cambiano pagina.
+
 ### Adesso
 
 Solo quando il salvataggio ha un orologio per questa mappa. Dice cosa fa il branco all'ora del gioco: **Foraggiamento**, **Abbeveramento**, **Riposo** o *In movimento tra le zone*, e cosa fa dopo: *Poi abbeveramento alle 12:14, tra 3 h 30 min.*

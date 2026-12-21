@@ -54,6 +54,14 @@ Dotknij członka stada, żeby otworzyć jego edytor:
 
 **Wyczyść wszystkie notatki tego stada…** kasuje kolor, notatki, komentarze, członków, gwiazdki i oznaczenia stref tego stada. Najpierw pyta.
 
+### Zwierzęta, które spotkałeś
+
+Z twoim zapisem gry. Zwierzęta z tego stada, przy których byłeś blisko w grze: płeć, wiek, kondycja i gwiazdki z gry, gdy gra je ma. Zwierzęcia, przy którym nigdy nie byłeś blisko, nie ma na liście. **Notatka** zapisuje notatkę o zwierzęciu i zachowuje je wśród zwierząt stada. **Przypomnij** przypomni, gdy zacznie ono swój ostatni rok.
+
+### Pozyskane
+
+Z twoim zapisem gry. To, co upolowałeś z tego stada: ile samców i samic oraz najlepsze gwiazdki. **Pokaż** otwiera listę, od najnowszych, po 6 naraz. **Nowsze** i **Starsze** zmieniają stronę.
+
 ### Teraz
 
 Tylko gdy zapis ma zegar dla tej mapy. Mówi, co stado robi o tej porze w grze: **żerowanie**, **picie**, **odpoczynek** albo *W drodze między strefami*, i co będzie dalej: *Potem picie o 12:14, za 3 h 30 min.*

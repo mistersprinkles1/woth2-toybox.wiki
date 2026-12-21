@@ -54,6 +54,14 @@ Toque num membro para abrir o editor dele:
 
 **Limpar todas as anotações deste rebanho…** apaga a cor, as anotações, os comentários, os membros, as estrelas e as marcas de local deste rebanho. Pergunta antes.
 
+### Animais que você encontrou
+
+Com o seu save. Os animais deste rebanho de que você chegou perto no jogo, cada um com sexo, idade e condicionamento, e as estrelas do jogo quando ele as tem. Um animal de que você nunca chegou perto não aparece. **Anotar** escreve uma anotação sobre ele e o guarda nos membros do rebanho. **Lembrar** avisa quando ele chega ao último ano.
+
+### Coletado
+
+Com o seu save. O que você coletou deste rebanho: quantos machos e fêmeas, e as melhores estrelas. **Mostrar** abre a lista, do mais novo ao mais antigo, 6 por vez. **Mais novos** e **Mais antigos** viram a página.
+
 ### Agora
 
 Só quando o save tem relógio para este mapa. Diz o que o rebanho está fazendo na hora do jogo: **Alimentação**, **Hidratação**, **Descanso** ou *Andando entre locais*, e o que vem depois: *Depois hidratação às 12:14, daqui a 3 h 30 min.*

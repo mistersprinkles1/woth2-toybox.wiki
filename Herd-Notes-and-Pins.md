@@ -54,6 +54,14 @@ Tap a member to open its editor:
 
 **Clear all notes on this herd…** wipes this herd's color, notes, comments, members, stars and zone marks. It asks first.
 
+### Animals you've met
+
+With your save. The animals of this herd you have been near in the game, each with sex, age and fitness, and the game's stars when it has them. An animal you have never been near is not listed. **Note** writes a note on one and keeps it in your herd members. **Remind** tells you when it reaches its last year.
+
+### Harvested
+
+With your save. What you took from this herd: how many males and females, and the best stars. **Show** opens the list, newest first, 6 at a time. **Newer** and **Older** turn the page.
+
 ### Right now
 
 Only when the save has a clock for this map. It says what the herd is doing at the game time: **Feeding**, **Drinking**, **Resting** or *On the move between zones*, and what's next: *Then drinking at 12:14, in 3 h 30 min.*
